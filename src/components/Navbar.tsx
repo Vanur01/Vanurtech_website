@@ -57,7 +57,7 @@ const Navbar = () => {
   const navItems = [
     { href: "/", label: "Home" },
     { href: "/about", label: "About" },
-    { href: "/projects", label: "Projects" },
+    // { href: "/projects", label: "Projects" },
     { href: "/blog", label: "Blog" },
     { href: "/contact", label: "Contact Us" },
   ];
@@ -192,7 +192,8 @@ const Navbar = () => {
               </AnimatePresence>
             </div>
 
-            {["Projects", "Blog", "Contact Us"].map((label) => {
+            {/* "Projects" commented out for now */}
+            {["Blog", "Contact Us"].map((label) => {
               const href = label === "Contact Us" ? "/contact" : `/${label.toLowerCase()}`;
               return (
                 <motion.a
@@ -293,7 +294,8 @@ const Navbar = () => {
               </motion.a>
 
               {/* Projects, Blog, Contact */}
-              {[{ href: "/projects", label: "Projects" }, { href: "/blog", label: "Blog" }, { href: "/contact", label: "Contact Us" }].map((item, index) => (
+              {/* { href: "/projects", label: "Projects" }, */}
+              {[{ href: "/blog", label: "Blog" }, { href: "/contact", label: "Contact Us" }].map((item, index) => (
                 <motion.a
                   key={item.href}
                   href={item.href}

@@ -3,9 +3,9 @@ import {
   Facebook,
   Instagram,
   Linkedin,
-  MapPin,
   Phone,
   Mail,
+  MapPin,
   ExternalLink,
 } from "lucide-react";
 import Link from "next/link";
@@ -61,7 +61,7 @@ export default function Footer() {
         <div className="border-t border-white/20 mb-12"></div>
 
         {/* Footer Content */}
-        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8 sm:gap-10 lg:gap-12 relative z-10">
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8 sm:gap-10 lg:gap-12 relative z-10">
           {/* Contact Information Section */}
           <div className="space-y-6">
             <h3 className="text-white text-lg font-bold">Contact Us</h3>
@@ -142,34 +142,6 @@ export default function Footer() {
                 </li>
               ))}
             </ul>
-          </div>
-
-          {/* Find Us Section */}
-          <div className="space-y-6">
-            <h3 className="text-white text-lg font-bold">Find Us</h3>
-            <div className="space-y-4">
-              <div className="flex items-start gap-3 group">
-                <MapPin size={20} className="text-purple-300 mt-1 shrink-0 group-hover:text-white transition-colors" />
-                <p className="text-purple-100 text-sm leading-relaxed">
-                  Delhi, India
-                </p>
-              </div>
-              <div className="flex items-start gap-3 group">
-                <MapPin size={20} className="text-purple-300 mt-1 shrink-0 group-hover:text-white transition-colors" />
-                <p className="text-purple-100 text-sm leading-relaxed">
-                  Bhubaneswar, Odisha, India.
-                </p>
-              </div>
-            </div>
-            <a
-              href="https://maps.app.goo.gl/spJrdpJyv8zwmu7HA"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="flex items-center justify-center gap-2 w-full py-3 bg-white/10 hover:bg-white/20 text-white rounded-xl text-sm font-bold transition-all border border-white/10"
-            >
-              <MapPin size={16} />
-              Get Directions
-            </a>
           </div>
         </div>
 

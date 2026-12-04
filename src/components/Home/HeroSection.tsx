@@ -13,11 +13,10 @@ export function HeroSection({ onConsultClick }: { onConsultClick?: () => void })
 }
 
 export const products = [
-  {
-    title: "The Materials",
-    link: "#", // https://thematerials.in/
-    thumbnail: "/images/prjtImages/prj1.png",
-  },
+  // {
+  //   title: "The Materials",
+  //   thumbnail: "/images/prjtImages/prj1.png",
+  // },
   {
     title: "UniTech Refrigeration",
     link: "https://unitechrefrigeration.in/",
@@ -48,19 +47,18 @@ export const products = [
     link: "https://runningnotations.in/",
     thumbnail: "/images/prjtImages/prj7.png",
   },
-  {
-    title: "Odisha Bakery House",
-    link: "#", // https://lightgoldenrodyellow-loris-579251.hostingersite.com/
-    thumbnail: "/images/prjtImages/prj8.png",
-  },
+  // {
+  //   title: "Odisha Bakery House",
+  //   thumbnail: "/images/prjtImages/prj8.png",
+  // },
   {
     title: "O.M.S. School",
-    link: "#", // https://omsschool.in/
+    link: "https://omsschool.in/",
     thumbnail: "/images/prjtImages/prj9.png",
   },
   {
     title: "Jiana Infrahomes",
-    link: "#", // https://jianainfrahomes.com/
+    link: "https://jianainfrahomes.com/",
     thumbnail: "/images/prjtImages/prj10.png",
   },
   {

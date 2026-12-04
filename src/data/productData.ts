@@ -4,28 +4,28 @@ const productDataJSON = {
     "message": "Projects fetched successfully",
     "result": {
         "projects": [
-            {
-                "_id": "69d4f02114d5c984b32dd375",
-                "category": {
-                    "_id": "693d5ac62a0d3e8faa52be7c",
-                    "name": "Portfolio",
-                    "description": "Create Portfolio",
-                    "createdAt": "2025-12-13T12:23:34.573Z",
-                    "updatedAt": "2025-12-13T12:23:34.573Z",
-                    "__v": 0
-                },
-                "title": "Syntgrix – Export Company Profile",
-                "description": "Connecting Global Markets with Quality & Reliability\r\n\r\nAt Vanurtech Media Pvt. Ltd., we developed a professional company profile for Syntgrix, designed to showcase their export capabilities, global reach, and commitment to quality.\r\n\r\n💡 Project Overview\r\n\r\nIn the export industry, credibility, presentation, and trust are critical to building international partnerships. Syntgrix needed a well-structured company profile to effectively communicate their products, operations, and global presence to clients and distributors worldwide.\r\n\r\n🎯 Objective\r\n\r\nOur goal was to create a company profile that:\r\n\r\nHighlights export products and services clearly\r\nBuilds trust with international clients and partners\r\nShowcases global reach and operational capabilities\r\nSupports business expansion and lead generation\r\n⚙️ Our Approach\r\n\r\nWe designed a clean, modern, and professional company profile aligned with international business standards.\r\n\r\nKey Highlights:\r\n\r\nStrong company introduction with vision and mission\r\nDetailed product/service export categories\r\nGlobal market presence and export capabilities\r\nProfessional layout with impactful visuals\r\nStructured content for easy understanding\r\nBranding that reflects trust and reliability\r\n🛠 Format & Tools\r\n\r\nDesigned for digital and print (PDF), modern layout design, structured content\r\n\r\n📈 Results & Impact\r\nEnhanced brand credibility for global markets\r\nImproved communication with international clients\r\nSupported business proposals and partnerships\r\nPositioned Syntgrix as a reliable export partner\r\n💬 Conclusion\r\n\r\nThis project highlights how a strong company profile can open doors to global opportunities.\r\n\r\nBecause in global trade — trust travels through presentation.",
-                "image": "https://res.cloudinary.com/dxmdcoca3/image/upload/v1775562784/blogs/images/1775562784337-Screenshot%202026-04-07%20172242.png",
-                "tags": [
-                    "React",
-                    "Next.js"
-                ],
-                "website": "https://synversys.com/",
-                "createdAt": "2026-04-07T11:53:05.153Z",
-                "updatedAt": "2026-04-07T11:53:05.153Z",
-                "__v": 0
-            },
+            // {
+            //     "_id": "69d4f02114d5c984b32dd375",
+            //     "category": {
+            //         "_id": "693d5ac62a0d3e8faa52be7c",
+            //         "name": "Portfolio",
+            //         "description": "Create Portfolio",
+            //         "createdAt": "2025-12-13T12:23:34.573Z",
+            //         "updatedAt": "2025-12-13T12:23:34.573Z",
+            //         "__v": 0
+            //     },
+            //     "title": "Syntgrix – Export Company Profile",
+            //     "description": "Connecting Global Markets with Quality & Reliability\r\n\r\nAt Vanurtech Media Pvt. Ltd., we developed a professional company profile for Syntgrix, designed to showcase their export capabilities, global reach, and commitment to quality.\r\n\r\n💡 Project Overview\r\n\r\nIn the export industry, credibility, presentation, and trust are critical to building international partnerships. Syntgrix needed a well-structured company profile to effectively communicate their products, operations, and global presence to clients and distributors worldwide.\r\n\r\n🎯 Objective\r\n\r\nOur goal was to create a company profile that:\r\n\r\nHighlights export products and services clearly\r\nBuilds trust with international clients and partners\r\nShowcases global reach and operational capabilities\r\nSupports business expansion and lead generation\r\n⚙️ Our Approach\r\n\r\nWe designed a clean, modern, and professional company profile aligned with international business standards.\r\n\r\nKey Highlights:\r\n\r\nStrong company introduction with vision and mission\r\nDetailed product/service export categories\r\nGlobal market presence and export capabilities\r\nProfessional layout with impactful visuals\r\nStructured content for easy understanding\r\nBranding that reflects trust and reliability\r\n🛠 Format & Tools\r\n\r\nDesigned for digital and print (PDF), modern layout design, structured content\r\n\r\n📈 Results & Impact\r\nEnhanced brand credibility for global markets\r\nImproved communication with international clients\r\nSupported business proposals and partnerships\r\nPositioned Syntgrix as a reliable export partner\r\n💬 Conclusion\r\n\r\nThis project highlights how a strong company profile can open doors to global opportunities.\r\n\r\nBecause in global trade — trust travels through presentation.",
+            //     "image": "https://res.cloudinary.com/dxmdcoca3/image/upload/v1775562784/blogs/images/1775562784337-Screenshot%202026-04-07%20172242.png",
+            //     "tags": [
+            //         "React",
+            //         "Next.js"
+            //     ],
+            //     "website": "https://synversys.com/",
+            //     "createdAt": "2026-04-07T11:53:05.153Z",
+            //     "updatedAt": "2026-04-07T11:53:05.153Z",
+            //     "__v": 0
+            // },
             {
                 "_id": "69d4eeeb14d5c984b32dd36e",
                 "category": {
@@ -156,49 +156,51 @@ const productDataJSON = {
                 "updatedAt": "2026-04-07T10:47:42.937Z",
                 "__v": 0
             },
-            {
-                "_id": "69d4b81a1a86421bfdb112ac",
-                "category": {
-                    "_id": "69d4b6541a86421bfdb1129d",
-                    "name": "WebApplication",
-                    "description": ".",
-                    "createdAt": "2026-04-07T07:46:28.946Z",
-                    "updatedAt": "2026-04-07T07:46:28.946Z",
-                    "__v": 0
-                },
-                "title": "Caishen CRM",
-                "description": "Caishen is an advanced CRM and business management platform built to unify sales, billing, inventory,\r\nand financial operations. Businesses often rely on multiple tools, leading to inefficiencies and\r\ninconsistent data. Caishen eliminates this problem by bringing all core operations into a single,\r\nseamless platform.\r\nHow Vanurtech Media Pvt. Ltd. Helped:\r\nVanurtech Media Pvt. Ltd. designed Caishen as a complete business ecosystem. We developed a smart lead\r\nmanagement system that allows companies to track customer interactions and sales pipelines\r\neffectively. A key feature is the GST-compliant billing system, which automates invoice generation with\r\naccurate tax calculations. We also implemented a real-time inventory management module that tracks\r\nstock levels and sends alerts for low inventory. The financial module enables businesses to monitor\r\nrevenue, payments, and reports in one place, improving overall financial control.\r\nTech Stack:\r\nReact.js, Node.js, PostgreSQL, AWS\r\nImpact:\r\nCaishen improved operational efficiency by more than 50%. It reduced dependency on multiple tools,\r\nminimized errors, and enhanced coordination between departments. Businesses using Caishen\r\nexperienced better financial accuracy and faster decision-making, leading to improved growth and\r\nscalability",
-                "image": "https://res.cloudinary.com/dxmdcoca3/image/upload/v1775548441/blogs/images/1775548441529-Screenshot%202026-04-07%20131910.png",
-                "tags": [
-                    "React",
-                    "Next.js"
-                ],
-                "website": "https://www.vanurmedia.com",
-                "createdAt": "2026-04-07T07:54:02.329Z",
-                "updatedAt": "2026-04-07T07:54:02.329Z",
-                "__v": 0
-            },
-            {
-                "_id": "69d4b40f1a86421bfdb11286",
-                "category": {
-                    "_id": "69d4b6541a86421bfdb1129d",
-                    "name": "WebApplication",
-                    "description": ".",
-                    "createdAt": "2026-04-07T07:46:28.946Z",
-                    "updatedAt": "2026-04-07T07:46:28.946Z",
-                    "__v": 0
-                },
-                "title": "SunergyTech – Solar Business Management Platform",
-                "description": "Powering the Future of Solar Businesses with Smart Digital Infrastructure\r\n\r\nAt Vanurtech Media Pvt. Ltd., we developed SunergyTech, a comprehensive solar business management platform designed to streamline operations, improve efficiency, and enable scalable growth for companies in the renewable energy sector.\r\n\r\n💡 Project Overview\r\n\r\nSolar businesses often face challenges such as disconnected systems, manual workflows, and lack of real-time visibility across operations. These inefficiencies slow down growth and impact customer experience.\r\n\r\nSunergyTech was built as an all-in-one digital ecosystem to manage the entire solar lifecycle — from lead generation to installation and financial processes.\r\n\r\n🎯 Objective\r\n\r\nOur goal was to create a platform that:\r\n\r\nCentralizes all business operations into a single system\r\nAutomates manual workflows and reduces errors\r\nProvides real-time visibility across projects and teams\r\nEnables scalability for growing solar businesses\r\n⚙️ Our Approach\r\n\r\nWe designed and developed a robust, scalable, and data-driven platform tailored for solar companies.\r\n\r\nKey Features:\r\n\r\nEnd-to-end lead management system\r\nReal-time installation and project tracking\r\nAutomated loan processing and document management\r\nCentralized dashboard with advanced analytics\r\nRole-based access for different teams\r\nSeamless workflow integration across departments\r\n🛠 Tech Stack\r\n\r\nReact.js, Node.js, PostgreSQL, AWS\r\n\r\n📈 Results & Impact\r\nImproved operational efficiency by 60%+\r\nReduced manual errors and process delays\r\nEnhanced coordination between teams\r\nProvided real-time insights for smarter decision-making\r\nEnabled businesses to scale faster while maintaining service quality\r\n💬 Conclusion\r\n\r\nSunergyTech demonstrates how a well-built digital platform can transform traditional operations into a streamlined, intelligent system.\r\n\r\nBecause in the renewable energy space — efficiency isn’t optional, it’s the key to growth.",
-                "image": "https://res.cloudinary.com/dxmdcoca3/image/upload/v1775547407/blogs/images/1775547406801-Screenshot%202026-04-07%20130248.png",
-                "tags": [
-                    "React"
-                ],
-                "website": "https://www.vanurmedia.com/projects",
-                "createdAt": "2026-04-07T07:36:47.708Z",
-                "updatedAt": "2026-04-07T07:47:23.320Z",
-                "__v": 0
-            },
+            // {
+            //     "_id": "69d4b81a1a86421bfdb112ac",
+            //     "category": {
+            //         "_id": "69d4b6541a86421bfdb1129d",
+            //         "name": "WebApplication",
+            //         "description": ".",
+            //         "createdAt": "2026-04-07T07:46:28.946Z",
+            //         "updatedAt": "2026-04-07T07:46:28.946Z",
+            //         "__v": 0
+            //     },
+            //     "title": "Caishen CRM",
+            //     "description": "Caishen is an advanced CRM and business management platform built to unify sales, billing, inventory,\r\nand financial operations. Businesses often rely on multiple tools, leading to inefficiencies and\r\ninconsistent data. Caishen eliminates this problem by bringing all core operations into a single,\r\nseamless platform.\r\nHow Vanurtech Media Pvt. Ltd. Helped:\r\nVanurtech Media Pvt. Ltd. designed Caishen as a complete business ecosystem. We developed a smart lead\r\nmanagement system that allows companies to track customer interactions and sales pipelines\r\neffectively. A key feature is the GST-compliant billing system, which automates invoice generation with\r\naccurate tax calculations. We also implemented a real-time inventory management module that tracks\r\nstock levels and sends alerts for low inventory. The financial module enables businesses to monitor\r\nrevenue, payments, and reports in one place, improving overall financial control.\r\nTech Stack:\r\nReact.js, Node.js, PostgreSQL, AWS\r\nImpact:\r\nCaishen improved operational efficiency by more than 50%. It reduced dependency on multiple tools,\r\nminimized errors, and enhanced coordination between departments. Businesses using Caishen\r\nexperienced better financial accuracy and faster decision-making, leading to improved growth and\r\nscalability",
+            //     "image": "https://res.cloudinary.com/dxmdcoca3/image/upload/v1775548441/blogs/images/1775548441529-Screenshot%202026-04-07%20131910.png",
+            //     "tags": [
+            //         "React",
+            //         "Next.js"
+            //     ],
+            //     "website": "https://www.vanurmedia.com",
+            //     "createdAt": "2026-04-07T07:54:02.329Z",
+            //     "updatedAt": "2026-04-07T07:54:02.329Z",
+            //     "__v": 0
+            // },
+            // 
+            // {
+            //     "_id": "69d4b40f1a86421bfdb11286",
+            //     "category": {
+            //         "_id": "69d4b6541a86421bfdb1129d",
+            //         "name": "WebApplication",
+            //         "description": ".",
+            //         "createdAt": "2026-04-07T07:46:28.946Z",
+            //         "updatedAt": "2026-04-07T07:46:28.946Z",
+            //         "__v": 0
+            //     },
+            //     "title": "SunergyTech – Solar Business Management Platform",
+            //     "description": "Powering the Future of Solar Businesses with Smart Digital Infrastructure\r\n\r\nAt Vanurtech Media Pvt. Ltd., we developed SunergyTech, a comprehensive solar business management platform designed to streamline operations, improve efficiency, and enable scalable growth for companies in the renewable energy sector.\r\n\r\n💡 Project Overview\r\n\r\nSolar businesses often face challenges such as disconnected systems, manual workflows, and lack of real-time visibility across operations. These inefficiencies slow down growth and impact customer experience.\r\n\r\nSunergyTech was built as an all-in-one digital ecosystem to manage the entire solar lifecycle — from lead generation to installation and financial processes.\r\n\r\n🎯 Objective\r\n\r\nOur goal was to create a platform that:\r\n\r\nCentralizes all business operations into a single system\r\nAutomates manual workflows and reduces errors\r\nProvides real-time visibility across projects and teams\r\nEnables scalability for growing solar businesses\r\n⚙️ Our Approach\r\n\r\nWe designed and developed a robust, scalable, and data-driven platform tailored for solar companies.\r\n\r\nKey Features:\r\n\r\nEnd-to-end lead management system\r\nReal-time installation and project tracking\r\nAutomated loan processing and document management\r\nCentralized dashboard with advanced analytics\r\nRole-based access for different teams\r\nSeamless workflow integration across departments\r\n🛠 Tech Stack\r\n\r\nReact.js, Node.js, PostgreSQL, AWS\r\n\r\n📈 Results & Impact\r\nImproved operational efficiency by 60%+\r\nReduced manual errors and process delays\r\nEnhanced coordination between teams\r\nProvided real-time insights for smarter decision-making\r\nEnabled businesses to scale faster while maintaining service quality\r\n💬 Conclusion\r\n\r\nSunergyTech demonstrates how a well-built digital platform can transform traditional operations into a streamlined, intelligent system.\r\n\r\nBecause in the renewable energy space — efficiency isn’t optional, it’s the key to growth.",
+            //     "image": "https://res.cloudinary.com/dxmdcoca3/image/upload/v1775547407/blogs/images/1775547406801-Screenshot%202026-04-07%20130248.png",
+            //     "tags": [
+            //         "React"
+            //     ],
+            //     "website": "https://www.vanurmedia.com/projects",
+            //     "createdAt": "2026-04-07T07:36:47.708Z",
+            //     "updatedAt": "2026-04-07T07:47:23.320Z",
+            //     "__v": 0
+            // },
+            // 
             {
                 "_id": "69d4aea24bebd896503a998a",
                 "category": {
@@ -220,27 +222,28 @@ const productDataJSON = {
                 "updatedAt": "2026-04-07T07:13:38.881Z",
                 "__v": 0
             },
-            {
-                "_id": "69d4ad024bebd896503a9983",
-                "category": {
-                    "_id": "693d3c062a0d3e8faa52bde9",
-                    "name": "Construction & Infrastructure",
-                    "description": "Create Construction & Infrastructure",
-                    "createdAt": "2025-12-13T10:12:22.670Z",
-                    "updatedAt": "2025-12-13T12:05:04.744Z",
-                    "__v": 0
-                },
-                "title": "Arkasignature – Construction Portfolio Website",
-                "description": "Turning Construction Expertise into a Powerful Digital Brand\r\n\r\nAt Vanurtech Media Pvt. Ltd., we collaborated with Arkasignature to design and develop a modern portfolio website that reflects their vision, craftsmanship, and commitment to excellence.\r\n\r\n💡 Project Overview\r\n\r\nIn the construction and real estate industry, credibility and presentation are key to winning client trust. While Arkasignature had strong on-ground expertise, they needed a digital platform that could effectively communicate their quality, projects, and brand story to a wider audience.\r\n\r\n🎯 Objective\r\n\r\nOur goal was to build a platform that:\r\n\r\nShowcases construction projects in a premium and professional manner\r\nBuilds trust with homebuyers and potential clients\r\nHighlights services and brand identity clearly\r\nGenerates consistent leads and inquiries\r\n⚙️ Our Approach\r\n\r\nWe designed a clean, visually appealing, and conversion-focused website aligned with their brand identity and industry standards.\r\n\r\nKey Features:\r\n\r\nElegant and modern UI/UX design\r\nFully responsive across all devices\r\nHigh-quality project showcase sections\r\nClear service pages with strong brand messaging\r\nStrategic call-to-action for inquiries\r\nFast-loading, SEO-optimized architecture\r\n🛠 Tech Stack\r\n\r\nHTML, CSS, JavaScript, React (if applicable), optimized hosting\r\n\r\n📈 Results & Impact\r\nEstablished a strong and trustworthy digital presence\r\nEnhanced brand perception and professionalism\r\nImproved user engagement and browsing experience\r\nIncreased inquiries and potential client conversions\r\n💬 Conclusion\r\n\r\nThis project demonstrates how a well-crafted digital platform can amplify credibility and attract the right audience in the real estate sector.\r\n\r\nBecause today — people don’t just invest in properties, they invest in trust and presentation.",
-                "image": "https://res.cloudinary.com/dxmdcoca3/image/upload/v1775545602/blogs/images/1775545601970-Screenshot%202026-04-07%20123627.png",
-                "tags": [
-                    "React"
-                ],
-                "website": "http://arkasignature.com/",
-                "createdAt": "2026-04-07T07:06:42.913Z",
-                "updatedAt": "2026-04-07T07:06:42.913Z",
-                "__v": 0
-            },
+            // {
+            //     "_id": "69d4ad024bebd896503a9983",
+            //     "category": {
+            //         "_id": "693d3c062a0d3e8faa52bde9",
+            //         "name": "Construction & Infrastructure",
+            //         "description": "Create Construction & Infrastructure",
+            //         "createdAt": "2025-12-13T10:12:22.670Z",
+            //         "updatedAt": "2025-12-13T12:05:04.744Z",
+            //         "__v": 0
+            //     },
+            //     "title": "Arkasignature – Construction Portfolio Website",
+            //     "description": "Turning Construction Expertise into a Powerful Digital Brand\r\n\r\nAt Vanurtech Media Pvt. Ltd., we collaborated with Arkasignature to design and develop a modern portfolio website that reflects their vision, craftsmanship, and commitment to excellence.\r\n\r\n💡 Project Overview\r\n\r\nIn the construction and real estate industry, credibility and presentation are key to winning client trust. While Arkasignature had strong on-ground expertise, they needed a digital platform that could effectively communicate their quality, projects, and brand story to a wider audience.\r\n\r\n🎯 Objective\r\n\r\nOur goal was to build a platform that:\r\n\r\nShowcases construction projects in a premium and professional manner\r\nBuilds trust with homebuyers and potential clients\r\nHighlights services and brand identity clearly\r\nGenerates consistent leads and inquiries\r\n⚙️ Our Approach\r\n\r\nWe designed a clean, visually appealing, and conversion-focused website aligned with their brand identity and industry standards.\r\n\r\nKey Features:\r\n\r\nElegant and modern UI/UX design\r\nFully responsive across all devices\r\nHigh-quality project showcase sections\r\nClear service pages with strong brand messaging\r\nStrategic call-to-action for inquiries\r\nFast-loading, SEO-optimized architecture\r\n🛠 Tech Stack\r\n\r\nHTML, CSS, JavaScript, React (if applicable), optimized hosting\r\n\r\n📈 Results & Impact\r\nEstablished a strong and trustworthy digital presence\r\nEnhanced brand perception and professionalism\r\nImproved user engagement and browsing experience\r\nIncreased inquiries and potential client conversions\r\n💬 Conclusion\r\n\r\nThis project demonstrates how a well-crafted digital platform can amplify credibility and attract the right audience in the real estate sector.\r\n\r\nBecause today — people don’t just invest in properties, they invest in trust and presentation.",
+            //     "image": "https://res.cloudinary.com/dxmdcoca3/image/upload/v1775545602/blogs/images/1775545601970-Screenshot%202026-04-07%20123627.png",
+            //     "tags": [
+            //         "React"
+            //     ],
+            //     "website": "http://arkasignature.com/",
+            //     "createdAt": "2026-04-07T07:06:42.913Z",
+            //     "updatedAt": "2026-04-07T07:06:42.913Z",
+            //     "__v": 0
+            // },
+            // 
             {
                 "_id": "69d4ab504bebd896503a9974",
                 "category": {
@@ -283,27 +286,28 @@ const productDataJSON = {
                 "updatedAt": "2026-04-07T06:50:38.272Z",
                 "__v": 0
             },
-            {
-                "_id": "69d4a7dc4bebd896503a995e",
-                "category": {
-                    "_id": "693d57602a0d3e8faa52be6d",
-                    "name": "School and Education",
-                    "description": "Create School and Education",
-                    "createdAt": "2025-12-13T12:09:04.456Z",
-                    "updatedAt": "2025-12-13T12:09:04.456Z",
-                    "__v": 0
-                },
-                "title": "Indian Story – Blog & Content Platform",
-                "description": "Building a Scalable Digital Platform for Content & Storytelling\r\n\r\nAt Vanurtech Media Pvt. Ltd., we partnered with Indian Story to develop a modern, scalable website designed for content creators, readers, and publishers.\r\n\r\n💡 Project Overview\r\n\r\nIn today’s digital landscape, content is more than just information — it’s influence. Indian Story aimed to create a platform where diverse content could be published, discovered, and consumed seamlessly. However, they needed a robust digital infrastructure to support growth, engagement, and scalability.\r\n\r\n🎯 Objective\r\n\r\nOur goal was to build a platform that:\r\n\r\nEnables efficient content publishing and management\r\nDelivers a smooth and engaging reading experience\r\nSupports scalability for growing traffic\r\nOrganizes content across multiple categories\r\n⚙️ Our Approach\r\n\r\nWe designed and developed a feature-rich blog platform focused on performance, usability, and content discoverability.\r\n\r\nKey Features:\r\n\r\nClean and modern UI for enhanced readability\r\nCategory-based content organization\r\nFully responsive design across devices\r\nTrending and featured content sections\r\nFast-loading, SEO-optimized architecture\r\nIntuitive navigation for better user engagement\r\n🛠 Tech Stack\r\n\r\nHTML, CSS, JavaScript, React (if applicable), optimized hosting\r\n\r\n📈 Results & Impact\r\nEstablished a strong digital presence for Indian Story\r\nImproved reader engagement and session duration\r\nEnhanced content discoverability and reach\r\nStreamlined content management for publishers\r\n💬 Conclusion\r\n\r\nThis project highlights how the right platform can transform content into a powerful digital asset.\r\n\r\nBecause today — content doesn’t just need to be created, it needs to be experienced.",
-                "image": "https://res.cloudinary.com/dxmdcoca3/image/upload/v1775544284/blogs/images/1775544283590-Screenshot%202026-04-07%20121347.png",
-                "tags": [
-                    "React"
-                ],
-                "website": "http://theindianstory.in/",
-                "createdAt": "2026-04-07T06:44:44.400Z",
-                "updatedAt": "2026-04-07T06:44:44.400Z",
-                "__v": 0
-            },
+            // {
+            //     "_id": "69d4a7dc4bebd896503a995e",
+            //     "category": {
+            //         "_id": "693d57602a0d3e8faa52be6d",
+            //         "name": "School and Education",
+            //         "description": "Create School and Education",
+            //         "createdAt": "2025-12-13T12:09:04.456Z",
+            //         "updatedAt": "2025-12-13T12:09:04.456Z",
+            //         "__v": 0
+            //     },
+            //     "title": "Indian Story – Blog & Content Platform",
+            //     "description": "Building a Scalable Digital Platform for Content & Storytelling\r\n\r\nAt Vanurtech Media Pvt. Ltd., we partnered with Indian Story to develop a modern, scalable website designed for content creators, readers, and publishers.\r\n\r\n💡 Project Overview\r\n\r\nIn today’s digital landscape, content is more than just information — it’s influence. Indian Story aimed to create a platform where diverse content could be published, discovered, and consumed seamlessly. However, they needed a robust digital infrastructure to support growth, engagement, and scalability.\r\n\r\n🎯 Objective\r\n\r\nOur goal was to build a platform that:\r\n\r\nEnables efficient content publishing and management\r\nDelivers a smooth and engaging reading experience\r\nSupports scalability for growing traffic\r\nOrganizes content across multiple categories\r\n⚙️ Our Approach\r\n\r\nWe designed and developed a feature-rich blog platform focused on performance, usability, and content discoverability.\r\n\r\nKey Features:\r\n\r\nClean and modern UI for enhanced readability\r\nCategory-based content organization\r\nFully responsive design across devices\r\nTrending and featured content sections\r\nFast-loading, SEO-optimized architecture\r\nIntuitive navigation for better user engagement\r\n🛠 Tech Stack\r\n\r\nHTML, CSS, JavaScript, React (if applicable), optimized hosting\r\n\r\n📈 Results & Impact\r\nEstablished a strong digital presence for Indian Story\r\nImproved reader engagement and session duration\r\nEnhanced content discoverability and reach\r\nStreamlined content management for publishers\r\n💬 Conclusion\r\n\r\nThis project highlights how the right platform can transform content into a powerful digital asset.\r\n\r\nBecause today — content doesn’t just need to be created, it needs to be experienced.",
+            //     "image": "https://res.cloudinary.com/dxmdcoca3/image/upload/v1775544284/blogs/images/1775544283590-Screenshot%202026-04-07%20121347.png",
+            //     "tags": [
+            //         "React"
+            //     ],
+            //     "website": "http://theindianstory.in/",
+            //     "createdAt": "2026-04-07T06:44:44.400Z",
+            //     "updatedAt": "2026-04-07T06:44:44.400Z",
+            //     "__v": 0
+            // },
+            // 
             {
                 "_id": "69d4a5924bebd896503a9953",
                 "category": {
@@ -339,7 +343,7 @@ const productDataJSON = {
                 "description": "Building a Strong Digital Presence for a Safety-Driven Business\r\n\r\nAt Vanurtech Media Pvt. Ltd., we partnered with Ask Safety Security to create a professional, trust-driven website that reflects their expertise in fire safety products and security solutions.\r\n\r\n💡 Project Overview\r\n\r\nAsk Safety Security operates in a critical industry where trust, reliability, and clarity are essential. While they offered dependable services and high-quality products, their digital presence lacked the structure and impact needed to convert visitors into clients.\r\n\r\n🎯 Objective\r\n\r\nOur goal was to develop a website that:\r\n\r\nShowcases fire safety products and services clearly\r\nBuilds credibility in a trust-sensitive market\r\nGenerates quality inquiries and leads\r\nCommunicates offerings in a simple and effective way\r\n⚙️ Our Approach\r\n\r\nWe designed a clean, structured, and user-friendly platform focused on clarity, accessibility, and trust.\r\n\r\nKey Features:\r\n\r\nProfessional, trust-oriented UI/UX design\r\nFully responsive across all devices\r\nDedicated product and service showcase sections\r\nClear call-to-action for inquiries and support\r\nIntuitive navigation for seamless user experience\r\nFast-loading, SEO-optimized architecture\r\n🛠 Tech Stack\r\n\r\nHTML, CSS, JavaScript, React (if applicable), optimized hosting\r\n\r\n📈 Results & Impact\r\nStrengthened brand credibility and trust\r\nImproved user engagement and accessibility\r\nIncreased inquiries and potential leads\r\nEstablished a strong and reliable digital presence\r\n💬 Conclusion\r\n\r\nThis project highlights how a well-designed digital platform can enhance trust and visibility in safety-critical industries.\r\n\r\nBecause when it comes to safety — your brand must communicate trust instantly.",
                 "image": "https://res.cloudinary.com/dxmdcoca3/image/upload/v1775543023/blogs/images/1775543022455-Screenshot%202026-04-07%20114936.png",
                 "tags": [],
-                "website": "https://www.vanurmedia.com",
+                "website": "https://asksafetysecurity.com/",
                 "createdAt": "2026-04-07T06:23:43.786Z",
                 "updatedAt": "2026-04-07T06:23:43.786Z",
                 "__v": 0
@@ -365,27 +369,28 @@ const productDataJSON = {
                 "updatedAt": "2026-04-07T06:15:22.910Z",
                 "__v": 0
             },
-            {
-                "_id": "69cfb12db52a1a1275d77bdf",
-                "category": {
-                    "_id": "69b00bffb45b9784e392c991",
-                    "name": "SEO",
-                    "description": "SEO",
-                    "createdAt": "2026-03-10T12:18:07.774Z",
-                    "updatedAt": "2026-03-10T12:18:07.774Z",
-                    "__v": 0
-                },
-                "title": "KSP Solution",
-                "description": "Developed a service-based website for KSP Solution to streamline Aqua Guard and home appliance repair bookings. The platform features a user-friendly, mobile-responsive design with quick contact and service request options. Implemented clear service categories and brand showcases to build trust and improve engagement. This helped increase customer inquiries and strengthened their digital presence.",
-                "image": "https://res.cloudinary.com/dxmdcoca3/image/upload/v1775218988/blogs/images/1775218987965-3.png",
-                "tags": [
-                    "KSP Solution"
-                ],
-                "website": "https://shop.demos",
-                "createdAt": "2026-04-03T12:23:09.365Z",
-                "updatedAt": "2026-04-03T12:23:09.365Z",
-                "__v": 0
-            },
+            // {
+            //     "_id": "69cfb12db52a1a1275d77bdf",
+            //     "category": {
+            //         "_id": "69b00bffb45b9784e392c991",
+            //         "name": "SEO",
+            //         "description": "SEO",
+            //         "createdAt": "2026-03-10T12:18:07.774Z",
+            //         "updatedAt": "2026-03-10T12:18:07.774Z",
+            //         "__v": 0
+            //     },
+            //     "title": "KSP Solution",
+            //     "description": "Developed a service-based website for KSP Solution to streamline Aqua Guard and home appliance repair bookings. The platform features a user-friendly, mobile-responsive design with quick contact and service request options. Implemented clear service categories and brand showcases to build trust and improve engagement. This helped increase customer inquiries and strengthened their digital presence.",
+            //     "image": "https://res.cloudinary.com/dxmdcoca3/image/upload/v1775218988/blogs/images/1775218987965-3.png",
+            //     "tags": [
+            //         "KSP Solution"
+            //     ],
+            //     "website": "https://shop.demos",
+            //     "createdAt": "2026-04-03T12:23:09.365Z",
+            //     "updatedAt": "2026-04-03T12:23:09.365Z",
+            //     "__v": 0
+            // },
+            // 
             {
                 "_id": "69cfafcbb52a1a1275d77bd4",
                 "category": {
@@ -402,7 +407,7 @@ const productDataJSON = {
                 "tags": [
                     "Agrolite India Pvt. Ltd"
                 ],
-                "website": "https://shop.deqmo",
+                "website": "https://agrolite.in/",
                 "createdAt": "2026-04-03T12:17:15.138Z",
                 "updatedAt": "2026-04-03T12:17:15.138Z",
                 "__v": 0
@@ -432,7 +437,7 @@ const productDataJSON = {
         "pagination": {
             "currentPage": 1,
             "totalPages": 1,
-            "totalProjects": 20,
+            "totalProjects": 15,
             "hasNext": false,
             "hasPrev": false
         }

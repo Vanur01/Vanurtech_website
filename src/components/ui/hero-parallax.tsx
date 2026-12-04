@@ -9,6 +9,7 @@ import {
 } from "framer-motion";
 import Image from "next/image";
 import Link from "next/link";
+import { hasValidLeadAccess, ProjectLeadModal } from "@/components/ProjectLeadModal";
 
 export const HeroParallax = ({
   products,
@@ -16,7 +17,7 @@ export const HeroParallax = ({
 }: {
   products: {
     title: string;
-    link: string;
+    link?: string;
     thumbnail: string;
   }[];
   onConsultClick?: () => void;
@@ -193,11 +194,29 @@ export const ProductCard = ({
 }: {
   product: {
     title: string;
-    link: string;
+    link?: string;
     thumbnail: string;
   };
   translate: MotionValue<number>;
 }) => {
+  const [leadOpen, setLeadOpen] = React.useState(false);
+
+  const image = (
+    <Image
+      src={product.thumbnail}
+      height="600"
+      width="600"
+      className="object-cover object-top-left absolute h-full w-full inset-0 rounded-xl"
+      alt={product.title}
+    />
+  );
+
+  const openLeadFirst = (event: React.MouseEvent) => {
+    if (hasValidLeadAccess()) return;
+    event.preventDefault();
+    setLeadOpen(true);
+  };
+
   return (
     <motion.div
       style={{
@@ -209,18 +228,25 @@ export const ProductCard = ({
       key={product.title}
       className="group/product h-48 w-56 sm:h-56 sm:w-64 md:h-64 md:w-72 lg:h-80 lg:w-96 xl:h-96 xl:w-120 relative shrink-0 rounded-xl overflow-hidden"
     >
-      <Link
-        href={product.link}
-        className="block group-hover/product:shadow-2xl"
-      >
-        <Image
-          src={product.thumbnail}
-          height="600"
-          width="600"
-          className="object-cover object-top-left absolute h-full w-full inset-0 rounded-xl"
-          alt={product.title}
-        />
-      </Link>
+      {product.link ? (
+        <Link
+          href={product.link}
+          target="_blank"
+          rel="noopener noreferrer"
+          onClick={openLeadFirst}
+          className="block group-hover/product:shadow-2xl"
+        >
+          {image}
+        </Link>
+      ) : (
+        <div className="block h-full w-full">{image}</div>
+      )}
+      <ProjectLeadModal
+        open={leadOpen}
+        onClose={() => setLeadOpen(false)}
+        projectTitle={product.title}
+        website={product.link}
+      />
       <div className="absolute inset-0 h-full w-full opacity-0 group-hover/product:opacity-80 bg-black pointer-events-none transition-opacity duration-200"></div>
       <h3 className="absolute bottom-2 left-2 md:bottom-4 md:left-4 opacity-0 group-hover/product:opacity-100 text-white text-xs sm:text-sm md:text-base font-medium transition-opacity duration-200">
         {product.title}
