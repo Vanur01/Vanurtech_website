@@ -5,7 +5,7 @@ export const metadata: Metadata = {
   title: "Best UI/UX Design Services in India | Vanurtech Media Pvt. Ltd.",
   description: "Elite UI/UX design studio in India. We create intuitive, conversion-focused user experiences for web and mobile apps. Figma experts.",
   alternates: {
-    canonical: "https://Vanurtech Media Pvt. Ltd..com/ui-ux-design-services-india",
+    canonical: "/ui-ux-design-services-india",
   },
 };
 
@@ -18,7 +18,7 @@ export default function UIUXServicePage() {
     "provider": {
       "@type": "Organization",
       "name": "Vanurtech Media Pvt. Ltd.",
-      "url": "https://Vanurtech Media Pvt. Ltd..com"
+      "url": "https://www.vanurmedia.com"
     },
     "serviceType": "UI/UX Design",
     "areaServed": {

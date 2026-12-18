@@ -1,0 +1,530 @@
+[
+  {
+    "style": "",
+    "text": "VANURTECH MEDIA — BLOG 3",
+    "bold": true,
+    "list": null
+  },
+  {
+    "style": "Title",
+    "text": "Mobile-Friendly Website: Why Mobile Optimization Matters for Your Business",
+    "bold": false,
+    "list": null
+  },
+  {
+    "style": "Heading1",
+    "text": "SEO DETAILS FOR DEVELOPER",
+    "bold": false,
+    "list": null
+  },
+  {
+    "style": "",
+    "text": "Byline / Date",
+    "bold": true,
+    "list": null
+  },
+  {
+    "style": "",
+    "text": "By Vanurtech Media | Updated December 2026 | 5 min read",
+    "bold": false,
+    "list": null
+  },
+  {
+    "style": "",
+    "text": "Suggested URL",
+    "bold": true,
+    "list": null
+  },
+  {
+    "style": "",
+    "text": "/blog/mobile-friendly-website-why-it-matters",
+    "bold": false,
+    "list": null
+  },
+  {
+    "style": "",
+    "text": "Meta title",
+    "bold": true,
+    "list": null
+  },
+  {
+    "style": "",
+    "text": "Mobile-Friendly Website: Why It Matters (and How to Fix Yours)",
+    "bold": false,
+    "list": null
+  },
+  {
+    "style": "",
+    "text": "Meta description",
+    "bold": true,
+    "list": null
+  },
+  {
+    "style": "",
+    "text": "Is your website hard to use on a phone? Learn why a mobile-friendly website matters for customers and Google, how to test yours, and 8 easy fixes.",
+    "bold": false,
+    "list": null
+  },
+  {
+    "style": "",
+    "text": "Main keyword",
+    "bold": true,
+    "list": null
+  },
+  {
+    "style": "",
+    "text": "mobile-friendly website",
+    "bold": false,
+    "list": null
+  },
+  {
+    "style": "",
+    "text": "Related keywords",
+    "bold": true,
+    "list": null
+  },
+  {
+    "style": "",
+    "text": "mobile optimization; responsive website design; website not mobile friendly; mobile website for business",
+    "bold": false,
+    "list": null
+  },
+  {
+    "style": "",
+    "text": "Hero image",
+    "bold": true,
+    "list": null
+  },
+  {
+    "style": "",
+    "text": "article3-hero-mobile-friendly-vs-not.png",
+    "bold": false,
+    "list": null
+  },
+  {
+    "style": "",
+    "text": "Alt text",
+    "bold": true,
+    "list": null
+  },
+  {
+    "style": "",
+    "text": "Two phones showing a website that is not mobile friendly and a mobile-friendly website",
+    "bold": false,
+    "list": null
+  },
+  {
+    "style": "",
+    "text": "Internal links",
+    "bold": true,
+    "list": null
+  },
+  {
+    "style": "",
+    "text": "/website-development-company-india; /contact",
+    "bold": false,
+    "list": null
+  },
+  {
+    "style": "Heading1",
+    "text": "HERO IMAGE",
+    "bold": false,
+    "list": null
+  },
+  {
+    "style": "",
+    "text": "Alt text: Two phones showing a website that is not mobile friendly and a mobile-friendly website",
+    "bold": false,
+    "list": null
+  },
+  {
+    "style": "Heading1",
+    "text": "FULL BLOG CONTENT",
+    "bold": false,
+    "list": null
+  },
+  {
+    "style": "",
+    "text": "Open your own website on your phone right now. Is the text easy to read? Can you tap the buttons without zooming? Does it open fast?",
+    "bold": false,
+    "list": null
+  },
+  {
+    "style": "",
+    "text": "If the answer is \"no\" to any of these, you are losing customers. A mobile-friendly website is no longer a \"nice to have\". It is where most of your visitors will meet your business first. Mobile optimization simply means making your site easy to read, tap, and use on a small screen.",
+    "bold": false,
+    "list": null
+  },
+  {
+    "style": "Heading2",
+    "text": "Why a mobile-friendly website matters",
+    "bold": false,
+    "list": null
+  },
+  {
+    "style": "",
+    "text": "Most people in India use their phone to go online. When they need a plumber, a school, or a software company, they search on the phone and open a few websites. They do not wait. If a page is hard to use, they press back and open the next one.",
+    "bold": false,
+    "list": null
+  },
+  {
+    "style": "",
+    "text": "That means a site that works only on a laptop is closed to many of your customers.",
+    "bold": false,
+    "list": null
+  },
+  {
+    "style": "Heading2",
+    "text": "Google looks at your mobile site first",
+    "bold": false,
+    "list": null
+  },
+  {
+    "style": "",
+    "text": "Google uses the mobile version of your pages to decide how to list them in search. This is called mobile-first indexing. So if your phone version is weak, slow, or has less content than your laptop version, it can hurt how you show up on Google.",
+    "bold": false,
+    "list": null
+  },
+  {
+    "style": "",
+    "text": "In simple words: Google checks your website the way a person with a phone sees it.",
+    "bold": false,
+    "list": null
+  },
+  {
+    "style": "Heading2",
+    "text": "6 signs your website is not mobile friendly",
+    "bold": false,
+    "list": null
+  },
+  {
+    "style": "ListBullet",
+    "text": "The text is so small that you have to zoom in to read.",
+    "bold": false,
+    "list": null
+  },
+  {
+    "style": "ListBullet",
+    "text": "You have to scroll sideways to see the whole page.",
+    "bold": false,
+    "list": null
+  },
+  {
+    "style": "ListBullet",
+    "text": "Buttons and links are too close, so you tap the wrong one.",
+    "bold": false,
+    "list": null
+  },
+  {
+    "style": "ListBullet",
+    "text": "Images are cut or too big for the screen.",
+    "bold": false,
+    "list": null
+  },
+  {
+    "style": "ListBullet",
+    "text": "A pop-up covers the whole page and is hard to close.",
+    "bold": false,
+    "list": null
+  },
+  {
+    "style": "ListBullet",
+    "text": "The page takes a long time to open on mobile data.",
+    "bold": false,
+    "list": null
+  },
+  {
+    "style": "",
+    "text": "If you see even two of these, your site needs work.",
+    "bold": false,
+    "list": null
+  },
+  {
+    "style": "Heading2",
+    "text": "How to test your website in 5 minutes",
+    "bold": false,
+    "list": null
+  },
+  {
+    "style": "ListNumber",
+    "text": "Use your own phone. Open your home page, a service page, and your contact page. Try to call, fill the form, and open the menu.",
+    "bold": false,
+    "list": null
+  },
+  {
+    "style": "ListNumber",
+    "text": "Try another phone. Ask a friend with a different phone size to open it. A site can look fine on one phone and broken on another.",
+    "bold": false,
+    "list": null
+  },
+  {
+    "style": "ListNumber",
+    "text": "Run PageSpeed Insights. Paste your web address in Google's free PageSpeed Insights tool and read the mobile result.",
+    "bold": false,
+    "list": null
+  },
+  {
+    "style": "ListNumber",
+    "text": "Use Chrome on a laptop. Right-click the page, choose Inspect, and click the small phone icon. You can see how the page looks on different phone sizes.",
+    "bold": false,
+    "list": null
+  },
+  {
+    "style": "Heading2",
+    "text": "8 easy fixes for a better mobile website",
+    "bold": false,
+    "list": null
+  },
+  {
+    "style": "ListNumber",
+    "text": "Use a responsive design. The layout should change by itself to fit any screen. Most modern websites are built this way.",
+    "bold": false,
+    "list": null
+  },
+  {
+    "style": "ListNumber",
+    "text": "Add the viewport tag. This small line of code tells the phone to show the page at the right size. Ask your developer to check that it is in your page:",
+    "bold": false,
+    "list": null
+  },
+  {
+    "style": "",
+    "text": "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">",
+    "bold": false,
+    "list": null
+  },
+  {
+    "style": "ListNumber",
+    "text": "Make text easy to read. Use a body text size around 16 pixels or bigger. Keep enough space between lines.",
+    "bold": false,
+    "list": null
+  },
+  {
+    "style": "ListNumber",
+    "text": "Make buttons easy to tap. Buttons should be big, with space around them, so a thumb can tap them without a mistake.",
+    "bold": false,
+    "list": null
+  },
+  {
+    "style": "ListNumber",
+    "text": "Make images smaller. Big photos slow down the page. Compress them before you upload, and use modern formats like WebP.",
+    "bold": false,
+    "list": null
+  },
+  {
+    "style": "ListNumber",
+    "text": "Remove annoying pop-ups. If you must use one, make it small and easy to close.",
+    "bold": false,
+    "list": null
+  },
+  {
+    "style": "ListNumber",
+    "text": "Keep the menu simple. Use a clean menu with only the main pages. Put the most important one, like Contact, where people can find it quickly.",
+    "bold": false,
+    "list": null
+  },
+  {
+    "style": "ListNumber",
+    "text": "Add a call button and a WhatsApp button. For local businesses in Odisha, many customers prefer to call or send a WhatsApp message. Make that a single tap.",
+    "bold": false,
+    "list": null
+  },
+  {
+    "style": "",
+    "text": "[Add one real example from a Vanurtech project here. Write only true details. If you cannot name the client, describe the type of business.]",
+    "bold": false,
+    "list": null
+  },
+  {
+    "style": "Heading2",
+    "text": "Responsive website or a separate mobile site?",
+    "bold": false,
+    "list": null
+  },
+  {
+    "style": "",
+    "text": "Responsive website: One site that fits every screen; lower maintenance cost; good for Google; best for most businesses.",
+    "bold": false,
+    "list": null
+  },
+  {
+    "style": "",
+    "text": "Separate mobile site: Two different sites; higher maintenance; harder to manage for Google; suitable only for rare cases.",
+    "bold": false,
+    "list": null
+  },
+  {
+    "style": "",
+    "text": "Mobile app: Separate app people install; highest cost; not a replacement for website search; best for services customers use every day.",
+    "bold": false,
+    "list": null
+  },
+  {
+    "style": "",
+    "text": "For most small and medium businesses, a responsive website is the right choice.",
+    "bold": false,
+    "list": null
+  },
+  {
+    "style": "Heading2",
+    "text": "Common mistakes to avoid",
+    "bold": false,
+    "list": null
+  },
+  {
+    "style": "ListBullet",
+    "text": "Hiding important content on the mobile version.",
+    "bold": false,
+    "list": null
+  },
+  {
+    "style": "ListBullet",
+    "text": "Using a heavy slider or video that slows the page.",
+    "bold": false,
+    "list": null
+  },
+  {
+    "style": "ListBullet",
+    "text": "Making a design that looks good on the designer's laptop but was never tested on a real phone.",
+    "bold": false,
+    "list": null
+  },
+  {
+    "style": "ListBullet",
+    "text": "Forgetting the contact form. A long form with many fields is hard to fill on a phone.",
+    "bold": false,
+    "list": null
+  },
+  {
+    "style": "Heading2",
+    "text": "Quick checklist",
+    "bold": false,
+    "list": null
+  },
+  {
+    "style": "ListBullet",
+    "text": "Text is readable without zooming.",
+    "bold": false,
+    "list": null
+  },
+  {
+    "style": "ListBullet",
+    "text": "No sideways scrolling.",
+    "bold": false,
+    "list": null
+  },
+  {
+    "style": "ListBullet",
+    "text": "Buttons are big and easy to tap.",
+    "bold": false,
+    "list": null
+  },
+  {
+    "style": "ListBullet",
+    "text": "Page opens fast on mobile data.",
+    "bold": false,
+    "list": null
+  },
+  {
+    "style": "ListBullet",
+    "text": "Call and WhatsApp buttons work.",
+    "bold": false,
+    "list": null
+  },
+  {
+    "style": "ListBullet",
+    "text": "Forms are short.",
+    "bold": false,
+    "list": null
+  },
+  {
+    "style": "ListBullet",
+    "text": "Tested on at least two different phones.",
+    "bold": false,
+    "list": null
+  },
+  {
+    "style": "Heading2",
+    "text": "Common questions",
+    "bold": false,
+    "list": null
+  },
+  {
+    "style": "",
+    "text": "Does a mobile-friendly website help my Google ranking? It helps. Google checks the mobile version of your pages first, and a site that is hard to use on a phone can lose visitors quickly. A good mobile site does not guarantee page one, but a bad one makes it harder.",
+    "bold": false,
+    "list": null
+  },
+  {
+    "style": "",
+    "text": "How much does it cost to make my website mobile friendly? It depends on how your site is built. Some sites need small fixes. Old sites often need a new design. Ask for a written quote that says exactly what will be changed.",
+    "bold": false,
+    "list": null
+  },
+  {
+    "style": "",
+    "text": "Do I need a mobile app? Most businesses do not. A fast, responsive website is enough to start. An app makes sense when customers use your service every day.",
+    "bold": false,
+    "list": null
+  },
+  {
+    "style": "Heading2",
+    "text": "Need help with your website?",
+    "bold": false,
+    "list": null
+  },
+  {
+    "style": "",
+    "text": "If your website is hard to use on a phone, we can check it and tell you what to fix first. The Vanurtech Media team is in Bhubaneswar. You can call us or book a free consultation.",
+    "bold": false,
+    "list": null
+  },
+  {
+    "style": "Heading1",
+    "text": "DEVELOPER CHECKLIST",
+    "bold": false,
+    "list": null
+  },
+  {
+    "style": "ListBullet",
+    "text": "Use the suggested URL, SEO title, meta description, and main keyword.",
+    "bold": false,
+    "list": null
+  },
+  {
+    "style": "ListBullet",
+    "text": "Keep one H1 on the page and use H2/H3 headings in order.",
+    "bold": false,
+    "list": null
+  },
+  {
+    "style": "ListBullet",
+    "text": "Add the supplied hero image with the alt text shown above.",
+    "bold": false,
+    "list": null
+  },
+  {
+    "style": "ListBullet",
+    "text": "Add the listed internal links and verify that each link works.",
+    "bold": false,
+    "list": null
+  },
+  {
+    "style": "ListBullet",
+    "text": "Make the page mobile-friendly and test the CTA/contact form.",
+    "bold": false,
+    "list": null
+  },
+  {
+    "style": "ListBullet",
+    "text": "Do not publish bracketed real-project placeholders. Replace with true approved details or remove them.",
+    "bold": false,
+    "list": null
+  },
+  {
+    "style": "ListBullet",
+    "text": "Check canonical URL, Article/BlogPosting schema, sitemap inclusion, and page loading before publishing.",
+    "bold": false,
+    "list": null
+  }
+]

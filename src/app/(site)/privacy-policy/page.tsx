@@ -5,6 +5,9 @@ import PageLoader from '@/components/PageLoader';
 export const metadata = {
   title: "Privacy Policy | Vanurtech Media Pvt. Ltd.",
   description: "Read our privacy policy to understand how Vanurtech Media Pvt. Ltd. collects, uses, and protects your personal data.",
+  alternates: {
+    canonical: "/privacy-policy",
+  },
 };
 
 const PrivacyPolicy = () => {

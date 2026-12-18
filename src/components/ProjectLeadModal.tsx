@@ -1,9 +1,10 @@
 "use client";
 
-import React, { useEffect, useRef, useState } from "react";
+import React, { useEffect, useState } from "react";
 import { createPortal } from "react-dom";
 import { AnimatePresence, motion } from "framer-motion";
-import { COUNTRIES } from "@/constants/countries";
+import { getCountryByLabel } from "@/constants/countries";
+import { CountryCodeSelect } from "@/components/CountryCodeSelect";
 
 const API_BASE = "https://vanurtech-backend-admin-2-8vsl.onrender.com";
 const LEAD_TOKEN_KEY = "leadToken";
@@ -50,14 +51,12 @@ export function ProjectLeadModal({
   const [name, setName] = useState("");
   const [phone, setPhone] = useState("");
   const [countryLabel, setCountryLabel] = useState("IN");
-  const [isDropdownOpen, setIsDropdownOpen] = useState(false);
-  const dropdownRef = useRef<HTMLDivElement>(null);
   const [loading, setLoading] = useState(false);
   const [formError, setFormError] = useState("");
   const [submitted, setSubmitted] = useState(false);
   const [mounted, setMounted] = useState(false);
 
-  const selectedCountry = COUNTRIES.find((c) => c.label === countryLabel) || COUNTRIES[0];
+  const selectedCountry = getCountryByLabel(countryLabel);
 
   useEffect(() => {
     setMounted(true);
@@ -68,16 +67,6 @@ export function ProjectLeadModal({
     setSubmitted(false);
     setFormError("");
   }, [open]);
-
-  useEffect(() => {
-    function handleClickOutside(event: MouseEvent) {
-      if (dropdownRef.current && !dropdownRef.current.contains(event.target as Node)) {
-        setIsDropdownOpen(false);
-      }
-    }
-    document.addEventListener("mousedown", handleClickOutside);
-    return () => document.removeEventListener("mousedown", handleClickOutside);
-  }, []);
 
   const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
@@ -193,41 +182,7 @@ export function ProjectLeadModal({
             />
 
             <div className="flex items-end gap-3">
-              <div className="relative w-[90px] shrink-0" ref={dropdownRef}>
-                <button
-                  type="button"
-                  onClick={() => setIsDropdownOpen(!isDropdownOpen)}
-                  className="flex h-[42px] w-full items-center justify-between border-b border-white/30 bg-transparent px-1 pb-1 text-white outline-none transition-colors focus:border-purple-500"
-                >
-                  <img src={selectedCountry.flag} alt="" className="h-auto w-5 shrink-0 rounded-[2px] object-cover" />
-                  <span className="text-sm font-medium">{selectedCountry.code}</span>
-                  <svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className="ml-1 shrink-0 text-white/60"><path d="m6 9 6 6 6-6" /></svg>
-                </button>
-                <AnimatePresence>
-                  {isDropdownOpen && (
-                    <motion.ul
-                      initial={{ opacity: 0, y: -10 }}
-                      animate={{ opacity: 1, y: 0 }}
-                      exit={{ opacity: 0, y: -10 }}
-                      className="custom-scrollbar absolute left-0 top-[calc(100%+4px)] z-[100] max-h-48 w-[160px] overflow-y-auto rounded-xl border border-purple-500/30 bg-[#14001f] p-2 shadow-2xl"
-                    >
-                      {COUNTRIES.map((c) => (
-                        <li
-                          key={c.label}
-                          onClick={() => {
-                            setCountryLabel(c.label);
-                            setIsDropdownOpen(false);
-                          }}
-                          className="flex cursor-pointer items-center gap-3 rounded-lg p-2 transition-colors hover:bg-purple-500/20"
-                        >
-                          <img src={c.flag} alt="" className="h-auto w-6 rounded-[2px] object-cover" />
-                          <span className="text-sm font-medium text-white">{c.code} ({c.label})</span>
-                        </li>
-                      ))}
-                    </motion.ul>
-                  )}
-                </AnimatePresence>
-              </div>
+              <CountryCodeSelect value={countryLabel} onChange={setCountryLabel} variant="underline" />
               <input
                 value={phone}
                 onChange={(e) => setPhone(e.target.value)}
@@ -265,3 +220,5 @@ export function ProjectLeadModal({
     document.body
   );
 }
+
+export default ProjectLeadModal;

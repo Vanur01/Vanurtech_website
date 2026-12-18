@@ -41,9 +41,9 @@ export default function PageLoader() {
     <AnimatePresence>
       {isLoading && (
         <motion.div
-          initial={{ opacity: 1 }}
-          exit={{ opacity: 0 }}
-          transition={{ duration: 0.5 }}
+          initial={{ opacity: 1, y: 0 }}
+          exit={{ opacity: 0, y: -32 }}
+          transition={{ duration: 0.9, ease: [0.22, 1, 0.36, 1] }}
           className="fixed inset-0 z-9999 flex items-center justify-center"
           style={{ backgroundColor: '#0A0012' }}
         >

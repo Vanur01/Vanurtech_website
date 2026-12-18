@@ -2,4 +2,4 @@
 User-agent: *
 Disallow: 
 Disallow: /cgi-bin/
-Sitemap: https://www.vanurmedia.com/
+Sitemap: https://www.vanurmedia.com/sitemap.xml

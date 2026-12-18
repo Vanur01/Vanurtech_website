@@ -1,28 +1,21 @@
 import { MetadataRoute } from 'next'
- 
+import blogDataJSON from '@/data/blogData'
+import { INDEXABLE_ROUTES, SITE_URL } from '@/lib/site'
+
 export default function sitemap(): MetadataRoute.Sitemap {
-  const baseUrl = 'https://www.vanurmedia.com'
-  
-  // List of all internal pages
-  const routes = [
-    '',
-    '/about',
-    '/services',
-    '/work',
-    '/contact',
-    '/crm-development-company-india',
-    '/ai-business-automation-india',
-    '/saas-development-company-india',
-    '/website-development-company-india',
-    '/seo-services-india',
-    '/graphic-design-services-india',
-    '/blog',
-  ]
- 
+  const blogSlugs =
+    blogDataJSON.success && blogDataJSON.result?.blogs
+      ? blogDataJSON.result.blogs
+          .filter((b) => b.status === 'published' && b.slug)
+          .map((b) => `/blog/${b.slug}`)
+      : []
+
+  const routes = [...INDEXABLE_ROUTES, ...blogSlugs]
+
   return routes.map((route) => ({
-    url: `${baseUrl}${route}`,
+    url: route === '' ? SITE_URL : `${SITE_URL}${route}`,
     lastModified: new Date(),
-    changeFrequency: route === '' ? 'daily' : 'weekly' as any,
-    priority: route === '' ? 1 : 0.8,
+    changeFrequency: route === '' ? 'daily' : route.startsWith('/blog/') ? 'monthly' : 'weekly',
+    priority: route === '' ? 1 : route.startsWith('/blog/') ? 0.6 : 0.8,
   }))
 }

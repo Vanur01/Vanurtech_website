@@ -1,12 +1,6 @@
 "use client";
 import React from "react";
-import {
-  motion,
-  useScroll,
-  useTransform,
-  useSpring,
-  MotionValue,
-} from "framer-motion";
+import { motion, useScroll, useTransform, MotionValue } from "framer-motion";
 import Image from "next/image";
 import Link from "next/link";
 import { hasValidLeadAccess, ProjectLeadModal } from "@/components/ProjectLeadModal";
@@ -30,38 +24,30 @@ export const HeroParallax = ({
     offset: ["start start", "end start"],
   });
 
-  const springConfig = { stiffness: 300, damping: 30, bounce: 100 };
+  // Direct scroll mapping (no spring lag) + eased keyframes for smoother handoff
+  const translateX = useTransform(scrollYProgress, [0, 0.45, 1], [0, 380, 1000]);
+  const translateXReverse = useTransform(scrollYProgress, [0, 0.45, 1], [0, -380, -1000]);
+  const rotateX = useTransform(scrollYProgress, [0, 0.35, 0.75, 1], [15, 8, 2, 0]);
+  const rotateZ = useTransform(scrollYProgress, [0, 0.35, 0.75, 1], [20, 10, 3, 0]);
+  const opacity = useTransform(scrollYProgress, [0, 0.25, 0.55, 1], [0.2, 0.5, 0.85, 1]);
+  const translateY = useTransform(scrollYProgress, [0, 0.3, 0.65, 1], [-700, -280, 40, 200]);
 
-  const translateX = useSpring(
-    useTransform(scrollYProgress, [0, 1], [0, 1000]),
-    springConfig
-  );
-  const translateXReverse = useSpring(
-    useTransform(scrollYProgress, [0, 1], [0, -1000]),
-    springConfig
-  );
-  const rotateX = useSpring(
-    useTransform(scrollYProgress, [0, 0.2], [15, 0]),
-    springConfig
-  );
-  const opacity = useSpring(
-    useTransform(scrollYProgress, [0, 0.2], [0.2, 1]),
-    springConfig
-  );
-  const rotateZ = useSpring(
-    useTransform(scrollYProgress, [0, 0.2], [20, 0]),
-    springConfig
-  );
-  const translateY = useSpring(
-    useTransform(scrollYProgress, [0, 0.2], [-700, 200]),
-    springConfig
-  );
+  const headerOpacity = useTransform(scrollYProgress, [0, 0.2, 0.38], [1, 0.55, 0]);
+  const headerY = useTransform(scrollYProgress, [0, 0.38], [0, -100]);
+  const headerScale = useTransform(scrollYProgress, [0, 0.38], [1, 0.94]);
+  const sectionFade = useTransform(scrollYProgress, [0.55, 0.95], [0, 1]);
+
   return (
     <div
       ref={ref}
       className="h-[200vh] sm:h-[220vh] md:h-[240vh] lg:h-[270vh] overflow-hidden antialiased relative flex flex-col self-auto perspective-[1000px] transform-3d"
     >
-      <Header onConsultClick={onConsultClick} />
+      <motion.div
+        style={{ opacity: headerOpacity, y: headerY, scale: headerScale }}
+        className="relative z-50 origin-center will-change-transform"
+      >
+        <Header onConsultClick={onConsultClick} />
+      </motion.div>
       <motion.div
         style={{
           rotateX,
@@ -69,7 +55,7 @@ export const HeroParallax = ({
           translateY,
           opacity,
         }}
-        className=""
+        className="relative z-20"
       >
         <motion.div className="flex flex-row-reverse space-x-reverse space-x-4 sm:space-x-6 md:space-x-8 lg:space-x-12 xl:space-x-20 mb-6 sm:mb-8 md:mb-10 lg:mb-16 xl:mb-20">
           {firstRow.map((product) => (
@@ -90,6 +76,11 @@ export const HeroParallax = ({
           ))}
         </motion.div>
       </motion.div>
+      <motion.div
+        aria-hidden
+        style={{ opacity: sectionFade }}
+        className="pointer-events-none absolute inset-x-0 bottom-0 z-[70] h-[28vh] bg-linear-to-t from-[#0B0011] from-30% via-[#0B0011]/75 to-transparent"
+      />
     </div>
   );
 };
@@ -175,7 +166,7 @@ export const Header = ({ onConsultClick }: { onConsultClick?: () => void }) => {
             Get Free Consultation
           </button>
           <Link
-            href="/projects"
+            href="/work"
             className="px-6 py-3 sm:px-8 rounded-full border border-white/10 bg-white/5 text-white text-sm font-semibold backdrop-blur-md transition-all hover:bg-white/10 hover:border-white/30 active:scale-95 flex items-center gap-2"
           >
             <Briefcase className="w-4 h-4" />

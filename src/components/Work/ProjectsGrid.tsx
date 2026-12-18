@@ -1,10 +1,11 @@
 "use client";
 
-import React, { useState, useEffect, useRef } from 'react';
+import React, { useState, useEffect } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { ExternalLink } from 'lucide-react';
 // import { projectApi, Project, categoryApi, Category } from '@/api';
-import { COUNTRIES } from "@/constants/countries";
+import { getCountryByLabel } from "@/constants/countries";
+import { CountryCodeSelect } from "@/components/CountryCodeSelect";
 import productDataJSON from '@/data/productData';
 import categoryDataJSON from '@/data/catagoriesData';
 
@@ -397,23 +398,11 @@ function ProjectCard({ project, hoveredCard, setHoveredCard }: ProjectCardProps)
   const [name, setName] = useState("");
   const [phone, setPhone] = useState("");
   const [countryLabel, setCountryLabel] = useState("IN");
-  const [isDropdownOpen, setIsDropdownOpen] = useState(false);
-  const dropdownRef = useRef<HTMLDivElement>(null);
   const [loading, setLoading] = useState(false);
   const [formError, setFormError] = useState("");
   const [formSuccess, setFormSuccess] = useState("");
 
-  const selectedCountry = COUNTRIES.find(c => c.label === countryLabel) || COUNTRIES[0];
-
-  useEffect(() => {
-    function handleClickOutside(event: MouseEvent) {
-      if (dropdownRef.current && !dropdownRef.current.contains(event.target as Node)) {
-        setIsDropdownOpen(false);
-      }
-    }
-    document.addEventListener("mousedown", handleClickOutside);
-    return () => document.removeEventListener("mousedown", handleClickOutside);
-  }, []);
+  const selectedCountry = getCountryByLabel(countryLabel);
 
   const handleVisitClick = (website: string) => {
     const hasAccess = hasValidLeadAccess();
@@ -595,42 +584,7 @@ Please share more details.`;
             />
 
             <div className="flex items-end gap-3">
-              <div className="relative shrink-0 w-[90px]" ref={dropdownRef}>
-                <button
-                  type="button"
-                  onClick={() => setIsDropdownOpen(!isDropdownOpen)}
-                  className="w-full h-[42px] bg-transparent border-b border-white/30 text-white outline-none flex items-center justify-between pb-1 px-1"
-                >
-                  <img src={selectedCountry.flag} alt="flag" className="w-5 h-auto rounded-[2px] object-cover shrink-0" />
-                  <span className="text-sm font-medium">{selectedCountry.code}</span>
-                  <svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className="text-white/60 shrink-0 ml-1"><path d="m6 9 6 6 6-6" /></svg>
-                </button>
-                <AnimatePresence>
-                  {isDropdownOpen && (
-                    <motion.ul
-                      initial={{ opacity: 0, y: -10 }}
-                      animate={{ opacity: 1, y: 0 }}
-                      exit={{ opacity: 0, y: -10 }}
-                      className="absolute top-[calc(100%+4px)] left-0 w-[160px] max-h-48 overflow-y-auto bg-[#14001f] border border-purple-500/30 rounded-xl shadow-2xl z-[100] p-2 custom-scrollbar"
-                    >
-                      {COUNTRIES.map((c) => (
-                        <li
-                          key={c.label}
-                          onClick={() => {
-                            setCountryLabel(c.label);
-                            setIsDropdownOpen(false);
-                          }}
-                          className="flex items-center gap-3 p-2 hover:bg-purple-500/20 rounded-lg cursor-pointer transition-colors"
-                        >
-                          <img src={c.flag} alt="flag" className="w-6 h-auto rounded-[2px] object-cover" />
-                          <span className="text-white text-sm font-medium">{c.code} ({c.label})</span>
-                        </li>
-                      ))}
-                      <li className="h-2 w-full shrink-0" aria-hidden="true" />
-                    </motion.ul>
-                  )}
-                </AnimatePresence>
-              </div>
+              <CountryCodeSelect value={countryLabel} onChange={setCountryLabel} variant="underline" />
               <input
                 value={phone}
                 onChange={(e) => setPhone(e.target.value)}

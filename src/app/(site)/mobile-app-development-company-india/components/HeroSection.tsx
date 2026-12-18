@@ -119,7 +119,7 @@ export function HeroSection({ onConsultClick }: { onConsultClick?: () => void })
               <ArrowRight size={20} />
             </button>
             <Link
-              href="/projects"
+              href="/work"
               className="w-full sm:w-auto px-5 sm:px-8 py-3 sm:py-4 bg-white/5 hover:bg-white/10 hover:border-white/30 border border-white/10 rounded-full text-white font-semibold text-sm sm:text-base transition-all duration-300 backdrop-blur-sm text-center whitespace-nowrap"
             >
               Our App Portfolio

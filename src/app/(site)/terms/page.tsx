@@ -5,6 +5,9 @@ import PageLoader from '@/components/PageLoader';
 export const metadata = {
   title: "Terms of Service | Vanurtech Media Pvt. Ltd.",
   description: "Read the terms of service for using Vanurtech Media Pvt. Ltd.'s website and services.",
+  alternates: {
+    canonical: "/terms",
+  },
 };
 
 const TermsOfService = () => {

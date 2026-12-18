@@ -1,0 +1,368 @@
+[
+  {
+    "style": "",
+    "text": "VANURTECH MEDIA — BLOG 1",
+    "bold": true,
+    "list": null
+  },
+  {
+    "style": "Title",
+    "text": "Website Not Showing on Google? 7 Real Reasons and How to Fix Each One",
+    "bold": false,
+    "list": null
+  },
+  {
+    "style": "Heading1",
+    "text": "SEO DETAILS FOR DEVELOPER",
+    "bold": false,
+    "list": null
+  },
+  {
+    "style": "",
+    "text": "Byline / Date",
+    "bold": true,
+    "list": null
+  },
+  {
+    "style": "",
+    "text": "By Vanurtech Media | Updated December 2026 | 6 min read",
+    "bold": false,
+    "list": null
+  },
+  {
+    "style": "",
+    "text": "Suggested URL",
+    "bold": true,
+    "list": null
+  },
+  {
+    "style": "",
+    "text": "/blog/website-not-showing-on-google",
+    "bold": false,
+    "list": null
+  },
+  {
+    "style": "",
+    "text": "Meta title",
+    "bold": true,
+    "list": null
+  },
+  {
+    "style": "",
+    "text": "Website Not Showing on Google? 7 Reasons and Fixes (2026)",
+    "bold": false,
+    "list": null
+  },
+  {
+    "style": "",
+    "text": "Meta description",
+    "bold": true,
+    "list": null
+  },
+  {
+    "style": "",
+    "text": "Your website is live but missing from Google? Check these 7 common causes, from a forgotten noindex tag to robots.txt mistakes, and fix them step by step.",
+    "bold": false,
+    "list": null
+  },
+  {
+    "style": "",
+    "text": "Main keyword",
+    "bold": true,
+    "list": null
+  },
+  {
+    "style": "",
+    "text": "Website Not Showing on Google",
+    "bold": false,
+    "list": null
+  },
+  {
+    "style": "",
+    "text": "Related keywords",
+    "bold": true,
+    "list": null
+  },
+  {
+    "style": "",
+    "text": "Website not indexed by Google; How to index website on Google; Google Search Console indexing; Website indexing problems; Google not crawling my website",
+    "bold": false,
+    "list": null
+  },
+  {
+    "style": "",
+    "text": "Hero image",
+    "bold": true,
+    "list": null
+  },
+  {
+    "style": "",
+    "text": "article1-hero-google-site-search.png",
+    "bold": false,
+    "list": null
+  },
+  {
+    "style": "",
+    "text": "Alt text",
+    "bold": true,
+    "list": null
+  },
+  {
+    "style": "",
+    "text": "Google search for site:yourbusiness.in showing zero results",
+    "bold": false,
+    "list": null
+  },
+  {
+    "style": "",
+    "text": "Internal links",
+    "bold": true,
+    "list": null
+  },
+  {
+    "style": "",
+    "text": "SEO Services; Website Development (use approved live URLs)",
+    "bold": false,
+    "list": null
+  },
+  {
+    "style": "Heading1",
+    "text": "HERO IMAGE",
+    "bold": false,
+    "list": null
+  },
+  {
+    "style": "",
+    "text": "Alt text: Google search for site:yourbusiness.in showing zero results",
+    "bold": false,
+    "list": null
+  },
+  {
+    "style": "Heading1",
+    "text": "FULL BLOG CONTENT",
+    "bold": false,
+    "list": null
+  },
+  {
+    "style": "",
+    "text": "IMPORTANT: The exact full approved Blog 1 article text is not available in the current conversation extract. The following is a content structure only. Please insert the original approved full article before publishing.",
+    "bold": false,
+    "list": null
+  },
+  {
+    "style": "Heading2",
+    "text": "Introduction",
+    "bold": false,
+    "list": null
+  },
+  {
+    "style": "",
+    "text": "Explain that a website can be live but not appear in Google, and that indexing problems can have several causes. Keep the tone simple and practical.",
+    "bold": false,
+    "list": null
+  },
+  {
+    "style": "Heading2",
+    "text": "1. First check: site:yourdomain.com",
+    "bold": false,
+    "list": null
+  },
+  {
+    "style": "",
+    "text": "Show readers how to use a site: search to see whether Google has indexed pages. Explain that this is a quick check, not a complete indexing report.",
+    "bold": false,
+    "list": null
+  },
+  {
+    "style": "Heading2",
+    "text": "2. Your website is new",
+    "bold": false,
+    "list": null
+  },
+  {
+    "style": "",
+    "text": "Explain that Google may need time to discover and process a new website. Recommend submitting the sitemap in Google Search Console and requesting indexing for important pages.",
+    "bold": false,
+    "list": null
+  },
+  {
+    "style": "Heading2",
+    "text": "3. A noindex tag was left on after development",
+    "bold": false,
+    "list": null
+  },
+  {
+    "style": "",
+    "text": "Explain that a noindex directive can prevent a page from appearing in search, and tell readers to ask their developer to check page source and SEO settings.",
+    "bold": false,
+    "list": null
+  },
+  {
+    "style": "Heading2",
+    "text": "4. robots.txt is blocking Google",
+    "bold": false,
+    "list": null
+  },
+  {
+    "style": "",
+    "text": "Explain how a robots.txt rule can block crawling and why the file should be checked carefully before changing it.",
+    "bold": false,
+    "list": null
+  },
+  {
+    "style": "Heading2",
+    "text": "5. Google cannot find your pages",
+    "bold": false,
+    "list": null
+  },
+  {
+    "style": "",
+    "text": "Explain internal links and XML sitemaps as ways to help Google discover important pages.",
+    "bold": false,
+    "list": null
+  },
+  {
+    "style": "Heading2",
+    "text": "6. Crawled – currently not indexed",
+    "bold": false,
+    "list": null
+  },
+  {
+    "style": "",
+    "text": "Explain that crawling does not guarantee indexing. Recommend improving page usefulness, uniqueness, and internal linking rather than repeatedly requesting indexing.",
+    "bold": false,
+    "list": null
+  },
+  {
+    "style": "Heading2",
+    "text": "7. JavaScript-rendered content",
+    "bold": false,
+    "list": null
+  },
+  {
+    "style": "",
+    "text": "Explain that important content should be accessible to search engines after rendering, and recommend developer testing.",
+    "bold": false,
+    "list": null
+  },
+  {
+    "style": "Heading2",
+    "text": "Domain, canonical, and security checks",
+    "bold": false,
+    "list": null
+  },
+  {
+    "style": "",
+    "text": "Cover incorrect canonical URLs, domain variants, redirects, and HTTPS/security problems as additional checks.",
+    "bold": false,
+    "list": null
+  },
+  {
+    "style": "Heading2",
+    "text": "Local businesses in Odisha",
+    "bold": false,
+    "list": null
+  },
+  {
+    "style": "",
+    "text": "Include the local-business guidance from the original article, using accurate city/service details and natural language.",
+    "bold": false,
+    "list": null
+  },
+  {
+    "style": "Heading2",
+    "text": "10-minute checklist",
+    "bold": false,
+    "list": null
+  },
+  {
+    "style": "",
+    "text": "Include a short checklist for Search Console, sitemap, robots.txt, noindex, canonical, internal links, and important page content.",
+    "bold": false,
+    "list": null
+  },
+  {
+    "style": "Heading2",
+    "text": "How long until a website appears on Google?",
+    "bold": false,
+    "list": null
+  },
+  {
+    "style": "",
+    "text": "Set realistic expectations and do not promise a fixed indexing date or ranking.",
+    "bold": false,
+    "list": null
+  },
+  {
+    "style": "Heading2",
+    "text": "Common questions",
+    "bold": false,
+    "list": null
+  },
+  {
+    "style": "",
+    "text": "Include the FAQs from the approved original article.",
+    "bold": false,
+    "list": null
+  },
+  {
+    "style": "Heading2",
+    "text": "Talk to us",
+    "bold": false,
+    "list": null
+  },
+  {
+    "style": "",
+    "text": "Close with the Vanurtech Media consultation CTA and a working contact link.",
+    "bold": false,
+    "list": null
+  },
+  {
+    "style": "Heading1",
+    "text": "DEVELOPER CHECKLIST",
+    "bold": false,
+    "list": null
+  },
+  {
+    "style": "ListBullet",
+    "text": "Use the suggested URL, SEO title, meta description, and main keyword.",
+    "bold": false,
+    "list": null
+  },
+  {
+    "style": "ListBullet",
+    "text": "Keep one H1 on the page and use H2/H3 headings in order.",
+    "bold": false,
+    "list": null
+  },
+  {
+    "style": "ListBullet",
+    "text": "Add the supplied hero image with the alt text shown above.",
+    "bold": false,
+    "list": null
+  },
+  {
+    "style": "ListBullet",
+    "text": "Add the listed internal links and verify that each link works.",
+    "bold": false,
+    "list": null
+  },
+  {
+    "style": "ListBullet",
+    "text": "Make the page mobile-friendly and test the CTA/contact form.",
+    "bold": false,
+    "list": null
+  },
+  {
+    "style": "ListBullet",
+    "text": "Do not publish bracketed real-project placeholders. Replace with true approved details or remove them.",
+    "bold": false,
+    "list": null
+  },
+  {
+    "style": "ListBullet",
+    "text": "Check canonical URL, Article/BlogPosting schema, sitemap inclusion, and page loading before publishing.",
+    "bold": false,
+    "list": null
+  }
+]

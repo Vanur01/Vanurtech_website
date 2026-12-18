@@ -1,6 +1,6 @@
 "use client";
 
-import React, { useState, useRef, useEffect } from "react";
+import React, { useState } from "react";
 import {
   Rocket,
   Phone,
@@ -15,7 +15,8 @@ import {
 } from "lucide-react";
 import { ctaApi } from "@/api";
 import { motion, AnimatePresence } from "framer-motion";
-import { COUNTRIES } from "@/constants/countries";
+import { getCountryByLabel } from "@/constants/countries";
+import { CountryCodeSelect } from "@/components/CountryCodeSelect";
 
 interface CTAModalProps {
   isOpen: boolean;
@@ -25,20 +26,8 @@ console.log(CTAModal);
 console.log("CTA Modal");
 export function CTAModal({ isOpen, onClose }: CTAModalProps) {
   const [countryLabel, setCountryLabel] = useState("IN");
-  const selectedCountry = COUNTRIES.find(c => c.label === countryLabel) || COUNTRIES[0];
+  const selectedCountry = getCountryByLabel(countryLabel);
   const [mobile, setMobile] = useState("");
-  const [isDropdownOpen, setIsDropdownOpen] = useState(false);
-  const dropdownRef = useRef<HTMLDivElement>(null);
-
-  useEffect(() => {
-    function handleClickOutside(event: MouseEvent) {
-      if (dropdownRef.current && !dropdownRef.current.contains(event.target as Node)) {
-        setIsDropdownOpen(false);
-      }
-    }
-    document.addEventListener("mousedown", handleClickOutside);
-    return () => document.removeEventListener("mousedown", handleClickOutside);
-  }, []);
 
   const [name, setName] = useState("");
   const [isSubmitting, setIsSubmitting] = useState(false);
@@ -187,48 +176,7 @@ export function CTAModal({ isOpen, onClose }: CTAModalProps) {
               </div>
 
               <div className="flex gap-2 sm:gap-3">
-                <div className="relative w-[100px] sm:w-[115px] shrink-0" ref={dropdownRef}>
-                  <button
-                    type="button"
-                    onClick={() => setIsDropdownOpen(!isDropdownOpen)}
-                    className="w-full h-full bg-purple-900/10 border border-purple-500/10 rounded-2xl py-4 px-3 sm:px-4 text-white text-sm sm:text-base focus:outline-none focus:ring-1 focus:ring-purple-500/50 transition-all flex items-center justify-between"
-                  >
-                    <img
-                      src={selectedCountry.flag}
-                      alt="flag"
-                      className="w-5 sm:w-6 h-auto rounded-[2px] object-cover shrink-0"
-                    />
-                    <span className="font-medium tracking-tight mx-1">{selectedCountry.code}</span>
-                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className="text-purple-400 shrink-0"><path d="m6 9 6 6 6-6" /></svg>
-                  </button>
-
-                  <AnimatePresence>
-                    {isDropdownOpen && (
-                      <motion.ul
-                        initial={{ opacity: 0, y: -10 }}
-                        animate={{ opacity: 1, y: 0 }}
-                        exit={{ opacity: 0, y: -10 }}
-                        className="absolute top-[calc(100%+8px)] left-0 mt-0 w-[140px] sm:w-[160px] max-h-52 overflow-y-auto bg-[#0B0011] border border-purple-500/20 rounded-xl shadow-2xl z-[100] p-2 custom-scrollbar"
-                      >
-                        {COUNTRIES.map((c) => (
-                          <li
-                            key={c.label}
-                            onClick={() => {
-                              setCountryLabel(c.label);
-                              setIsDropdownOpen(false);
-                            }}
-                            className="flex items-center gap-3 p-3 hover:bg-purple-500/20 rounded-lg cursor-pointer transition-colors"
-                          >
-                            <img src={c.flag} alt="flag" className="w-6 h-auto rounded-[2px] object-cover" />
-                            <span className="text-white text-sm font-medium">{c.code} ({c.label})</span>
-                          </li>
-                        ))}
-                        {/* Spacer to ensure the last item is fully visible and not cut off by padding */}
-                        <li className="h-2 w-full shrink-0" aria-hidden="true" />
-                      </motion.ul>
-                    )}
-                  </AnimatePresence>
-                </div>
+                <CountryCodeSelect value={countryLabel} onChange={setCountryLabel} variant="rounded" />
                 <div className="relative group flex-1">
                   <div className="absolute left-4 top-1/2 -translate-y-1/2 text-purple-400">
                     <Phone size={18} />

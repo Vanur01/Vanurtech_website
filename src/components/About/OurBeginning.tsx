@@ -1,7 +1,9 @@
 import React from 'react';
 import { motion } from 'framer-motion';
 import { Sparkles } from 'lucide-react';
-import Image from 'next/image';
+import { AboutFeaturePhoto } from "./AboutImageGallery";
+
+import { ABOUT_STORY_IMAGE } from "@/lib/aboutImages";
 
 export default function OurBeginning() {
   return (
@@ -12,23 +14,12 @@ export default function OurBeginning() {
       <div className="max-w-7xl w-full relative z-10">
         <div className="flex flex-col lg:flex-row items-center gap-6 lg:gap-20">
           {/* Story Image */}
-          <motion.div
-            initial={{ opacity: 0, x: -50 }}
-            whileInView={{ opacity: 1, x: 0 }}
-            viewport={{ once: true }}
-            transition={{ duration: 1, ease: "easeOut" }}
-            className="hidden lg:block relative shrink-0"
-          >
-            <div className="absolute -inset-px bg-linear-to-r from-purple-500 via-pink-500 to-purple-500 rounded-[2.5rem] opacity-100 blur-[1px]" />
-            <div className="relative rounded-[2.4rem] overflow-hidden bg-[#0A0012]">
-              <img
-                src="/images/about/WhatsApp Image 2026-04-15 at 3.31.34 PM (1).jpeg"
-                alt="Our Story"
-                className="w-[280px] sm:w-[380px] md:w-[460px] h-[320px] sm:h-[420px] md:h-[500px] object-cover"
-              />
-              <div className="absolute inset-0 bg-linear-to-t from-[#0A0012] via-transparent to-transparent opacity-60" />
-            </div>
-          </motion.div>
+          <AboutFeaturePhoto
+            src={ABOUT_STORY_IMAGE}
+            alt="Vanurtech team members smiling together in the office"
+            objectPosition="center"
+            className="w-full max-w-xl shrink-0 lg:max-w-md xl:max-w-lg"
+          />
 
           {/* Content */}
           <div className="flex-1 text-center lg:text-left">

@@ -193,3 +193,9 @@ export const COUNTRIES = [
   { code: "+260", label: "ZM", flag: "https://flagcdn.com/w20/zm.png" },
   { code: "+263", label: "ZW", flag: "https://flagcdn.com/w20/zw.png" }
 ];
+
+export type Country = (typeof COUNTRIES)[number];
+
+export function getCountryByLabel(label: string): Country {
+  return COUNTRIES.find((c) => c.label === label) ?? COUNTRIES.find((c) => c.label === "IN")!;
+}

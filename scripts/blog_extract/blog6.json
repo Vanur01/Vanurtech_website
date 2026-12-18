@@ -1,0 +1,590 @@
+[
+  {
+    "style": "",
+    "text": "VANURTECH MEDIA — BLOG 6",
+    "bold": true,
+    "list": null
+  },
+  {
+    "style": "Title",
+    "text": "Website Speed and Sales: How a Fast Website Helps You Earn More",
+    "bold": false,
+    "list": null
+  },
+  {
+    "style": "Heading1",
+    "text": "SEO DETAILS FOR DEVELOPER",
+    "bold": false,
+    "list": null
+  },
+  {
+    "style": "",
+    "text": "Byline / Date",
+    "bold": true,
+    "list": null
+  },
+  {
+    "style": "",
+    "text": "By Vanurtech Media | Updated December 2026 | 5 min read",
+    "bold": false,
+    "list": null
+  },
+  {
+    "style": "",
+    "text": "Suggested URL",
+    "bold": true,
+    "list": null
+  },
+  {
+    "style": "",
+    "text": "/blog/website-speed-and-sales",
+    "bold": false,
+    "list": null
+  },
+  {
+    "style": "",
+    "text": "Meta title",
+    "bold": true,
+    "list": null
+  },
+  {
+    "style": "",
+    "text": "Website Speed and Sales: Why a Fast Website Earns More",
+    "bold": false,
+    "list": null
+  },
+  {
+    "style": "",
+    "text": "Meta description",
+    "bold": true,
+    "list": null
+  },
+  {
+    "style": "",
+    "text": "Does a faster website really bring more sales? See what a Google and Deloitte study found, how to test your speed, and 8 simple ways to make your site faster.",
+    "bold": false,
+    "list": null
+  },
+  {
+    "style": "",
+    "text": "Main keyword",
+    "bold": true,
+    "list": null
+  },
+  {
+    "style": "",
+    "text": "website speed and sales",
+    "bold": false,
+    "list": null
+  },
+  {
+    "style": "",
+    "text": "Related keywords",
+    "bold": true,
+    "list": null
+  },
+  {
+    "style": "",
+    "text": "fast loading website; website loading speed; how to make a website faster; page speed and conversions",
+    "bold": false,
+    "list": null
+  },
+  {
+    "style": "",
+    "text": "Hero image",
+    "bold": true,
+    "list": null
+  },
+  {
+    "style": "",
+    "text": "article6-hero-speed-and-sales.png",
+    "bold": false,
+    "list": null
+  },
+  {
+    "style": "",
+    "text": "Alt text",
+    "bold": true,
+    "list": null
+  },
+  {
+    "style": "",
+    "text": "A stopwatch next to a rising sales chart and a shopping cart",
+    "bold": false,
+    "list": null
+  },
+  {
+    "style": "",
+    "text": "Internal links",
+    "bold": true,
+    "list": null
+  },
+  {
+    "style": "",
+    "text": "/website-development-company-india; /contact",
+    "bold": false,
+    "list": null
+  },
+  {
+    "style": "",
+    "text": "Fact check",
+    "bold": true,
+    "list": null
+  },
+  {
+    "style": "",
+    "text": "Facts checked December 2026; re-check Deloitte/Google study and web.dev before publishing.",
+    "bold": false,
+    "list": null
+  },
+  {
+    "style": "Heading1",
+    "text": "HERO IMAGE",
+    "bold": false,
+    "list": null
+  },
+  {
+    "style": "",
+    "text": "Alt text: A stopwatch next to a rising sales chart and a shopping cart",
+    "bold": false,
+    "list": null
+  },
+  {
+    "style": "",
+    "text": "Developer note: image is named 'Speed, Growth, and E-Commerce Success.png' in the ZIP. Intended website filename: 'article6-hero-speed-and-sales.png'.",
+    "bold": true,
+    "list": null
+  },
+  {
+    "style": "Heading1",
+    "text": "FULL BLOG CONTENT",
+    "bold": false,
+    "list": null
+  },
+  {
+    "style": "",
+    "text": "You click a link, and nothing happens. You wait two seconds, three seconds. Then you press back and open the next result.",
+    "bold": false,
+    "list": null
+  },
+  {
+    "style": "",
+    "text": "Your customers do exactly the same. They rarely tell you. They just leave, and the sale goes to someone else.",
+    "bold": false,
+    "list": null
+  },
+  {
+    "style": "",
+    "text": "This guide explains how website speed connects to sales, what the research says, and what you can do about it.",
+    "bold": false,
+    "list": null
+  },
+  {
+    "style": "Heading2",
+    "text": "Does a faster website really bring more sales?",
+    "bold": false,
+    "list": null
+  },
+  {
+    "style": "",
+    "text": "The honest answer is: it often helps, but not by magic. A fast site will not sell a product nobody wants. But a slow site makes it harder for people who already want to buy.",
+    "bold": false,
+    "list": null
+  },
+  {
+    "style": "",
+    "text": "There is one well-known study on this. It was called \"Milliseconds Make Millions\". Google asked Deloitte to study mobile websites of 37 brands in Europe and the US, with more than 30 million visits.",
+    "bold": false,
+    "list": null
+  },
+  {
+    "style": "",
+    "text": "The researchers looked at what happens when pages become just 0.1 second faster. Here is what they found:",
+    "bold": false,
+    "list": null
+  },
+  {
+    "style": "ListBullet",
+    "text": "Retail websites: conversions went up by 8.4%, and the average order value went up by 9.2%.",
+    "bold": false,
+    "list": null
+  },
+  {
+    "style": "ListBullet",
+    "text": "Travel websites: conversions went up by 10.1%.",
+    "bold": false,
+    "list": null
+  },
+  {
+    "style": "ListBullet",
+    "text": "Lead generation websites: the number of people who went from the first form step to submitting the form went up by 21.6%.",
+    "bold": false,
+    "list": null
+  },
+  {
+    "style": "",
+    "text": "Three things to keep in mind when you read these numbers:",
+    "bold": false,
+    "list": null
+  },
+  {
+    "style": "ListNumber",
+    "text": "The study was ordered by Google.",
+    "bold": false,
+    "list": null
+  },
+  {
+    "style": "ListNumber",
+    "text": "It looked at brands in Europe and the US, not Indian small businesses.",
+    "bold": false,
+    "list": null
+  },
+  {
+    "style": "ListNumber",
+    "text": "The speed gain was small (0.1 second) but it had to happen on every page of the customer's journey, across several speed measures.",
+    "bold": false,
+    "list": null
+  },
+  {
+    "style": "",
+    "text": "So please do not promise yourself \"8% more sales\". Take it as a sign that speed matters at every step, even small improvements.",
+    "bold": false,
+    "list": null
+  },
+  {
+    "style": "Heading2",
+    "text": "Why slow websites lose customers",
+    "bold": false,
+    "list": null
+  },
+  {
+    "style": "",
+    "text": "People are impatient on phones. Most visitors use mobile data, often on an average connection. Every extra second feels long.",
+    "bold": false,
+    "list": null
+  },
+  {
+    "style": "",
+    "text": "Slow means \"not trustworthy\". If a page hangs while someone is entering a phone number or card details, they start to worry.",
+    "bold": false,
+    "list": null
+  },
+  {
+    "style": "",
+    "text": "Forms and checkout suffer first. The pages that matter most for sales, like product pages, the cart, and the enquiry form, are usually the heaviest.",
+    "bold": false,
+    "list": null
+  },
+  {
+    "style": "",
+    "text": "Google notices too. Google uses page experience, including speed, as one of many signals. Good content matters more, but if two pages are close, a faster one has a small advantage. A slow site can also make it harder for Google to crawl you properly.",
+    "bold": false,
+    "list": null
+  },
+  {
+    "style": "Heading2",
+    "text": "What does \"fast\" mean? The 3 numbers Google uses",
+    "bold": false,
+    "list": null
+  },
+  {
+    "style": "",
+    "text": "Largest Contentful Paint (LCP): how quickly the main content appears. Good score: 2.5 seconds or less.",
+    "bold": false,
+    "list": null
+  },
+  {
+    "style": "",
+    "text": "Interaction to Next Paint (INP): how quickly the page reacts when you tap or click. Good score: 200 milliseconds or less.",
+    "bold": false,
+    "list": null
+  },
+  {
+    "style": "",
+    "text": "Cumulative Layout Shift (CLS): whether things jump around while loading. Good score: 0.1 or less.",
+    "bold": false,
+    "list": null
+  },
+  {
+    "style": "",
+    "text": "These targets are measured for most of your real visitors, not only one test. Google may update them, so please check the latest numbers on web.dev before you publish.",
+    "bold": false,
+    "list": null
+  },
+  {
+    "style": "Heading2",
+    "text": "How to test your website speed in 3 minutes",
+    "bold": false,
+    "list": null
+  },
+  {
+    "style": "ListNumber",
+    "text": "Open PageSpeed Insights (a free Google tool) and paste your web address.",
+    "bold": false,
+    "list": null
+  },
+  {
+    "style": "ListNumber",
+    "text": "Look at the mobile result first, not only the desktop one.",
+    "bold": false,
+    "list": null
+  },
+  {
+    "style": "ListNumber",
+    "text": "Read the list under \"Opportunities\" or \"Diagnostics\". It tells you in plain words what is slowing the page.",
+    "bold": false,
+    "list": null
+  },
+  {
+    "style": "",
+    "text": "Test your home page, your most important service or product page, and your contact or checkout page.",
+    "bold": false,
+    "list": null
+  },
+  {
+    "style": "Heading2",
+    "text": "8 simple ways to make a website faster",
+    "bold": false,
+    "list": null
+  },
+  {
+    "style": "ListNumber",
+    "text": "Make images smaller. Big photos are the most common cause of slow pages. Resize them to the size you actually show, and use modern formats such as WebP.",
+    "bold": false,
+    "list": null
+  },
+  {
+    "style": "ListNumber",
+    "text": "Load images only when needed. Images further down the page can wait until the visitor scrolls (called lazy loading).",
+    "bold": false,
+    "list": null
+  },
+  {
+    "style": "ListNumber",
+    "text": "Use good hosting. Very cheap hosting can be slow when many people visit. Choose a server that suits your traffic, ideally one close to your customers.",
+    "bold": false,
+    "list": null
+  },
+  {
+    "style": "ListNumber",
+    "text": "Remove plugins and scripts you do not use. Every extra chat widget, tracking script, or plugin adds weight.",
+    "bold": false,
+    "list": null
+  },
+  {
+    "style": "ListNumber",
+    "text": "Use caching. This lets repeat visitors see pages faster, because the site does not rebuild everything each time.",
+    "bold": false,
+    "list": null
+  },
+  {
+    "style": "ListNumber",
+    "text": "Use a CDN. A content delivery network keeps copies of your files in many places, so they reach visitors sooner.",
+    "bold": false,
+    "list": null
+  },
+  {
+    "style": "ListNumber",
+    "text": "Keep fonts and videos light. Use one or two fonts. Do not auto-play heavy videos on your home page.",
+    "bold": false,
+    "list": null
+  },
+  {
+    "style": "ListNumber",
+    "text": "Keep the code clean. A developer can remove unused code and make sure the important content loads first.",
+    "bold": false,
+    "list": null
+  },
+  {
+    "style": "",
+    "text": "[Add one real example from a Vanurtech project here. Write only true numbers. If you cannot name the client, describe the type of business.]",
+    "bold": false,
+    "list": null
+  },
+  {
+    "style": "Heading2",
+    "text": "Common mistakes",
+    "bold": false,
+    "list": null
+  },
+  {
+    "style": "ListBullet",
+    "text": "Testing only on a fast office Wi-Fi and a new laptop. Always test on a mid-range phone with mobile data.",
+    "bold": false,
+    "list": null
+  },
+  {
+    "style": "ListBullet",
+    "text": "Uploading photos straight from a phone camera without making them smaller.",
+    "bold": false,
+    "list": null
+  },
+  {
+    "style": "ListBullet",
+    "text": "Adding many plugins \"just in case\".",
+    "bold": false,
+    "list": null
+  },
+  {
+    "style": "ListBullet",
+    "text": "Chasing a perfect 100 score. A good real experience matters more than a perfect number.",
+    "bold": false,
+    "list": null
+  },
+  {
+    "style": "ListBullet",
+    "text": "Fixing speed once and never checking again. New images and new plugins slow the site over time.",
+    "bold": false,
+    "list": null
+  },
+  {
+    "style": "Heading2",
+    "text": "Quick checklist",
+    "bold": false,
+    "list": null
+  },
+  {
+    "style": "ListBullet",
+    "text": "Mobile score checked in PageSpeed Insights.",
+    "bold": false,
+    "list": null
+  },
+  {
+    "style": "ListBullet",
+    "text": "Images resized and compressed.",
+    "bold": false,
+    "list": null
+  },
+  {
+    "style": "ListBullet",
+    "text": "Unused plugins and scripts removed.",
+    "bold": false,
+    "list": null
+  },
+  {
+    "style": "ListBullet",
+    "text": "Caching switched on.",
+    "bold": false,
+    "list": null
+  },
+  {
+    "style": "ListBullet",
+    "text": "Hosting suits your traffic.",
+    "bold": false,
+    "list": null
+  },
+  {
+    "style": "ListBullet",
+    "text": "Checkout or enquiry form tested on a phone.",
+    "bold": false,
+    "list": null
+  },
+  {
+    "style": "ListBullet",
+    "text": "Speed checked again every few months.",
+    "bold": false,
+    "list": null
+  },
+  {
+    "style": "Heading2",
+    "text": "Common questions",
+    "bold": false,
+    "list": null
+  },
+  {
+    "style": "",
+    "text": "What is a good website loading time? There is no single number, but pages that show their main content within about 2.5 seconds on mobile are considered good by Google's measure (LCP).",
+    "bold": false,
+    "list": null
+  },
+  {
+    "style": "",
+    "text": "Does website speed affect Google ranking? Yes, a little. It is one of many signals, and relevant content matters more. But a very slow site can lose visitors even if it ranks well.",
+    "bold": false,
+    "list": null
+  },
+  {
+    "style": "",
+    "text": "Will a faster website definitely increase my sales? Not guaranteed. Speed removes a barrier. Your product, price, and trust signals still decide whether people buy.",
+    "bold": false,
+    "list": null
+  },
+  {
+    "style": "",
+    "text": "How much does it cost to speed up a website? It depends on the problem. Resizing images and removing extra plugins is quick. Rebuilding a heavy old site takes longer. Ask for a written quote after the site is checked.",
+    "bold": false,
+    "list": null
+  },
+  {
+    "style": "Heading2",
+    "text": "Want us to check your website speed?",
+    "bold": false,
+    "list": null
+  },
+  {
+    "style": "",
+    "text": "If your site feels slow, send us the address. We will test it, tell you what is slowing it down, and explain what to fix first. The Vanurtech Media team is in Bhubaneswar. You can call us or book a free consultation.",
+    "bold": false,
+    "list": null
+  },
+  {
+    "style": "Heading2",
+    "text": "Source",
+    "bold": false,
+    "list": null
+  },
+  {
+    "style": "",
+    "text": "Milliseconds Make Millions, a study by Deloitte for Google, published on web.dev. Core Web Vitals targets are described on web.dev as well. Please re-check both pages before you publish.",
+    "bold": false,
+    "list": null
+  },
+  {
+    "style": "Heading1",
+    "text": "DEVELOPER CHECKLIST",
+    "bold": false,
+    "list": null
+  },
+  {
+    "style": "ListBullet",
+    "text": "Use the suggested URL, SEO title, meta description, and main keyword.",
+    "bold": false,
+    "list": null
+  },
+  {
+    "style": "ListBullet",
+    "text": "Keep one H1 on the page and use H2/H3 headings in order.",
+    "bold": false,
+    "list": null
+  },
+  {
+    "style": "ListBullet",
+    "text": "Add the supplied hero image with the alt text shown above.",
+    "bold": false,
+    "list": null
+  },
+  {
+    "style": "ListBullet",
+    "text": "Add the listed internal links and verify that each link works.",
+    "bold": false,
+    "list": null
+  },
+  {
+    "style": "ListBullet",
+    "text": "Make the page mobile-friendly and test the CTA/contact form.",
+    "bold": false,
+    "list": null
+  },
+  {
+    "style": "ListBullet",
+    "text": "Do not publish bracketed real-project placeholders. Replace with true approved details or remove them.",
+    "bold": false,
+    "list": null
+  },
+  {
+    "style": "ListBullet",
+    "text": "Check canonical URL, Article/BlogPosting schema, sitemap inclusion, and page loading before publishing.",
+    "bold": false,
+    "list": null
+  }
+]

@@ -4,6 +4,7 @@ import React, { useState, useEffect } from "react";
 import { testimonialApi, Testimonial } from "@/api";
 import { Sparkles, Star, Quote } from "lucide-react";
 import { motion, AnimatePresence } from "framer-motion";
+import { CometCard } from "@/components/ui/comet-card";
 
 export default function TestimonialsSection() {
   const [testimonials, setTestimonials] = useState<any[]>([]);
@@ -180,6 +181,7 @@ export default function TestimonialsSection() {
                   }}
                   className={`group h-full ${idx !== 0 ? "hidden md:block" : ""}`}
                 >
+                  <CometCard className="h-full [&>div]:h-full">
                   <div className={`relative h-full p-6 sm:p-8 lg:p-10 rounded-[2rem] flex flex-col justify-between border backdrop-blur-sm transition-all duration-500 overflow-hidden
                     ${idx === 1
                       ? "md:bg-[#1a0b2e]/80 md:border-purple-500/40 md:shadow-[0_0_40px_-15px_rgba(168,85,247,0.5)] md:scale-105 md:z-10 md:opacity-100"
@@ -235,6 +237,7 @@ export default function TestimonialsSection() {
                       <div className="absolute inset-x-0 bottom-0 h-1/2 bg-linear-to-t from-purple-600/10 to-transparent z-0 pointer-events-none" />
                     )}
                   </div>
+                  </CometCard>
                 </motion.div>
               ))}
             </AnimatePresence>

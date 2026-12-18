@@ -62,8 +62,6 @@ const BlogContent = ({ content, slug }: BlogContentProps) => {
       }),
     [html]
   );
-  console.log(sanitizedHtml);
-
   return (
     <div
       id={`blog-${slug}`}

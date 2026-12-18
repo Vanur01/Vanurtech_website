@@ -1,6 +1,9 @@
 import React, { useState, useEffect } from 'react';
 import { motion } from 'framer-motion';
-import { Sparkles, Trophy, Users, Clock, Smile } from 'lucide-react';
+import { Sparkles, Trophy, Clock, Smile } from 'lucide-react';
+import { AboutFeaturePhoto } from './AboutImageGallery';
+
+import { ABOUT_WHO_WE_ARE_IMAGE } from '@/lib/aboutImages';
 
 export default function AboutStatsSection() {
   const [counts, setCounts] = useState({
@@ -85,43 +88,37 @@ export default function AboutStatsSection() {
             whileInView={{ opacity: 1, scale: 1 }}
             viewport={{ once: true }}
             transition={{ duration: 0.8 }}
-            className="relative group"
+            className="relative"
           >
-            <div className="absolute -inset-px bg-linear-to-r from-purple-500 via-pink-500 to-purple-500 rounded-[2.5rem] opacity-100 transition-opacity duration-700 blur-[1px]" />
+            <AboutFeaturePhoto
+              src={ABOUT_WHO_WE_ARE_IMAGE}
+              alt="Vanurtech team collaborating around a laptop and wireframes"
+              objectPosition="50% 42%"
+            />
 
-            <div className="relative rounded-[2.4rem] overflow-hidden bg-[#0A0012]">
-              <img
-                src="/images/about/WhatsApp Image 2026-04-15 at 3.31.34 PM.jpeg"
-                alt="About Vanurtech Media Pvt. Ltd."
-                className="w-full h-[260px] sm:h-[350px] md:h-[550px] object-cover transition-all duration-1000 hover:scale-110 shadow-2xl"
-              />
-              <div className="absolute inset-0 bg-linear-to-t from-[#0A0012] via-transparent to-transparent opacity-80" />
-
-              {/* Floating Excellence Badge */}
-              <motion.div
-                initial={{ opacity: 0, scale: 0.9 }}
-                whileInView={{ opacity: 1, scale: 1 }}
-                viewport={{ once: true }}
-                transition={{ duration: 0.6, delay: 0.3 }}
-                className="absolute bottom-4 sm:bottom-8 left-4 sm:left-8 right-4 sm:right-8 p-4 sm:p-6 rounded-2xl bg-white/5 backdrop-blur-xl border border-white/10 flex items-center gap-3 sm:gap-5"
-              >
-                <div className="relative">
-                  <div className="h-14 w-14 rounded-2xl overflow-hidden bg-white/10 backdrop-blur-md border border-white/20 p-2 flex items-center justify-center">
-                    <img
-                      src="/images/logo-1.png"
-                      alt="Vanurtech Media Pvt. Ltd. Logo"
-                      className="w-full h-full object-contain"
-                    />
-                  </div>
+            <motion.div
+              initial={{ opacity: 0, scale: 0.9 }}
+              whileInView={{ opacity: 1, scale: 1 }}
+              viewport={{ once: true }}
+              transition={{ duration: 0.6, delay: 0.3 }}
+              className="absolute bottom-4 left-4 right-4 z-10 flex items-center gap-3 rounded-2xl border border-white/10 bg-white/5 p-4 backdrop-blur-xl sm:bottom-8 sm:left-8 sm:right-8 sm:gap-5 sm:p-6"
+            >
+              <div className="flex h-14 w-14 items-center justify-center overflow-hidden rounded-2xl border border-white/20 bg-white/10 p-2">
+                <img
+                  src="/images/logo-1.png"
+                  alt="Vanurtech Media Pvt. Ltd. Logo"
+                  className="h-full w-full object-contain"
+                />
+              </div>
+              <div>
+                <div className="text-sm font-bold tracking-tight text-white sm:text-base">
+                  Software Excellence & AI Innovation
                 </div>
-                <div>
-                  <div className="text-white font-bold tracking-tight text-sm sm:text-base">Software Excellence & AI Innovation</div>
-                  <div className="text-gray-400 text-[10px] uppercase tracking-[0.2em] font-black">
-                    Vanurtech Media Pvt. Ltd.
-                  </div>
+                <div className="text-[10px] font-black uppercase tracking-[0.2em] text-gray-400">
+                  Vanurtech Media Pvt. Ltd.
                 </div>
-              </motion.div>
-            </div>
+              </div>
+            </motion.div>
           </motion.div>
 
           {/* Right Side - Description Text */}

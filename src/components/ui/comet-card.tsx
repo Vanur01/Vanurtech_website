@@ -23,12 +23,11 @@ export const CometCard = ({
       const x = e.clientX - rect.left;
       const y = e.clientY - rect.top;
 
-      // Calculate rotation based on mouse position
       const centerX = rect.width / 2;
       const centerY = rect.height / 2;
-      
-      const rotateXValue = ((y - centerY) / centerY) * -10; // Max 10 degrees
-      const rotateYValue = ((x - centerX) / centerX) * 10; // Max 10 degrees
+
+      const rotateXValue = ((y - centerY) / centerY) * -10;
+      const rotateYValue = ((x - centerX) / centerX) * 10;
 
       setRotateX(rotateXValue);
       setRotateY(rotateYValue);
@@ -70,7 +69,6 @@ export const CometCard = ({
           transition: "transform 0.1s ease-out",
         }}
       >
-        {/* Comet effect */}
         <div
           className="pointer-events-none absolute -inset-px rounded-[inherit] opacity-0 transition-opacity duration-500 group-hover:opacity-100"
           style={{
@@ -83,3 +81,5 @@ export const CometCard = ({
     </div>
   );
 };
+
+export default CometCard;

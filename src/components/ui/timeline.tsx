@@ -1,3 +1,4 @@
+// Vanurtech UI — scroll timeline (do not swap with hero-parallax)
 "use client";
 import {
   useMotionValueEvent,
@@ -7,7 +8,7 @@ import {
 } from "framer-motion";
 import React, { useEffect, useRef, useState } from "react";
 
-interface TimelineEntry {
+export interface TimelineEntry {
   title: string;
   content: React.ReactNode;
   icon?: React.ReactNode;
@@ -89,3 +90,5 @@ export const Timeline = ({ data }: { data: TimelineEntry[] }) => {
     </div>
   );
 };
+
+export default Timeline;

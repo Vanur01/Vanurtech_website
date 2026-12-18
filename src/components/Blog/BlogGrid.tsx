@@ -133,73 +133,66 @@ export default function BlogGrid() {
                 <p className="text-gray-400 text-lg">No blog posts found in this category.</p>
               </div>
             ) : (
-              <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-6 lg:gap-8">
+              <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-6 lg:gap-8 items-stretch">
                 {blogs
                   .map((blog, index) => (
                     <motion.div
                       key={blog._id}
+                      className="h-full"
                       initial={{ opacity: 0, y: 20 }}
                       animate={{ opacity: 1, y: 0 }}
                       transition={{ duration: 0.5, delay: index * 0.1 }}
                     >
-                      <CometCard className="h-full">
-                        <Link href={`/blog/${blog.slug}`}>
+                      <CometCard className="h-full [&>div]:h-full">
+                        <Link href={`/blog/${blog.slug}`} className="block h-full">
 
-                          <div className="h-full rounded-2xl sm:rounded-3xl border border-purple-900/50 bg-linear-to-br from-purple-950/30 to-purple-900/10 overflow-hidden hover:border-purple-600 hover:shadow-[0_0_30px_rgba(139,92,246,0.2)] transition-all duration-500 group cursor-pointer">
-                            {/* Thumbnail */}
-                            <div className="relative aspect-video overflow-hidden bg-[#0d0020]">
-                              {/* Actual image — cover fill */}
+                          <article className="flex h-full min-h-[28rem] sm:min-h-[30rem] flex-col rounded-2xl sm:rounded-3xl border border-purple-900/50 bg-linear-to-br from-purple-950/40 to-[#0A0012]/80 overflow-hidden hover:border-purple-500/70 hover:shadow-[0_0_32px_rgba(139,92,246,0.25)] transition-all duration-500 group cursor-pointer">
+                            {/* Thumbnail — fixed height, cover crop for uniform cards */}
+                            <div className="relative h-48 sm:h-52 shrink-0 overflow-hidden border-b border-purple-900/40 bg-linear-to-br from-[#1a0b2e] via-[#0d0020] to-[#0A0012]">
                               <img
-                                src={blog.coverImage}
-                                alt={blog.title}
-                                className="w-full h-full object-contain transition-transform duration-700 ease-out group-hover:scale-105"
+                                src={`${blog.coverImage}?v=${encodeURIComponent(blog.updatedAt || blog.publishedAt)}`}
+                                alt={blog.coverImageAlt || blog.title}
+                                loading="lazy"
+                                className="absolute inset-0 h-full w-full object-cover object-center transition-transform duration-700 ease-out group-hover:scale-[1.06]"
                               />
 
-                              {/* Dark vignette so text is always readable */}
-                              <div className="absolute inset-0 bg-linear-to-t from-[#0A0012] via-[#0A0012]/40 to-transparent"></div>
+                              <div className="absolute inset-0 bg-linear-to-t from-[#0A0012]/80 via-[#0A0012]/15 to-purple-900/10" />
+                              <div className="absolute inset-0 ring-1 ring-inset ring-white/5" />
+                              <div className="absolute inset-0 bg-purple-600/0 transition-colors duration-500 group-hover:bg-purple-600/10" />
 
-                              {/* Subtle purple tint on hover */}
-                              <div className="absolute inset-0 bg-purple-900/0 group-hover:bg-purple-900/20 transition-colors duration-500"></div>
-
-                              {/* Category badge — top left */}
-                              <div className="absolute top-3 left-3">
-                                <span className="px-3 py-1 rounded-full bg-purple-600/90 backdrop-blur-sm text-white text-xs font-semibold tracking-wide shadow-lg">
+                              <div className="absolute top-3 left-3 z-10">
+                                <span className="px-3 py-1 rounded-full bg-purple-600/95 backdrop-blur-md text-white text-xs font-semibold tracking-wide shadow-lg">
                                   {typeof blog.category === 'string' ? blog.category : blog.category?.name || 'Uncategorized'}
                                 </span>
                               </div>
 
-                              {/* Reading time badge — top right */}
-                              <div className="absolute top-3 right-3">
-                                <span className="flex items-center gap-1 px-2.5 py-1 rounded-full bg-black/50 backdrop-blur-sm text-gray-300 text-xs font-medium">
+                              <div className="absolute top-3 right-3 z-10">
+                                <span className="flex items-center gap-1 px-2.5 py-1 rounded-full bg-black/55 backdrop-blur-md text-gray-200 text-xs font-medium">
                                   <Clock size={11} />
                                   {blog.readingTime} min
                                 </span>
                               </div>
-
-
                             </div>
 
-                            {/* Content */}
-                            <div className="p-4 sm:p-5">
-                              <h3 className="text-base sm:text-lg font-bold text-white mb-2 line-clamp-2 leading-snug group-hover:text-purple-300 transition-colors duration-300">
+                            {/* Content — flex grow keeps footer aligned across cards */}
+                            <div className="flex flex-1 flex-col p-4 sm:p-5">
+                              <h3 className="text-base sm:text-lg font-bold text-white mb-2 line-clamp-2 min-h-[2.75rem] sm:min-h-[3.25rem] leading-snug group-hover:text-purple-200 transition-colors duration-300">
                                 {blog.title}
                               </h3>
-                              <p className="text-gray-400 text-sm mb-3 line-clamp-2 leading-relaxed">
-                                {stripHtml(blog.content).substring(0, 110)}...
+                              <p className="text-gray-400 text-sm mb-4 line-clamp-3 min-h-[3.75rem] leading-relaxed">
+                                {stripHtml(blog.content).substring(0, 140)}...
                               </p>
 
-                              {/* Tags */}
-                              <div className="flex flex-wrap gap-1.5 mb-4">
+                              <div className="flex flex-wrap gap-1.5 mb-4 min-h-[1.75rem]">
                                 {blog.tags.slice(0, 3).map((tag) => (
-                                  <span key={tag} className="inline-flex items-center gap-1 px-2 py-0.5 rounded-md bg-purple-900/40 border border-purple-800/40 text-purple-400 text-xs">
+                                  <span key={tag} className="inline-flex items-center gap-1 px-2 py-0.5 rounded-md bg-purple-900/50 border border-purple-700/30 text-purple-300 text-xs">
                                     <Tag size={10} />
                                     {tag}
                                   </span>
                                 ))}
                               </div>
 
-                              {/* Meta Info */}
-                              <div className="flex items-center justify-between text-gray-500 text-xs border-t border-purple-900/30 pt-3">
+                              <div className="mt-auto flex items-center justify-between text-gray-500 text-xs border-t border-purple-900/40 pt-3">
                                 <span className="flex items-center gap-1.5">
                                   <Calendar size={13} />
                                   {formatDate(blog.publishedAt)}
@@ -209,7 +202,7 @@ export default function BlogGrid() {
                                 </span>
                               </div>
                             </div>
-                          </div>
+                          </article>
                         </Link>
                       </CometCard>
                     </motion.div>

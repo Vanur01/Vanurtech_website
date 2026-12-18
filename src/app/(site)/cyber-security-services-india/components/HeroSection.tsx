@@ -131,7 +131,7 @@ export function HeroSection({ onConsultClick }: { onConsultClick?: () => void })
               <Lock size={20} />
             </button>
             <Link
-              href="/projects"
+              href="/work"
               className="w-full sm:w-auto px-6 sm:px-8 py-3 sm:py-4 bg-white/5 hover:bg-white/10 hover:border-white/30 border border-white/10 rounded-full text-white font-semibold text-base sm:text-lg transition-all duration-300 backdrop-blur-sm tracking-wide flex items-center justify-center gap-2"
             >
               <Activity size={20} className="text-purple-400" />

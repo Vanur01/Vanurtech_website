@@ -3,6 +3,7 @@ import { Montserrat } from "next/font/google";
 import "./globals.css";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
+import { SITE_URL } from "@/lib/site";
 
 
 
@@ -17,7 +18,7 @@ const montserrat = Montserrat({
 
 // SEO Metadata
 export const metadata: Metadata = {
-  metadataBase: new URL('https://vanurmedia.com'),
+  metadataBase: new URL(SITE_URL),
   title: {
     default: "AI-Powered Custom Software, CRM & SaaS Development Company | Vanurtech Media Pvt. Ltd.",
     template: "%s | Vanurtech Media Pvt. Ltd."
@@ -35,7 +36,7 @@ export const metadata: Metadata = {
     "digital transformation",
     "Vanurtech Media Pvt. Ltd."
   ],
-  authors: [{ name: "Vanurtech Media Pvt. Ltd.", url: "https://vanurmedia.com" }],
+  authors: [{ name: "Vanurtech Media Pvt. Ltd.", url: SITE_URL }],
   creator: "Vanurtech Media Pvt. Ltd.",
   publisher: "Vanurtech Media Pvt. Ltd.",
   formatDetection: {
@@ -48,7 +49,7 @@ export const metadata: Metadata = {
   openGraph: {
     type: "website",
     locale: "en_US",
-    url: "https://vanurmedia.com",
+    url: SITE_URL,
     siteName: "Vanurtech Media Pvt. Ltd.",
     title: "Vanurtech Media Pvt. Ltd. | AI-Powered Custom Software, CRM & SaaS Development Company",
     description: "Vanurtech Media Pvt. Ltd.: Leading AI-powered software development company in India. We automate SMEs with custom CRM, SaaS & mobile apps. Scale faster now!",
@@ -106,14 +107,6 @@ export const metadata: Metadata = {
     google: "your-google-verification-code", // TODO: Replace with actual Google Search Console verification code
   },
 
-  // Alternate Languages
-  alternates: {
-    canonical: "https://vanurmedia.com",
-    languages: {
-      'en-US': 'https://vanurmedia.com',
-    },
-  },
-
   // Category
   category: "technology",
 };
@@ -140,12 +133,12 @@ export default function RootLayout({
     "@context": "https://schema.org",
     "@type": "Organization",
     name: "Vanurtech Media Pvt. Ltd.",
-    url: "https://vanurmedia.com",
-    logo: "https://vanurmedia.com/images/logo.png",
+    url: SITE_URL,
+    logo: `${SITE_URL}/images/logo-1.png`,
     description: "Leading AI-powered software development company in India specializing in custom software, CRM, SaaS, and mobile applications.",
     address: {
       "@type": "PostalAddress",
-      addressCountry: "US"
+      addressCountry: "IN"
     },
     contactPoint: {
       "@type": "ContactPoint",
@@ -164,15 +157,7 @@ export default function RootLayout({
     "@context": "https://schema.org",
     "@type": "WebSite",
     name: "Vanurtech Media Pvt. Ltd.",
-    url: "https://vanurmedia.com",
-    potentialAction: {
-      "@type": "SearchAction",
-      target: {
-        "@type": "EntryPoint",
-        urlTemplate: "https://vanurmedia.com/search?q={search_term_string}"
-      },
-      "query-input": "required name=search_term_string"
-    }
+    url: SITE_URL,
   };
 
   return (

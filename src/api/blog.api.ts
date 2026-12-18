@@ -22,6 +22,9 @@ export interface Blog {
   category: string | Category; // Can be string (ID) or populated Category object
   tags: string[];
   coverImage: string;
+  coverImageAlt?: string;
+  seoTitle?: string;
+  seoDescription?: string;
   readingTime: number;
   status: string;
   author: BlogAuthor;

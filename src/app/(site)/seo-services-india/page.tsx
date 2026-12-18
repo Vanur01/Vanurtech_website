@@ -14,9 +14,16 @@ export default function SEOPage() {
     "@context": "https://schema.org",
     "@type": "Service",
     "name": "SEO Services",
+    "description": "Technical SEO, keyword strategy, and authority link building for businesses in India.",
+    "url": "https://www.vanurmedia.com/seo-services-india",
     "provider": {
       "@type": "Organization",
-      "name": "Vanurtech Media Pvt. Ltd."
+      "name": "Vanurtech Media Pvt. Ltd.",
+      "url": "https://www.vanurmedia.com"
+    },
+    "areaServed": {
+      "@type": "Country",
+      "name": "India"
     }
   };
 

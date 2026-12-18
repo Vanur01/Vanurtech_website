@@ -331,12 +331,16 @@ const BlogDetailPage = () => {
                 ))}
               </div>
 
-              <div className="mt-6 sm:mt-8 w-full rounded-xl sm:rounded-2xl overflow-hidden aspect-video bg-[#0d0020]">
-                <img
-                  src={post.coverImage}
-                  alt={post.title}
-                  className="w-full h-full object-contain"
-                />
+              <div className="mt-6 sm:mt-8 w-full overflow-hidden rounded-xl sm:rounded-2xl border border-purple-900/40 bg-linear-to-br from-[#1a0b2e] to-[#0A0012] shadow-[0_0_40px_rgba(88,28,135,0.15)]">
+                <div className="relative aspect-[16/9] max-h-[420px] w-full overflow-hidden">
+                  <img
+                    src={`${post.coverImage}?v=${encodeURIComponent(post.updatedAt || post.publishedAt)}`}
+                    alt={post.coverImageAlt || post.title}
+                    className="absolute inset-0 h-full w-full object-cover object-center"
+                  />
+                  <div className="pointer-events-none absolute inset-0 bg-linear-to-t from-[#0A0012]/50 via-transparent to-transparent" />
+                  <div className="pointer-events-none absolute inset-0 ring-1 ring-inset ring-white/10" />
+                </div>
               </div>
             </div>
 

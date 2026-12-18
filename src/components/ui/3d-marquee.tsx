@@ -6,9 +6,12 @@ import { cn } from "@/lib/utils";
 export const ThreeDMarquee = ({
   images,
   className,
+  imageClassName = "object-cover object-center",
 }: {
   images: string[];
   className?: string;
+  /** Extra classes on each tile image (e.g. blur for hero backgrounds). */
+  imageClassName?: string;
 }) => {
   // Split images into 4 columns
   const columnsCount = 4;
@@ -44,10 +47,10 @@ export const ThreeDMarquee = ({
                   }}
                 >
                   <Image
-                    src={image}
+                    src={image.includes(" ") ? encodeURI(image) : image}
                     alt={`Marquee image ${index}`}
                     fill
-                    className="object-cover"
+                    className={imageClassName}
                   />
                 </div>
               ))}
