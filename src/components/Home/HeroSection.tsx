@@ -13,44 +13,12 @@ export function HeroSection({ onConsultClick }: { onConsultClick?: () => void })
 }
 
 export const products = [
-  // {
-  //   title: "The Materials",
-  //   thumbnail: "/images/prjtImages/prj1.png",
-  // },
-  {
-    title: "UniTech Refrigeration",
-    link: "https://unitechrefrigeration.in/",
-    thumbnail: "/images/prjtImages/prj2.png",
-  },
-  {
-    title: "Kalinga Interiors",
-    link: "https://kalingainteriors.in/",
-    thumbnail: "/images/prjtImages/prj3.png",
-  },
-  {
-    title: "Watersol Technologies",
-    link: "https://watersol.co.in/",
-    thumbnail: "/images/prjtImages/prj4.png",
-  },
-  {
-    title: "AskSafety Security",
-    link: "https://asksafetysecurity.com/",
-    thumbnail: "/images/prjtImages/prj5.png",
-  },
-  {
-    title: "DesignSkp",
-    link: "https://designskp.com/",
-    thumbnail: "/images/prjtImages/prj6.png",
-  },
+  // First row (hero-parallax slice 0–5)
   {
     title: "Running Notations",
     link: "https://runningnotations.in/",
     thumbnail: "/images/prjtImages/prj7.png",
   },
-  // {
-  //   title: "Odisha Bakery House",
-  //   thumbnail: "/images/prjtImages/prj8.png",
-  // },
   {
     title: "O.M.S. School",
     link: "https://omsschool.in/",
@@ -65,5 +33,31 @@ export const products = [
     title: "AgroLite",
     link: "https://agrolite.in/",
     thumbnail: "/images/prjtImages/prj11.png",
+  },
+  {
+    title: "DesignSkp",
+    link: "https://designskp.com/",
+    thumbnail: "/images/prjtImages/prj6.png",
+  },
+  // Second row — home screenshots
+  {
+    title: "Cayana Infratech",
+    link: "https://www.cayana.co.in/",
+    thumbnail: "/images/home/Screenshot 2026-12-26 132853.png",
+  },
+  {
+    title: "Dwelling Home",
+    link: "https://dwellinghome.in/",
+    thumbnail: "/images/home/Screenshot 2026-12-26 132938.png",
+  },
+  {
+    title: "Glassforce",
+    link: "https://glassforce.in/",
+    thumbnail: "/images/home/Screenshot 2026-12-26 133103.png",
+  },
+  {
+    title: "AssetMach",
+    link: "https://www.assetmach.com/",
+    thumbnail: "/images/home/Screenshot 2026-12-26 133908.png",
   },
 ];
