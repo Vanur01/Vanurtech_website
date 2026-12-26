@@ -3,6 +3,7 @@ import { Montserrat } from "next/font/google";
 import "./globals.css";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
+import GoogleTag from "@/components/GoogleTag";
 import { SITE_URL } from "@/lib/site";
 
 
@@ -180,6 +181,9 @@ export default function RootLayout({
 
         <link rel="dns-prefetch" href="https://fonts.googleapis.com" />
         <link rel="dns-prefetch" href="https://vanurtech-backend-admin-2-8vsl.onrender.com" />
+
+        {/* Google Analytics 4 + Google Ads (single gtag load) */}
+        <GoogleTag />
       </head>
       <body
         className={`${montserrat.variable} antialiased`}
