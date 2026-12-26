@@ -139,7 +139,11 @@ export default function RootLayout({
     description: "Leading AI-powered software development company in India specializing in custom software, CRM, SaaS, and mobile applications.",
     address: {
       "@type": "PostalAddress",
-      addressCountry: "IN"
+      streetAddress: "Plot No. 376, Cuttack Road, Jharapada",
+      addressLocality: "Bhubaneswar",
+      addressRegion: "Odisha",
+      postalCode: "751006",
+      addressCountry: "IN",
     },
     contactPoint: {
       "@type": "ContactPoint",
