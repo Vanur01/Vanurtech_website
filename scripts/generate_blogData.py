@@ -41,6 +41,34 @@ def linkify(text: str) -> str:
             count=1,
         )
     # Generic path mentions in developer notes already stripped
+    text = re.sub(
+        r"(?i)\bAI business automation services\b",
+        '<a href="/ai-business-automation-india" class="text-purple-400 hover:text-purple-300 underline">AI business automation services</a>',
+        text,
+    )
+    text = re.sub(
+        r"(?i)\bCRM development services\b",
+        '<a href="/crm-development-company-india" class="text-purple-400 hover:text-purple-300 underline">CRM development services</a>',
+        text,
+    )
+    text = re.sub(
+        r"(?i)contact Vanurtech Media",
+        '<a href="/contact" class="text-purple-400 hover:text-purple-300 underline font-semibold">contact Vanurtech Media</a>',
+        text,
+        count=1,
+    )
+    text = re.sub(
+        r"(?i)Get in touch with Vanurtech Media",
+        '<a href="/contact" class="text-purple-400 hover:text-purple-300 underline font-semibold">Get in touch with Vanurtech Media</a>',
+        text,
+        count=1,
+    )
+    text = re.sub(
+        r"(?i)or contact us\.",
+        'or <a href="/contact" class="text-purple-400 hover:text-purple-300 underline font-semibold">contact us</a>.',
+        text,
+        count=1,
+    )
     for path, label in [
         ("/website-development-company-india", "website development services"),
         ("/contact", "free consultation"),
@@ -143,7 +171,12 @@ def paras_to_html(paras: list[dict], start_heading: str = "FULL BLOG CONTENT") -
 
         if style == "Heading2":
             close_lists()
-            if text.lower() == "talk to us":
+            if text.lower() in {
+                "talk to us",
+                "want help with customer communication?",
+                "need help with your website or local seo?",
+                "looking for a crm solution for your business?",
+            }:
                 html.append(f'<div {CTA}>')
             html.append(f'<h2 {H2}>{esc(text)}</h2>')
             continue
@@ -306,6 +339,9 @@ def main():
         build_blog(4, "69fb1aa530911d7327b16308"),
         build_blog(5, "69fb1aa530911d7327b16309"),
         build_blog(6, "69fb1aa530911d7327b16310"),
+        build_blog(7, "69fb1aa530911d7327b16311"),
+        build_blog(8, "69fb1aa530911d7327b16312"),
+        build_blog(9, "69fb1aa530911d7327b16313"),
     ]
 
     blog_blocks = []
@@ -325,7 +361,7 @@ def main():
         '        "pagination": {\n'
         '            "currentPage": 1,\n'
         '            "totalPages": 1,\n'
-        '            "totalBlogs": 6,\n'
+        '            "totalBlogs": 9,\n'
         '            "hasNext": false,\n'
         '            "hasPrev": false\n'
         "        }\n"

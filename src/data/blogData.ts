@@ -455,12 +455,225 @@ const blogDataJSON = {
                 "createdAt": "2026-12-18T06:00:00.000Z",
                 "updatedAt": "2026-12-18T06:00:00.000Z",
                 "__v": 0
+            },
+            {
+                "_id": "69fb1aa530911d7327b16311",
+                "category": {"_id": "69997d6438a505ae18d76f84", "name": "Article"},
+                "title": "AI Chatbots for Business: Better Customer Support and More Leads",
+                "content": `<p class="text-gray-300 leading-relaxed mb-4">AI chatbots for business help you answer customers quickly, even when your team is busy or your office is closed. When visitors cannot find information on your website, they may leave and contact another company.</p>
+<p class="text-gray-300 leading-relaxed mb-4">In this guide, you will learn what an AI chatbot is, how it improves customer support and lead generation, and what to check before building one.</p>
+<h2 class="text-2xl font-bold mt-8 mb-4 text-purple-400">What Is an AI Chatbot?</h2>
+<p class="text-gray-300 leading-relaxed mb-4">An AI chatbot is a digital assistant that talks with users through text or voice. It answers questions using its training, your business information and connected systems. For example, a website visitor can ask about pricing, services or working hours and get an answer without waiting for a staff member.</p>
+<h2 class="text-2xl font-bold mt-8 mb-4 text-purple-400">How AI Chatbots Help Businesses</h2>
+<h3 class="text-xl font-semibold mt-4 mb-2">24/7 customer support</h3>
+<p class="text-gray-300 leading-relaxed mb-4">Customers often visit outside business hours. A chatbot can answer common questions at any time.</p>
+<h3 class="text-xl font-semibold mt-4 mb-2">Faster responses</h3>
+<p class="text-gray-300 leading-relaxed mb-4">Frequently asked questions get an immediate reply, which improves the customer experience.</p>
+<h3 class="text-xl font-semibold mt-4 mb-2">Lead generation</h3>
+<p class="text-gray-300 leading-relaxed mb-4">A chatbot can collect a visitor’s name, phone number, email and requirement. With proper integration, these inquiries go to your team or CRM software for follow-up.</p>
+<h3 class="text-xl font-semibold mt-4 mb-2">Less repetitive work</h3>
+<p class="text-gray-300 leading-relaxed mb-4">The chatbot handles routine questions, so employees can focus on more important tasks. This is one part of business automation.</p>
+<h2 class="text-2xl font-bold mt-8 mb-4 text-purple-400">Where Can Businesses Use AI Chatbots?</h2>
+<ul class="list-disc pl-6 space-y-2 mb-6 text-gray-300">
+<li>Healthcare: answer basic questions about appointments and services.</li>
+<li>Education: share course details, admission information and schedules.</li>
+<li>Real estate: collect property requirements and inquiries.</li>
+<li>E-commerce: help customers find products and understand order information.</li>
+<li>Travel: answer questions about bookings and packages.</li>
+</ul>
+<p class="text-gray-300 leading-relaxed mb-4">Whether your business is in Bhubaneswar, Cuttack or elsewhere in India, design the chatbot around the questions your own customers ask.</p>
+<h2 class="text-2xl font-bold mt-8 mb-4 text-purple-400">AI Chatbots and Human Support</h2>
+<p class="text-gray-300 leading-relaxed mb-4">Chatbots cannot replace people in every situation. Complex complaints, sensitive information and special requests may need human help, so always give customers an easy way to reach your support team.</p>
+<h2 class="text-2xl font-bold mt-8 mb-4 text-purple-400">What to Consider Before Developing an AI Chatbot</h2>
+<ul class="list-disc pl-6 space-y-2 mb-6 text-gray-300">
+<li>The main purpose of the chatbot.</li>
+<li>Common customer questions.</li>
+<li>Website and CRM integration.</li>
+<li>Data privacy and security.</li>
+<li>Human support options.</li>
+<li>Regular testing and improvement.</li>
+</ul>
+<h2 class="text-2xl font-bold mt-8 mb-4 text-purple-400">Conclusion</h2>
+<p class="text-gray-300 leading-relaxed mb-4">AI chatbots help businesses reply faster, handle repetitive inquiries and collect leads. The best results come when AI and human support work together.</p>
+<div class="bg-purple-900/20 p-6 rounded-xl mt-12">
+<h2 class="text-2xl font-bold mt-8 mb-4 text-purple-400">Want help with customer communication?</h2>
+<p class="text-gray-300 leading-relaxed mb-4">Want to improve your customer communication with AI? Explore our <a href="/ai-business-automation-india" class="text-purple-400 hover:text-purple-300 underline">AI business automation services</a> or <a href="/contact" class="text-purple-400 hover:text-purple-300 underline font-semibold">contact Vanurtech Media</a> to discuss your requirements.</p>
+</div>
+<h2 class="text-2xl font-bold mt-8 mb-4 text-purple-400">Frequently Asked Questions</h2>
+<h3 class="text-xl font-semibold mt-4 mb-2">What is an AI chatbot?</h3>
+<p class="text-gray-300 leading-relaxed mb-4">Software that uses artificial intelligence to communicate with users and answer questions automatically.</p>
+<h3 class="text-xl font-semibold mt-4 mb-2">Can AI chatbots generate business leads?</h3>
+<p class="text-gray-300 leading-relaxed mb-4">Yes. They can collect visitor details and requirements and send them to your sales team.</p>
+<h3 class="text-xl font-semibold mt-4 mb-2">Are AI chatbots available 24/7?</h3>
+<p class="text-gray-300 leading-relaxed mb-4">Yes. A properly configured chatbot can respond to common questions at any time.</p>
+<h3 class="text-xl font-semibold mt-4 mb-2">Can a chatbot connect with CRM software?</h3>
+<p class="text-gray-300 leading-relaxed mb-4">Yes. With a suitable integration, chatbot inquiries can be transferred to a CRM.</p>`,
+                "tags": ["AI chatbots for business", "AI chatbot development", "customer support automation", "AI chatbots for lead generation"],
+                "coverImage": "/images/blogs/Branded%20Purple%20Chatbot%20Workspace.png",
+                "coverImageAlt": "Laptop showing an AI chatbot answering customer questions",
+                "readingTime": 5,
+                "status": "published",
+                "author": {"_id": "699d34062df6bae0c65b58c9", "name": "Vanurtech Media", "email": "vanurtechmediaofficial@gmail.com"},
+                "slug": "ai-chatbots-for-business",
+                "seoTitle": "AI Chatbots for Business: Support & More Leads",
+                "seoDescription": "Learn how AI chatbots for business improve customer support, answer questions faster, capture leads and save your team time.",
+                "publishedAt": "2026-12-18T06:00:00.000Z",
+                "createdAt": "2026-12-18T06:00:00.000Z",
+                "updatedAt": "2026-12-18T06:00:00.000Z",
+                "__v": 0
+            },
+            {
+                "_id": "69fb1aa530911d7327b16312",
+                "category": {"_id": "69997d6438a505ae18d76f84", "name": "Article"},
+                "title": "How to Rank Your Business on Google Maps: A Simple Guide",
+                "content": `<p class="text-gray-300 leading-relaxed mb-4">A practical local SEO guide to helping nearby customers find your business.</p>
+<p class="text-gray-300 leading-relaxed mb-4">Think about the last time you searched online for a service near you. You probably looked at the map, checked a few nearby options and paid attention to the businesses that seemed trustworthy. Your customers often do the same. That is why showing up clearly on Google Maps can make a real difference to a local business.</p>
+<p class="text-gray-300 leading-relaxed mb-4">There is no instant trick that guarantees the top position. A better approach is to keep your business information accurate, make your profile useful and build a good experience for customers. Here are the steps that can help you improve your local visibility.</p>
+<h2 class="text-2xl font-bold mt-8 mb-4 text-purple-400">What influences Google Maps rankings?</h2>
+<p class="text-gray-300 leading-relaxed mb-4">Google considers several signals when deciding which local businesses to show. Three important factors are:</p>
+<p class="text-gray-300 leading-relaxed mb-4">Relevance: Does your business profile match what the person is searching for?</p>
+<p class="text-gray-300 leading-relaxed mb-4">Distance: How close is your business to the person searching, or to the location they entered?</p>
+<p class="text-gray-300 leading-relaxed mb-4">Prominence: How established and well-known does your business appear? Reviews and mentions from other websites can contribute to this picture.</p>
+<p class="text-gray-300 leading-relaxed mb-4">These factors are not a formula you can control completely. Be cautious of anyone who promises a guaranteed number-one position on Google Maps.</p>
+<h2 class="text-2xl font-bold mt-8 mb-4 text-purple-400">1. Claim and verify your Google Business Profile</h2>
+<p class="text-gray-300 leading-relaxed mb-4">First, search for your business on Google. A profile may already exist, so check before creating another one. If you find the right profile, claim it and complete Google's verification process. If you need to create a new profile, use your genuine business details. It may take some time for updates to appear across Google.</p>
+<h2 class="text-2xl font-bold mt-8 mb-4 text-purple-400">2. Fill in the business information</h2>
+<p class="text-gray-300 leading-relaxed mb-4">Give customers the details they need before they contact or visit you. Add your correct business name, address or service area, phone number, website, opening hours and services. Write a short description that explains what you offer. Keep special and holiday hours up to date, too. Use your real business name rather than adding extra search keywords to it.</p>
+<h2 class="text-2xl font-bold mt-8 mb-4 text-purple-400">3. Select the most suitable category</h2>
+<p class="text-gray-300 leading-relaxed mb-4">Your primary category should describe what your business mainly does. Choose the closest accurate option rather than a broad category that says very little. You can add other categories when they genuinely describe services your business provides. Avoid selecting categories just because they seem popular.</p>
+<h2 class="text-2xl font-bold mt-8 mb-4 text-purple-400">4. Add genuine photos</h2>
+<p class="text-gray-300 leading-relaxed mb-4">Photos help people understand what to expect. Add clear pictures of your premises, team, products, completed work or the services you provide. Recent photos taken by your team are often a useful place to start. Keep them relevant and make sure they represent your business honestly.</p>
+<h2 class="text-2xl font-bold mt-8 mb-4 text-purple-400">5. Encourage honest customer reviews</h2>
+<p class="text-gray-300 leading-relaxed mb-4">A simple follow-up message can remind a satisfied customer to leave a review. You can share your review link or display a QR code at your location. Take time to reply to reviews, including critical ones. Thank customers for their feedback and respond calmly and helpfully. Do not buy reviews or offer rewards in exchange for them.</p>
+<h2 class="text-2xl font-bold mt-8 mb-4 text-purple-400">6. Make sure your website supports your profile</h2>
+<p class="text-gray-300 leading-relaxed mb-4">Your website should show consistent business details, especially your name, address and phone number. Explain your main services on clear, useful pages and mention the areas you serve where it makes sense. Also check that the site works well on mobile phones and loads without unnecessary delays. A helpful website gives visitors more information after they find your profile.</p>
+<h2 class="text-2xl font-bold mt-8 mb-4 text-purple-400">7. Build local mentions</h2>
+<p class="text-gray-300 leading-relaxed mb-4">Make sure your business is listed accurately in relevant, trusted directories. Where appropriate, look for genuine opportunities to be mentioned by local business groups, associations, partners or news websites. Focus on relevant sources and accurate information rather than collecting large numbers of low-quality links.</p>
+<h2 class="text-2xl font-bold mt-8 mb-4 text-purple-400">8. Review your performance</h2>
+<p class="text-gray-300 leading-relaxed mb-4">Check the performance information available in your Google Business Profile. Look at the customer actions it reports, such as calls, website visits and requests for directions. Review the results over time and use them to spot areas that may need attention. For example, you may need clearer service information, updated photos or more complete opening hours.</p>
+<h2 class="text-2xl font-bold mt-8 mb-4 text-purple-400">Mistakes worth avoiding</h2>
+<ul class="list-disc pl-6 space-y-2 mb-6 text-gray-300">
+<li>Creating more than one profile for the same business when a duplicate is not needed.</li>
+<li>Using an address that does not represent the real business location or an eligible service area.</li>
+<li>Displaying different phone numbers or business details across websites and directories.</li>
+<li>Leaving customer reviews and questions unanswered.</li>
+</ul>
+<h2 class="text-2xl font-bold mt-8 mb-4 text-purple-400">How long does it take to improve your ranking?</h2>
+<p class="text-gray-300 leading-relaxed mb-4">There is no fixed timeline for appearing more prominently on Google Maps. Results can vary with the location, competition and the quality and completeness of your business information. Keep your profile accurate and review its performance regularly rather than expecting an overnight change.</p>
+<h2 class="text-2xl font-bold mt-8 mb-4 text-purple-400">Frequently asked questions</h2>
+<h3 class="text-xl font-semibold mt-4 mb-2">Is Google Business Profile free?</h3>
+<p class="text-gray-300 leading-relaxed mb-4">Yes. Creating and managing a Google Business Profile is free.</p>
+<h3 class="text-xl font-semibold mt-4 mb-2">How long does it take to rank on Google Maps?</h3>
+<p class="text-gray-300 leading-relaxed mb-4">There is no guaranteed timeframe. It depends on factors such as your location, local competition and profile quality.</p>
+<h3 class="text-xl font-semibold mt-4 mb-2">Can my business appear on Google Maps without a website?</h3>
+<p class="text-gray-300 leading-relaxed mb-4">Yes. A business can have a Google Business Profile without a website, although a useful website can provide extra information and support your online presence.</p>
+<h2 class="text-2xl font-bold mt-8 mb-4 text-purple-400">Keep improving, one step at a time</h2>
+<p class="text-gray-300 leading-relaxed mb-4">Better Google Maps visibility is usually the result of steady, accurate work—not a one-time change. Keep your business details current, share genuine photos, ask for honest feedback and make your website helpful to local customers. Small improvements, maintained consistently, can make it easier for people nearby to discover and understand your business.</p>
+<div class="bg-purple-900/20 p-6 rounded-xl mt-12">
+<h2 class="text-2xl font-bold mt-8 mb-4 text-purple-400">Need help with your website or local SEO?</h2>
+<p class="text-gray-300 leading-relaxed mb-4">Need help with your website or local SEO? <a href="/contact" class="text-purple-400 hover:text-purple-300 underline font-semibold">Get in touch with Vanurtech Media</a> to discuss your business goals.</p>
+</div>`,
+                "tags": ["how to rank your business on Google Maps", "Google Business Profile optimization", "local SEO in Bhubaneswar"],
+                "coverImage": "/images/blogs/Neon%20Google%20Maps%20Workspace%20Scene.png",
+                "coverImageAlt": "Phone showing a local business on Google Maps",
+                "readingTime": 7,
+                "status": "published",
+                "author": {"_id": "699d34062df6bae0c65b58c9", "name": "Vanurtech Media", "email": "vanurtechmediaofficial@gmail.com"},
+                "slug": "rank-business-on-google-maps",
+                "seoTitle": "How to Rank Your Business on Google Maps",
+                "seoDescription": "Learn how to improve your Google Maps visibility with practical tips for your business profile, photos, reviews, website and local presence.",
+                "publishedAt": "2026-12-18T06:00:00.000Z",
+                "createdAt": "2026-12-18T06:00:00.000Z",
+                "updatedAt": "2026-12-18T06:00:00.000Z",
+                "__v": 0
+            },
+            {
+                "_id": "69fb1aa530911d7327b16313",
+                "category": {"_id": "69997d6438a505ae18d76f84", "name": "Article"},
+                "title": "7 Signs Your Business Needs a CRM",
+                "content": `<p class="text-gray-300 leading-relaxed mb-4">Running a business means juggling customers, chasing leads, tracking sales and keeping relationships alive. When you handle all of that through spreadsheets, notebooks or WhatsApp chats, things get messy fast.</p>
+<p class="text-gray-300 leading-relaxed mb-4">That is where a CRM (Customer Relationship Management) system comes in. It keeps customer details, sales activity and follow-ups in one place.</p>
+<p class="text-gray-300 leading-relaxed mb-4">How do you know when your business needs one? Here are seven common signs your business needs a CRM.</p>
+<h2 class="text-2xl font-bold mt-8 mb-4 text-purple-400">1. You Are Losing Track of Customer Details</h2>
+<p class="text-gray-300 leading-relaxed mb-4">Do you store customer details in spreadsheets, notebooks or phone contacts?</p>
+<p class="text-gray-300 leading-relaxed mb-4">When details are spread across places, finding the right information when you need it becomes hard. A CRM keeps customer names, phone numbers, email addresses, enquiry details and past conversations in one system.</p>
+<h2 class="text-2xl font-bold mt-8 mb-4 text-purple-400">2. You Forget to Follow Up with Leads</h2>
+<p class="text-gray-300 leading-relaxed mb-4">Not every customer decides after the first call. Some need information or more time before they buy.</p>
+<p class="text-gray-300 leading-relaxed mb-4">If your team forgets to follow up, you may lose customers. A CRM helps you set follow-up reminders and see which leads need attention.</p>
+<h2 class="text-2xl font-bold mt-8 mb-4 text-purple-400">3. Your Sales Team Has Trouble Managing Leads</h2>
+<p class="text-gray-300 leading-relaxed mb-4">When several employees handle customer enquiries, it gets confusing to know who is responsible for each lead.</p>
+<p class="text-gray-300 leading-relaxed mb-4">A CRM lets businesses assign leads to team members, check progress and keep an eye on sales activity. This makes the sales process more organized.</p>
+<h2 class="text-2xl font-bold mt-8 mb-4 text-purple-400">4. You Cannot Easily Track Your Sales Performance</h2>
+<p class="text-gray-300 leading-relaxed mb-4">Do you know how many enquiries your business gets every month? How many turn into paying customers?</p>
+<p class="text-gray-300 leading-relaxed mb-4">Without records, understanding sales performance is hard. A CRM dashboard can help you track leads, sales activity, conversions and team performance.</p>
+<h2 class="text-2xl font-bold mt-8 mb-4 text-purple-400">5. Customer Communication Is Not Organized</h2>
+<p class="text-gray-300 leading-relaxed mb-4">Customer conversations may happen over phone calls, emails, WhatsApp and other channels.</p>
+<p class="text-gray-300 leading-relaxed mb-4">When these talks are not recorded properly, your team may miss details. A CRM helps keep a record of customer interactions so your team can understand past conversations and give better support.</p>
+<h2 class="text-2xl font-bold mt-8 mb-4 text-purple-400">6. Your Business Is Growing, but Manual Work Is Increasing</h2>
+<p class="text-gray-300 leading-relaxed mb-4">As your business grows, the number of customers, enquiries and daily tasks goes up too.</p>
+<p class="text-gray-300 leading-relaxed mb-4">Doing everything by hand takes time and raises the chance of mistakes. A CRM can help automate tasks such as follow-up reminders, lead assignments and customer updates, depending on its features.</p>
+<h2 class="text-2xl font-bold mt-8 mb-4 text-purple-400">7. You Want to Improve Customer Relationships</h2>
+<p class="text-gray-300 leading-relaxed mb-4">Customer relationships matter for long-term business growth.</p>
+<p class="text-gray-300 leading-relaxed mb-4">When your team understands customer needs, past interactions and pending requests, it becomes easier to give timely and relevant support. A CRM helps your business keep customer records and build stronger relationships.</p>
+<h2 class="text-2xl font-bold mt-8 mb-4 text-purple-400">What Are the Benefits of Using a CRM?</h2>
+<p class="text-gray-300 leading-relaxed mb-4">A CRM system can help your business:</p>
+<ul class="list-disc pl-6 space-y-2 mb-6 text-gray-300">
+<li>Manage all customer information in one place.</li>
+<li>Track enquiries and sales opportunities.</li>
+<li>Reduce missed follow-ups.</li>
+<li>Improve team coordination.</li>
+<li>Monitor sales performance.</li>
+<li>Save time through automation.</li>
+<li>Build stronger customer relationships.</li>
+</ul>
+<h2 class="text-2xl font-bold mt-8 mb-4 text-purple-400">How to Choose the Right CRM for Your Business</h2>
+<p class="text-gray-300 leading-relaxed mb-4">Before picking a CRM, think about your business requirements. Look for a system that offers:</p>
+<ul class="list-disc pl-6 space-y-2 mb-6 text-gray-300">
+<li>Easy-to-use customer management.</li>
+<li>Lead tracking and follow-up reminders.</li>
+<li>Sales reports and dashboards.</li>
+<li>Employee access and role management.</li>
+<li>Integration with the tools your business already uses.</li>
+<li>Custom features that match your workflow.</li>
+</ul>
+<p class="text-gray-300 leading-relaxed mb-4">A CRM should solve your business problems, not make daily work more complicated.</p>
+<h2 class="text-2xl font-bold mt-8 mb-4 text-purple-400">Final Thoughts</h2>
+<p class="text-gray-300 leading-relaxed mb-4">If your business is losing leads, missing follow-ups or struggling to manage customer information, it may be time to consider a CRM system.</p>
+<p class="text-gray-300 leading-relaxed mb-4">The right CRM can make customer management easier, improve sales coordination and help your business grow in an organized way.</p>
+<div class="bg-purple-900/20 p-6 rounded-xl mt-12">
+<h2 class="text-2xl font-bold mt-8 mb-4 text-purple-400">Looking for a CRM solution for your business?</h2>
+<p class="text-gray-300 leading-relaxed mb-4">At Vanurtech Media, we help businesses explore custom software and CRM development solutions based on their requirements. See our <a href="/crm-development-company-india" class="text-purple-400 hover:text-purple-300 underline">CRM development services</a> or <a href="/contact" class="text-purple-400 hover:text-purple-300 underline font-semibold">contact us</a>.</p>
+</div>
+<h2 class="text-2xl font-bold mt-8 mb-4 text-purple-400">Frequently Asked Questions (FAQs)</h2>
+<h3 class="text-xl font-semibold mt-4 mb-2">What is a CRM system?</h3>
+<p class="text-gray-300 leading-relaxed mb-4">A CRM system is software that helps businesses manage customer information, enquiries, sales activities and communication.</p>
+<h3 class="text-xl font-semibold mt-4 mb-2">Is CRM useful for small businesses?</h3>
+<p class="text-gray-300 leading-relaxed mb-4">Yes. Small businesses can use CRM software to organize leads, manage follow-ups and maintain customer records.</p>
+<h3 class="text-xl font-semibold mt-4 mb-2">Can a CRM help increase sales?</h3>
+<p class="text-gray-300 leading-relaxed mb-4">A CRM can support sales growth by helping teams track leads, follow up on time and manage sales opportunities.</p>
+<h3 class="text-xl font-semibold mt-4 mb-2">Is custom CRM software better than ready-made CRM software?</h3>
+<p class="text-gray-300 leading-relaxed mb-4">It depends on your requirements. Custom CRM software can be developed around your business workflow, while ready-made CRM software provides existing features.</p>
+<h3 class="text-xl font-semibold mt-4 mb-2">When should a business start using CRM software?</h3>
+<p class="text-gray-300 leading-relaxed mb-4">A business should consider CRM when managing customer details, tracking leads or following up manually becomes difficult.</p>`,
+                "tags": ["signs your business needs a CRM", "business needs CRM", "custom CRM software", "CRM for small business"],
+                "coverImage": "/images/blogs/Purple%20CRM%20Workspace%20with%20Neon%20Icons.png",
+                "coverImageAlt": "7 signs your business needs a CRM, with a CRM dashboard on a laptop",
+                "readingTime": 6,
+                "status": "published",
+                "author": {"_id": "699d34062df6bae0c65b58c9", "name": "Vanurtech Media", "email": "vanurtechmediaofficial@gmail.com"},
+                "slug": "signs-your-business-needs-crm",
+                "seoTitle": "7 Signs Your Business Needs a CRM",
+                "seoDescription": "Losing leads or missing follow-ups? Check these 7 signs your business needs a CRM and learn how to choose the right one.",
+                "publishedAt": "2026-12-18T06:00:00.000Z",
+                "createdAt": "2026-12-18T06:00:00.000Z",
+                "updatedAt": "2026-12-18T06:00:00.000Z",
+                "__v": 0
             }
         ],
         "pagination": {
             "currentPage": 1,
             "totalPages": 1,
-            "totalBlogs": 6,
+            "totalBlogs": 9,
             "hasNext": false,
             "hasPrev": false
         }
