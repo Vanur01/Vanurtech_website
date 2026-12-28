@@ -1,0 +1,25 @@
+{
+  "name": "Vanurtech Media Pvt. Ltd.",
+  "short_name": "Vanurtech",
+  "description": "AI-powered custom software, CRM, SaaS, and mobile app development company in India.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#0B0011",
+  "lang": "en",
+  "icons": [
+    {
+      "src": "/favicon.ico",
+      "sizes": "48x48",
+      "type": "image/x-icon",
+      "purpose": "any"
+    },
+    {
+      "src": "/images/logo-1.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}

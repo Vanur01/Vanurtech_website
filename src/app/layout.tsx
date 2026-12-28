@@ -100,8 +100,7 @@ export const metadata: Metadata = {
     // ],
   },
 
-  // Manifest
-  // manifest: "/manifest.json",
+  manifest: "/manifest.json",
 
   // Verification
   verification: {
