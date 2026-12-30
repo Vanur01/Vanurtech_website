@@ -2,23 +2,32 @@
 
 import React, { useState } from "react";
 import {
-  Rocket,
   Phone,
-  MessageSquare,
-  Send,
   CheckCircle,
   XCircle,
-  PhoneCall,
   Sparkles,
   ArrowRight,
-  User
+  User,
 } from "lucide-react";
+import { useRouter } from "next/navigation";
+import { getWhatsAppUrl } from "@/lib/whatsapp";
 import { ctaApi } from "@/api";
 import { motion, AnimatePresence } from "framer-motion";
 import { getCountryByLabel } from "@/constants/countries";
 import { CountryCodeSelect } from "@/components/CountryCodeSelect";
 
-export default function CTASection() {
+type CTASectionProps = {
+  headline?: string;
+  subline?: string;
+  preselectedService?: string;
+};
+
+export default function CTASection({
+  headline = "Ready for a free consultation?",
+  subline = "Tell us your name and number—we'll call back with next steps for your web, CRM, or AI project.",
+  preselectedService,
+}: CTASectionProps = {}) {
+  const router = useRouter();
   const [countryLabel, setCountryLabel] = useState("IN");
   const selectedCountry = getCountryByLabel(countryLabel);
   const [mobile, setMobile] = useState("");
@@ -73,17 +82,12 @@ export default function CTASection() {
       });
 
       if (response.success) {
-        const phoneNumber = "7978874959";
-        const whatsappMsg = encodeURIComponent(`Hi Vanurtech Media Pvt. Ltd.! I have submitted my request for a consultation. My name is ${name.trim()} and my contact number is ${cleanMobile}.`);
-        const whatsappUrl = `https://wa.me/${phoneNumber}?text=${whatsappMsg}`;
-        window.open(whatsappUrl, "_blank");
-
-        // Clear form
         setMobile("");
         setName("");
-
-        // Show success message
-        showNotification("success", "🎉 Thank you! Our team will reach out to you shortly.");
+        const thanksUrl = preselectedService
+          ? `/thank-you?service=${encodeURIComponent(preselectedService)}`
+          : "/thank-you";
+        router.push(thanksUrl);
       }
     } catch (error: any) {
       console.error("CTA submission error:", error);
@@ -92,12 +96,6 @@ export default function CTASection() {
       setIsSubmitting(false);
     }
   };
-
-  const actionItems = [
-    { icon: <PhoneCall className="w-5 h-5 text-purple-400" />, text: "Talk to Experts" },
-    { icon: <MessageSquare className="w-5 h-5 text-purple-400" />, text: "Get Free Consultation" },
-    { icon: <Rocket className="w-5 h-5 text-purple-400" />, text: "Start Your Project Today" },
-  ];
 
   return (
     <div id="consultation" className="relative mt-0 mb-6 w-full bg-[#0B0011] px-4 pt-8 md:pt-10 pb-10 sm:pb-14 md:pb-20">
@@ -153,37 +151,13 @@ export default function CTASection() {
               Upgrade Your Business
             </div>
 
-            <h2 className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-bold text-white leading-tight mb-4 sm:mb-6">
-              Let&apos;s Solve Your Business{" "}
-              <span className="bg-linear-to-r from-purple-400 via-purple-500 to-pink-400 bg-clip-text text-transparent">
-                Challenges with AI
-              </span>
+            <h2 className="type-h2 text-white leading-tight mb-4 sm:mb-6 max-w-xl">
+              {headline}
             </h2>
 
-            <p className="text-gray-300 text-base sm:text-lg md:text-xl max-w-xl mb-8 sm:mb-10 leading-relaxed opacity-80">
-              Get a free consultation and discover how custom software can transform
-              your operations and increase your revenue.
+            <p className="text-body-muted text-base sm:text-lg max-w-xl leading-relaxed prose-width">
+              {subline}
             </p>
-
-            <div className="space-y-3 sm:space-y-4">
-              {actionItems.map((item, index) => (
-                <motion.div
-                  key={index}
-                  initial={{ opacity: 0, y: 10 }}
-                  whileInView={{ opacity: 1, y: 0 }}
-                  viewport={{ once: true }}
-                  transition={{ delay: index * 0.1 + 0.3 }}
-                  className="flex items-center gap-3 sm:gap-4 group cursor-default"
-                >
-                  <div className="p-2.5 sm:p-3 rounded-xl bg-purple-500/5 border border-purple-500/10 group-hover:bg-purple-500/20 group-hover:border-purple-500/30 transition-all duration-300 shrink-0">
-                    {item.icon}
-                  </div>
-                  <span className="text-gray-300 text-sm sm:text-base font-medium group-hover:text-white transition-colors duration-300">
-                    {item.text}
-                  </span>
-                </motion.div>
-              ))}
-            </div>
           </motion.div>
 
           {/* Form Right */}
@@ -198,9 +172,6 @@ export default function CTASection() {
             <div className="absolute inset-0 bg-purple-500/10 blur-3xl -z-10" />
 
             <div className="rounded-2xl sm:rounded-3xl border border-purple-500/20 bg-purple-950/30 backdrop-blur-md p-5 sm:p-8 md:p-10 shadow-2xl">
-              <h3 className="text-xl sm:text-2xl font-bold text-white mb-1 sm:mb-2">Ready to start?</h3>
-              <p className="text-gray-400 text-sm sm:text-base mb-5 sm:mb-6">Tell us about your project and we&apos;ll get back to you.</p>
-
               <form onSubmit={handleSubmit} className="space-y-4 sm:space-y-6">
                 {/* Name Input */}
                 <div className="relative group">
@@ -245,12 +216,34 @@ export default function CTASection() {
                       <div className="w-5 h-5 sm:w-6 sm:h-6 border-2 border-white/30 border-t-white rounded-full animate-spin" />
                     ) : (
                       <>
-                        <span className="tracking-wide">Submit Request</span>
+                        <span className="tracking-wide">Request Free Consultation</span>
                         <ArrowRight className="w-4 h-4 sm:w-5 sm:h-5 transition-transform duration-300 group-hover:translate-x-1" />
                       </>
                     )}
                   </button>
                 </div>
+                <p className="text-center text-sm text-gray-400 pt-1">
+                  {preselectedService ? (
+                    <>
+                      <a
+                        href={`/contact?service=${encodeURIComponent(preselectedService)}`}
+                        className="font-semibold text-purple-300 hover:text-white hover:underline"
+                      >
+                        Send a detailed brief
+                      </a>
+                      <span className="mx-2 text-gray-600">·</span>
+                    </>
+                  ) : null}
+                  Prefer WhatsApp?{" "}
+                  <a
+                    href={getWhatsAppUrl("Hi Vanurtech — I'd like a quick consultation.")}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="font-semibold text-[#25D366] hover:underline"
+                  >
+                    Chat with us
+                  </a>
+                </p>
               </form>
             </div>
           </motion.div>

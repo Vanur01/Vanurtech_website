@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="788" viewBox="0 0 1400 788" role="img" aria-label="Google Maps local SEO">
+  <defs>
+    <linearGradient id="bg2" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0c0014"/>
+      <stop offset="100%" stop-color="#160820"/>
+    </linearGradient>
+  </defs>
+  <rect width="1400" height="788" fill="url(#bg2)"/>
+  <path d="M0 520 Q350 420 700 480 T1400 440 L1400 788 L0 788 Z" fill="#1e3a2a33"/>
+  <path d="M0 580 Q400 500 800 560 T1400 520 L1400 788 L0 788 Z" fill="#14532d22"/>
+  <circle cx="720" cy="360" r="220" fill="#0f172a" stroke="#334155"/>
+  <path d="M720 200 L820 480 L720 430 L620 480 Z" fill="#ef4444" stroke="#fecaca"/>
+  <circle cx="720" cy="330" r="48" fill="#3b82f6" stroke="#fff" stroke-width="6"/>
+  <rect x="980" y="120" width="320" height="520" rx="32" fill="#111827" stroke="#475569"/>
+  <rect x="1010" y="160" width="260" height="120" rx="12" fill="#1f2937"/>
+  <text x="1030" y="200" fill="#f8fafc" font-family="system-ui,sans-serif" font-size="22" font-weight="700">Your Business</text>
+  <text x="1030" y="230" fill="#fbbf24" font-family="system-ui,sans-serif" font-size="18">★★★★★ 4.8</text>
+  <text x="1030" y="258" fill="#94a3b8" font-family="system-ui,sans-serif" font-size="16">Bhubaneswar · Open now</text>
+  <rect x="1010" y="310" width="120" height="40" rx="8" fill="#2563eb"/>
+  <text x="1034" y="336" fill="#fff" font-family="system-ui,sans-serif" font-size="15" font-weight="600">Directions</text>
+  <rect x="1140" y="310" width="130" height="40" rx="8" fill="#1f2937" stroke="#64748b"/>
+  <text x="1162" y="336" fill="#e2e8f0" font-family="system-ui,sans-serif" font-size="15">Website</text>
+  <text x="700" y="700" text-anchor="middle" fill="#c4b5fd" font-family="system-ui,sans-serif" font-size="28" font-weight="700">Rank on Google Maps</text>
+</svg>

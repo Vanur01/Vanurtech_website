@@ -6,7 +6,6 @@ import {
   Sparkles, 
   Award, 
   Rocket, 
-  Zap, 
   HeartHandshake, 
   ShieldCheck,
   CheckCircle2
@@ -15,45 +14,41 @@ import {
 export default function WhyChooseUs({ onConsultClick }: { onConsultClick?: () => void }) {
   const points = [
     {
-      title: "10+ Years Experience",
-      desc: "A decade of mastery in delivering robust digital ecosystems.",
-      icon: Award,
-      color: "text-purple-400",
-      bg: "bg-purple-500/10",
-      borderColor: "group-hover:border-purple-500/50"
-    },
-    {
-      title: "Custom-Built Solutions",
-      desc: "No templates. Every line of code is written for your logic.",
+      title: "300+ projects delivered",
+      proof: "200+ businesses served",
+      desc: "Web, mobile, CRM, and automation shipped with clear milestones.",
       icon: Rocket,
       color: "text-pink-400",
       bg: "bg-pink-500/10",
       borderColor: "group-hover:border-pink-500/50"
     },
     {
-      title: "AI Automation",
-      desc: "Integrating next-gen AI to eliminate manual overhead.",
-      icon: Zap,
-      color: "text-amber-400",
-      bg: "bg-amber-500/10",
-      borderColor: "group-hover:border-amber-500/50"
-    },
-    {
-      title: "Dedicated Support",
-      desc: "Continuous consultation and strategic technical partnership.",
+      title: "99% client satisfaction",
+      proof: "Based on client feedback",
+      desc: "We stay accountable after launch with support and iteration.",
       icon: HeartHandshake,
       color: "text-emerald-400",
       bg: "bg-emerald-500/10",
       borderColor: "group-hover:border-emerald-500/50"
     },
     {
-      title: "Proven Track Record",
-      desc: "Reliable execution across diverse global industries.",
+      title: "100+ CRMs delivered",
+      proof: "Sales & ops teams",
+      desc: "Custom pipelines, dashboards, and integrations—not one-size templates.",
       icon: ShieldCheck,
       color: "text-blue-400",
       bg: "bg-blue-500/10",
       borderColor: "group-hover:border-blue-500/50"
-    }
+    },
+    {
+      title: "10+ years in software",
+      proof: "Since 2014",
+      desc: "Experienced delivery across industries, from discovery to long-term support.",
+      icon: Award,
+      color: "text-purple-400",
+      bg: "bg-purple-500/10",
+      borderColor: "group-hover:border-purple-500/50"
+    },
   ];
 
   return (
@@ -119,6 +114,9 @@ export default function WhyChooseUs({ onConsultClick }: { onConsultClick?: () =>
               </div>
 
               <div className="relative z-10">
+                <p className="text-[11px] font-bold uppercase tracking-widest text-purple-300/80 mb-1">
+                  {point.proof}
+                </p>
                 <h3 className="text-lg font-bold text-white mb-2 group-hover:text-white transition-colors">{point.title}</h3>
                 <p className="text-gray-400 text-sm leading-relaxed group-hover:text-gray-300 transition-colors">{point.desc}</p>
               </div>
@@ -178,11 +176,16 @@ export default function WhyChooseUs({ onConsultClick }: { onConsultClick?: () =>
           transition={{ delay: 0.5 }}
           className="mt-10 pt-6 border-t border-white/5 flex flex-col md:flex-row items-center justify-between gap-6"
         >
-          <p className="text-gray-400 text-sm italic text-center md:text-left opacity-60">
-            "We don&apos;t just build software we build solutions that solve real business problems."
-          </p>
+          <blockquote className="text-gray-300 text-sm md:text-base text-center md:text-left max-w-xl border-l-2 border-purple-500/40 pl-4">
+            <p className="italic">
+              &ldquo;We don&apos;t just build software—we build solutions that solve real business problems.&rdquo;
+            </p>
+            <footer className="mt-2 text-xs font-semibold not-italic text-purple-300/80">
+              — Vanurtech Media Pvt. Ltd.
+            </footer>
+          </blockquote>
           <div className="flex gap-6 opacity-20 select-none grayscale hover:grayscale-0 hover:opacity-50 transition-all duration-700">
-            {[Award, Rocket, Zap].map((Icon, i) => <Icon key={i} size={22} className="text-white" />)}
+            {[Award, Rocket, ShieldCheck].map((Icon, i) => <Icon key={i} size={22} className="text-white" />)}
           </div>
         </motion.div>
       </div>

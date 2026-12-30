@@ -1,5 +1,6 @@
 import { MetadataRoute } from 'next'
 import blogDataJSON from '@/data/blogData'
+import { getAllLocationPageSlugs } from '@/lib/locationPages'
 import { INDEXABLE_ROUTES, SITE_URL } from '@/lib/site'
 
 export default function sitemap(): MetadataRoute.Sitemap {
@@ -10,7 +11,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
           .map((b) => `/blog/${b.slug}`)
       : []
 
-  const routes = [...INDEXABLE_ROUTES, ...blogSlugs]
+  const geoRoutes = getAllLocationPageSlugs().map((s) => `/${s}`)
+  const routes = [...INDEXABLE_ROUTES, ...geoRoutes, ...blogSlugs]
 
   return routes.map((route) => ({
     url: route === '' ? SITE_URL : `${SITE_URL}${route}`,

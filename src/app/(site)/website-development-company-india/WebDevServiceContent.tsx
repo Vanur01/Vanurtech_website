@@ -1,16 +1,15 @@
 "use client";
 
 import React, { useState } from "react";
-import Link from "next/link";
-import CTASection from "@/components/CTASection";
 import Partners from "@/components/Partners";
 import { CTAModal } from "@/components/CTAModal";
 import { HeroSection } from "./components/HeroSection";
 import { ProblemSection } from "./components/ProblemSection";
 import { FeaturesSection } from "./components/FeaturesSection";
 import { BenefitsSection } from "./components/BenefitsSection";
-import { GlobalTargeting } from "./components/GlobalTargeting";
 import { WhyChooseUsSection } from "./components/WhyChooseUsSection";
+import { ServiceGlobalTargeting } from "@/components/ServicePage/ServiceGlobalTargeting";
+import { ServicePageEnd } from "@/components/ServicePage/ServicePageEnd";
 
 export default function WebDevServiceContent() {
   const [isModalOpen, setIsModalOpen] = useState(false);
@@ -23,43 +22,14 @@ export default function WebDevServiceContent() {
       <ProblemSection />
       <FeaturesSection />
       <BenefitsSection />
-      <GlobalTargeting />
+      <ServiceGlobalTargeting serviceHubSlug="website-development-company-india" />
       <WhyChooseUsSection onConsultClick={onConsultClick} />
 
       <div className="py-12 bg-white/2">
         <Partners />
       </div>
 
-      {/* SEO Internal Links */}
-      <section className="py-16 relative z-10 border-t border-white/10">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center text-zinc-400 text-sm md:text-base">
-          <p>
-            Looking for more solutions? Explore our{" "}
-            <Link
-              href="/crm-development-company-india"
-              className="text-[#D3B4FF] hover:text-white transition-colors duration-300 underline underline-offset-4"
-            >
-              CRM Development
-            </Link>,{" "}
-            <Link
-              href="/ai-business-automation-india"
-              className="text-[#D3B4FF] hover:text-white transition-colors duration-300 underline underline-offset-4"
-            >
-              AI Automation
-            </Link>{" "}
-            and{" "}
-            <Link
-              href="/seo-services-india"
-              className="text-[#D3B4FF] hover:text-white transition-colors duration-300 underline underline-offset-4"
-            >
-              Expert SEO Services
-            </Link>{" "}
-            for comprehensive business growth.
-          </p>
-        </div>
-      </section>
-
-      <CTASection />
+      <ServicePageEnd slug="website-development-company-india" />
 
       <CTAModal isOpen={isModalOpen} onClose={() => setIsModalOpen(false)} />
 

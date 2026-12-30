@@ -4,6 +4,7 @@ import React, { useEffect, useMemo, useRef, useState } from "react";
 import { AnimatePresence, motion } from "framer-motion";
 import { Search } from "lucide-react";
 import { COUNTRIES, getCountryByLabel, type Country } from "@/constants/countries";
+import { detectCountryLabelFromBrowser } from "@/lib/countryFlag";
 
 const regionNames =
   typeof Intl !== "undefined" ? new Intl.DisplayNames(["en"], { type: "region" }) : null;
@@ -37,6 +38,8 @@ type CountryCodeSelectProps = {
   onChange: (label: string) => void;
   variant?: "rounded" | "section" | "underline";
   className?: string;
+  /** Set country from browser locale/timezone once on mount */
+  autoDetectCountry?: boolean;
 };
 
 export function CountryCodeSelect({
@@ -44,6 +47,7 @@ export function CountryCodeSelect({
   onChange,
   variant = "rounded",
   className = "",
+  autoDetectCountry = true,
 }: CountryCodeSelectProps) {
   const selected = getCountryByLabel(value);
   const [isOpen, setIsOpen] = useState(false);
@@ -55,6 +59,15 @@ export function CountryCodeSelect({
     () => COUNTRIES.filter((c) => countryMatchesQuery(c, search)),
     [search],
   );
+
+  useEffect(() => {
+    if (!autoDetectCountry) return;
+    const detected = detectCountryLabelFromBrowser();
+    if (detected && COUNTRIES.some((c) => c.label === detected)) {
+      onChange(detected);
+    }
+    // eslint-disable-next-line react-hooks/exhaustive-deps -- run once on mount
+  }, []);
 
   useEffect(() => {
     function handleClickOutside(event: MouseEvent) {
@@ -74,9 +87,9 @@ export function CountryCodeSelect({
   }, [isOpen]);
 
   const roundedButton =
-    "w-full h-full bg-purple-900/10 border border-purple-500/10 rounded-2xl py-4 px-3 sm:px-4 text-white text-sm sm:text-base focus:outline-none focus:ring-1 focus:ring-purple-500/50 transition-all flex items-center justify-between";
+    "flex h-full w-full items-center gap-2 bg-purple-900/10 border border-purple-500/10 rounded-2xl py-4 px-3 sm:px-4 text-white text-sm sm:text-base focus:outline-none focus:ring-1 focus:ring-purple-500/50 transition-all";
   const roundedButtonSection =
-    "w-full h-full bg-purple-900/20 border border-purple-500/20 rounded-xl sm:rounded-2xl py-3.5 sm:py-4 px-3 sm:px-4 text-white text-sm sm:text-base focus:outline-none focus:ring-1 focus:ring-purple-500/50 focus:border-purple-500/50 transition-all flex items-center justify-between";
+    "flex h-full min-h-[52px] w-full items-center gap-2 rounded-xl border border-white/10 bg-white/[0.04] px-2.5 py-3.5 text-sm text-white transition-[border-color,box-shadow] hover:border-white/20 focus:outline-none focus-visible:ring-2 focus-visible:ring-purple-500/35 focus-visible:border-purple-500/45";
 
   const underlineButton =
     "flex h-[42px] w-full items-center justify-between border-b border-white/30 bg-transparent px-1 pb-1 text-white outline-none transition-colors focus:border-purple-500";
@@ -86,7 +99,7 @@ export function CountryCodeSelect({
   return (
     <div
       ref={rootRef}
-      className={`relative shrink-0 ${isRoundedLike ? "w-[100px] sm:w-[115px]" : "w-[90px]"} ${className}`}
+      className={`relative shrink-0 ${isRoundedLike ? "w-[7.25rem] sm:w-[7.75rem]" : "w-[90px]"} ${className}`}
     >
       <button
         type="button"
@@ -101,13 +114,20 @@ export function CountryCodeSelect({
         aria-expanded={isOpen}
         aria-haspopup="listbox"
       >
-        <img
-          src={selected.flag}
-          alt=""
-          className={`shrink-0 rounded-[2px] object-cover ${isRoundedLike ? "h-auto w-5 sm:w-6" : "h-auto w-5"}`}
-        />
-        <span className={`text-sm font-medium ${isRoundedLike ? "mx-1 tracking-tight" : ""}`}>
-          {selected.code}
+        <span className="flex min-w-0 flex-1 items-center gap-1.5">
+          {/* Flag CDN — emoji flags often render as "US" letters on Windows */}
+          <img
+            src={selected.flag}
+            alt=""
+            width={20}
+            height={14}
+            className="h-3.5 w-5 shrink-0 rounded-[2px] object-cover ring-1 ring-white/10"
+            loading="lazy"
+            decoding="async"
+          />
+          <span className="truncate text-sm font-semibold tabular-nums tracking-tight">
+            {selected.code}
+          </span>
         </span>
         <svg
           xmlns="http://www.w3.org/2000/svg"
@@ -119,7 +139,8 @@ export function CountryCodeSelect({
           strokeWidth="2"
           strokeLinecap="round"
           strokeLinejoin="round"
-          className={`shrink-0 ${isRoundedLike ? "text-purple-400" : "ml-1 text-white/60"}`}
+          className={`shrink-0 ${isRoundedLike ? "text-purple-400" : "text-white/60"}`}
+          aria-hidden
         >
           <path d="m6 9 6 6 6-6" />
         </svg>
@@ -168,7 +189,14 @@ export function CountryCodeSelect({
                     }}
                     className="flex cursor-pointer items-center gap-3 rounded-lg p-2.5 transition-colors hover:bg-purple-500/20 sm:p-3"
                   >
-                    <img src={c.flag} alt="" className="h-auto w-6 shrink-0 rounded-[2px] object-cover" />
+                    <img
+                      src={c.flag}
+                      alt=""
+                      width={20}
+                      height={14}
+                      className="h-3.5 w-5 shrink-0 rounded-[2px] object-cover ring-1 ring-white/10"
+                      loading="lazy"
+                    />
                     <div className="min-w-0 flex-1">
                       <span className="block truncate text-sm font-medium text-white">
                         {c.code}{" "}

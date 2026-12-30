@@ -1,11 +1,14 @@
 "use client";
 
-import React, { useState, useEffect } from "react";
-import { Sparkles, ExternalLink } from "lucide-react";
+import React, { useMemo, useState } from "react";
+import { Sparkles, ExternalLink, ArrowRight } from "lucide-react";
 import { motion } from "framer-motion";
+import Link from "next/link";
+import { useRouter } from "next/navigation";
 // import { projectApi, Project } from "@/api";
 import productDataJSON from "@/data/productData";
 import { hasValidLeadAccess, ProjectLeadModal } from "@/components/ProjectLeadModal";
+import { getFeaturedProjectMeta } from "@/lib/featuredProjectMeta";
 
 type Category = {
   _id: string;
@@ -29,24 +32,26 @@ type Project = {
   __v: number;
 };
 
+function ProjectCardSkeleton() {
+  return (
+    <div className="h-full min-h-[420px] rounded-2xl sm:rounded-3xl border border-purple-900/40 bg-purple-950/20 p-6 animate-pulse">
+      <div className="h-3 w-24 rounded bg-purple-900/50 mb-4" />
+      <div className="h-8 w-3/4 rounded bg-purple-900/40 mb-4" />
+      <div className="space-y-2 mb-6">
+        <div className="h-3 w-full rounded bg-white/5" />
+        <div className="h-3 w-5/6 rounded bg-white/5" />
+      </div>
+      <div className="h-48 rounded-xl bg-purple-900/30" />
+    </div>
+  );
+}
+
 export default function FeaturedProjects() {
   const [hoveredCard, setHoveredCard] = useState<string | null>(null);
-  const [projects, setProjects] = useState<Project[]>([]);
-  const [isLoading, setIsLoading] = useState(true);
-  const [error, setError] = useState("");
-  const [landOpen, setLandOpen] = useState(false);
-
-  // Load first 6 projects from static data
-  useEffect(() => {
-    try {
-      const all = productDataJSON.result.projects as Project[];
-      setProjects(all.slice(0, 6));
-    } catch (err: any) {
-      setError(err.message || "Failed to load projects");
-    } finally {
-      setIsLoading(false);
-    }
-  }, []);
+  const projects = useMemo(
+    () => (productDataJSON.result.projects as Project[]).slice(0, 6),
+    []
+  );
 
   /* API call (commented out — using static data above)
   useEffect(() => {
@@ -103,7 +108,7 @@ export default function FeaturedProjects() {
           >
             <Sparkles size={16} className="text-purple-400" />
             <span className="text-purple-300 text-xs sm:text-sm font-medium tracking-wide">
-              Featured Case Studies
+              Portfolio
             </span>
           </motion.div>
 
@@ -111,20 +116,14 @@ export default function FeaturedProjects() {
             initial={{ opacity: 0, y: -20 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.6, delay: 0.2 }}
-            className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-bold mb-6 leading-tight tracking-tight"
+            className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-bold mb-6 leading-tight tracking-tight text-white"
           >
-            <span className="text-white">Our Work That</span>
-            <br className="hidden sm:block" />
-            <span className="text-transparent bg-clip-text bg-linear-to-r from-purple-400 to-pink-600">
-              {" "}Speaks{" "}
-            </span>
-            <span className="text-white">for Itself</span>
+            Selected Work
           </motion.h2>
 
-          <p className="text-sm sm:text-base md:text-lg text-gray-300 max-w-3xl mx-auto">
-            A glimpse into some of the impactful digital experiences we’ve
-            crafted across industries from website design to custom
-            applications.
+          <p className="text-sm sm:text-base md:text-lg text-gray-300 max-w-2xl mx-auto">
+            Recent builds across web, mobile, and automation—with the industry,
+            services, and outcome at a glance.
           </p>
 
           {/* Decorative Line with Icon */}
@@ -147,34 +146,8 @@ export default function FeaturedProjects() {
           </motion.div>
         </div>
 
-        {/* Loading State */}
-        {isLoading && (
-          <div className="flex flex-col items-center justify-center py-20">
-            <div className="relative">
-              <div className="w-16 h-16 border-4 border-purple-500/30 border-t-purple-500 rounded-full animate-spin"></div>
-              <Sparkles className="absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 w-6 h-6 text-purple-400" />
-            </div>
-            <p className="text-gray-400 mt-6 text-lg">
-              Loading featured projects...
-            </p>
-          </div>
-        )}
-
-        {/* Error State */}
-        {error && !isLoading && (
-          <div className="text-center py-20">
-            <p className="text-red-400 mb-6 text-lg">{error}</p>
-            <button
-              onClick={() => window.location.reload()}
-              className="px-6 py-3 rounded-full bg-purple-600 text-white font-semibold hover:bg-purple-500 transition-colors"
-            >
-              Try Again
-            </button>
-          </div>
-        )}
-
         {/* Projects Grid - Alternating Layout (Only 6 projects) */}
-        {!isLoading && !error && projects.length > 0 && (
+        {projects.length > 0 && (
           <div className="space-y-6 sm:space-y-8 mt-12 sm:mt-20">
             {/* Row 1: 40% - 60% */}
             {projects.length >= 1 && (
@@ -292,17 +265,14 @@ export default function FeaturedProjects() {
           </div>
         )}
 
-        {/* Empty State */}
-        {!isLoading && !error && projects.length === 0 && (
-          <div className="text-center py-20">
-            <Sparkles className="w-16 h-16 text-purple-400 mx-auto mb-6" />
-            <p className="text-gray-400 text-lg">
-              No featured projects available yet.
-            </p>
+        {projects.length === 0 && (
+          <div className="grid grid-cols-1 lg:grid-cols-2 gap-6 mt-12" aria-hidden>
+            {[0, 1, 2, 3].map((i) => (
+              <ProjectCardSkeleton key={i} />
+            ))}
           </div>
         )}
 
-        {/* Bottom CTA Section */}
         <motion.div
           initial={{ opacity: 0, y: 30 }}
           whileInView={{ opacity: 1, y: 0 }}
@@ -310,56 +280,14 @@ export default function FeaturedProjects() {
           transition={{ duration: 0.6 }}
           className="text-center mt-12 mb-6"
         >
-          <div className="flex flex-col items-center text-center px-4">
-
-            <h2 className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-bold leading-tight tracking-tight">
-              <span className="text-white">Glide Through Our</span>
-              <br />
-              <span className="text-transparent bg-clip-text bg-linear-to-r from-purple-400 to-pink-600">
-                Infinite Creations
-              </span>
-            </h2>
-
-            <p className="mt-4 text-gray-400 text-sm sm:text-base md:text-lg max-w-2xl">
-              Every scroll reveals thoughtful design, intuitive UX, and purposeful
-              development crafted to keep users engaged and businesses ahead.
-            </p>
-          </div>
-
-          <div className="flex items-center justify-center gap-4">
-              <motion.button
-                type="button"
-                onClick={() => setLandOpen(true)}
-                whileHover={{ scale: 1.05 }}
-                whileTap={{ scale: 0.95 }}
-                className="group relative inline-flex items-center gap-2 sm:gap-3 px-6 sm:px-8 py-3 sm:py-4 mt-10 rounded-full text-white font-semibold text-sm sm:text-lg border border-purple-500 overflow-hidden transition-all duration-300 hover:shadow-2xl hover:shadow-purple-500/50"
-              >
-                <span className="relative z-10">Land on Projects</span>
-                <svg
-                  className="relative z-10 w-4 h-4 sm:w-5 sm:h-5 transition-transform duration-300 group-hover:translate-x-1"
-                  fill="none"
-                  stroke="currentColor"
-                  viewBox="0 0 24 24"
-                >
-                  <path
-                    strokeLinecap="round"
-                    strokeLinejoin="round"
-                    strokeWidth={2}
-                    d="M13 7l5 5m0 0l-5 5m5-5H6"
-                  />
-                </svg>
-
-                {/* Animated gradient overlay on hover */}
-                <div className="absolute inset-0 bg-linear-to-r from-purple-500 to-pink-500 opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
-              </motion.button>
-          </div>
-          <ProjectLeadModal
-            open={landOpen}
-            onClose={() => setLandOpen(false)}
-            projectTitle="Land on Projects"
-            description="Share your name and number, and we’ll get back to you about our work."
-            successMessage="Thank you. We’ve received your details, and our team will contact you as soon as possible."
-          />
+          <Link
+            href="/work"
+            className="group relative inline-flex items-center gap-2 sm:gap-3 px-6 sm:px-8 py-3 sm:py-4 rounded-full text-white font-semibold text-sm sm:text-lg border border-purple-500 overflow-hidden transition-all duration-300 hover:shadow-2xl hover:shadow-purple-500/50 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-purple-400"
+          >
+            <span className="relative z-10">View All Projects</span>
+            <ArrowRight className="relative z-10 w-4 h-4 sm:w-5 sm:h-5 transition-transform duration-300 group-hover:translate-x-1" />
+            <div className="absolute inset-0 bg-linear-to-r from-purple-500 to-pink-500 opacity-0 group-hover:opacity-100 transition-opacity duration-300" />
+          </Link>
         </motion.div>
       </div>
     </div>
@@ -377,8 +305,12 @@ function ProjectCard({
   hoveredCard,
   setHoveredCard,
 }: ProjectCardProps) {
+  const router = useRouter();
   const [openPopup, setOpenPopup] = useState(false);
   const [selectedWebsite, setSelectedWebsite] = useState<string | undefined>(undefined);
+  const [imageReady, setImageReady] = useState(false);
+  const meta = getFeaturedProjectMeta(project.title);
+  const caseStudyHref = `/work#project-${project._id}`;
 
   const requestLead = (website?: string) => {
     const destination = website || project.website;
@@ -393,62 +325,67 @@ function ProjectCard({
   return (
     <div
       className="group relative h-full cursor-pointer"
-      onClick={() => requestLead()}
+      onClick={() => router.push(caseStudyHref)}
+      onKeyDown={(e) => {
+        if (e.key === "Enter" || e.key === " ") {
+          e.preventDefault();
+          router.push(caseStudyHref);
+        }
+      }}
+      role="link"
+      tabIndex={0}
       onMouseEnter={() => setHoveredCard(project._id)}
       onMouseLeave={() => setHoveredCard(null)}
     >
-      <div className="h-full rounded-2xl sm:rounded-3xl border border-purple-900/50 bg-linear-to-br from-purple-950/20 to-transparent overflow-hidden hover:border-purple-600 transition-all duration-500 hover:shadow-2xl hover:shadow-purple-500/20">
+      <div className="h-full rounded-2xl sm:rounded-3xl border border-purple-900/50 bg-linear-to-br from-purple-950/20 to-transparent overflow-hidden hover:border-purple-600 hover:-translate-y-1 focus-within:ring-2 focus-within:ring-purple-500/50 transition-all duration-500 hover:shadow-2xl hover:shadow-purple-500/20">
         <div className="p-4 sm:p-6 md:p-8">
-          <div className="text-xs text-purple-400 mb-3 sm:mb-4">
-            {typeof project.category === "string"
-              ? project.category
-              : project.category?.name || "Project"}
+          <div className="flex flex-wrap items-center gap-2 mb-3 sm:mb-4">
+            <span className="px-3 py-1 rounded-full bg-white/5 text-gray-200 text-xs font-semibold">
+              {meta.industry}
+            </span>
+            {meta.services.map((service) => (
+              <span
+                key={service}
+                className="px-3 py-1 rounded-full bg-purple-900/30 text-purple-300 text-xs font-semibold"
+              >
+                {service}
+              </span>
+            ))}
           </div>
           <h3 className="text-xl sm:text-2xl md:text-3xl font-bold text-white mb-3 sm:mb-4 group-hover:text-purple-400 transition-colors">
             {project.title}
           </h3>
-          <p className="text-gray-400 mb-4 sm:mb-6 leading-relaxed text-sm sm:text-base line-clamp-3">
-            {project.description}
+          <p className="text-purple-200/90 mb-4 text-sm sm:text-base font-medium leading-snug">
+            Result: {meta.result}
+          </p>
+          <p className="text-gray-400 mb-4 sm:mb-6 leading-relaxed text-sm sm:text-base line-clamp-2">
+            {project.description.split("\r\n")[0]}
           </p>
 
-          <div className="flex items-center gap-2 flex-wrap mb-4">
-            {project.tags && project.tags.length > 0 ? (
-              project.tags.map((tag, index) => (
-                <span
-                  key={index}
-                  className="px-3 sm:px-4 py-1 rounded-full bg-purple-900/30 text-purple-400 text-xs sm:text-sm font-semibold"
-                >
-                  {tag}
-                </span>
-              ))
-            ) : (
-              <span className="px-3 sm:px-4 py-1 rounded-full bg-purple-900/30 text-purple-400 text-xs sm:text-sm font-semibold">
-                {typeof project.category === "string"
-                  ? project.category
-                  : project.category?.name || "Project"}
-              </span>
-            )}
-          </div>
-
-          {project.website && (
-            <div>
+          <div className="flex flex-wrap items-center gap-3">
+            <span className="inline-flex items-center gap-1.5 text-sm font-semibold text-purple-300 group-hover:text-white transition-colors">
+              View case study
+              <ArrowRight className="h-4 w-4" />
+            </span>
+            {project.website && (
               <button
+                type="button"
                 onClick={(event) => {
                   event.stopPropagation();
                   requestLead(project.website);
                 }}
-                className="inline-flex items-center gap-2 px-4 sm:px-6 py-2 rounded-full bg-purple-600 hover:bg-purple-500 text-white text-xs sm:text-sm font-semibold transition-all duration-300 shadow-lg hover:shadow-purple-500/50"
+                className="inline-flex items-center gap-2 px-4 py-2 rounded-full border border-purple-500/40 bg-transparent hover:bg-purple-600/20 text-purple-200 text-xs sm:text-sm font-semibold transition-all duration-300"
               >
-                <span>Visit Website</span>
+                <span>Visit live site</span>
                 <ExternalLink className="w-3 h-3 sm:w-4 sm:h-4" />
               </button>
-            </div>
-          )}
+            )}
+          </div>
         </div>
 
         <div className="relative overflow-hidden px-4 sm:px-6 md:px-8 pb-4 sm:pb-6 md:pb-8">
           <div
-            className="rounded-xl sm:rounded-2xl overflow-hidden transform transition-transform duration-700 group-hover:scale-105"
+            className="rounded-xl sm:rounded-2xl overflow-hidden transform transition-transform duration-700 group-hover:scale-105 relative"
             style={{
               boxShadow:
                 hoveredCard === project._id
@@ -456,10 +393,15 @@ function ProjectCard({
                   : "0 10px 30px rgba(0, 0, 0, 0.5)",
             }}
           >
+            {!imageReady && (
+              <div className="absolute inset-0 animate-pulse bg-purple-900/40" aria-hidden />
+            )}
             <img
               src={project.image}
-              alt={project.title}
-              className="w-full h-48 sm:h-56 md:h-64 object-cover transition-all duration-700 group-hover:brightness-110"
+              alt={`Screenshot of ${project.title}`}
+              loading="lazy"
+              onLoad={() => setImageReady(true)}
+              className={`w-full h-48 sm:h-56 md:h-64 object-cover transition-all duration-700 group-hover:brightness-110 ${imageReady ? "opacity-100" : "opacity-0"}`}
             />
           </div>
         </div>

@@ -1,10 +1,13 @@
-"use client";
+﻿"use client";
 
 import React, { useState, useEffect } from "react";
 import Image from "next/image";
 import Link from "next/link";
 import { motion } from "framer-motion";
 import { CheckCircle2, ShieldCheck } from "lucide-react";
+import { CLIENT_LOGOS } from "@/data/clientLogos";
+
+const altBySrc = Object.fromEntries(CLIENT_LOGOS.map((c) => [c.src, `${c.name} logo`]));
 
 export default function TrustedBrands() {
   const clientImages = [
@@ -66,11 +69,17 @@ export default function TrustedBrands() {
           .animate-scroll-left { animation-duration: 15s; }
           .animate-scroll-right { animation-duration: 15s; }
         }
-        .animate-scroll-left:hover,
-        .animate-scroll-right:hover,
         .pause-on-hover:hover .animate-scroll-left,
-        .pause-on-hover:hover .animate-scroll-right {
+        .pause-on-hover:hover .animate-scroll-right,
+        .pause-on-hover:focus-within .animate-scroll-left,
+        .pause-on-hover:focus-within .animate-scroll-right {
           animation-play-state: paused;
+        }
+        @media (prefers-reduced-motion: reduce) {
+          .animate-scroll-left,
+          .animate-scroll-right {
+            animation: none !important;
+          }
         }
       `}</style>
 
@@ -137,8 +146,8 @@ export default function TrustedBrands() {
       {/* Logo Scrolling Rows */}
       <div className="space-y-3 sm:space-y-4 overflow-hidden py-4 sm:py-6">
         {/* First Row - Scroll Right to Left */}
-        <div className="relative flex max-w-[100vw] overflow-hidden group">
-          <div className="flex animate-scroll-left w-max">
+        <div className="relative flex max-w-[100vw] overflow-hidden pause-on-hover">
+          <div className="flex animate-scroll-left w-max marquee-track">
             {[...Array(4)].map((_, chunkIndex) => (
               <div key={chunkIndex} className="flex gap-3 sm:gap-4 pr-3 sm:pr-4">
                 {firstRow.map((logo, index) => (
@@ -149,9 +158,10 @@ export default function TrustedBrands() {
                     <div className="flex items-center justify-center w-full h-full relative group">
                       <Image
                         src={logo}
-                        alt={`Client logo left`}
+                        alt={altBySrc[logo] ?? "Client logo"}
                         width={100}
                         height={50}
+                        loading="lazy"
                         className="object-contain hover:scale-110 transition-transform duration-300 max-w-full max-h-full"
                       />
                     </div>
@@ -163,8 +173,8 @@ export default function TrustedBrands() {
         </div>
 
         {/* Second Row - Scroll Left to Right */}
-        <div className="relative flex max-w-[100vw] overflow-hidden group mt-3 sm:mt-4">
-          <div className="flex animate-scroll-right w-max">
+        <div className="relative flex max-w-[100vw] overflow-hidden pause-on-hover mt-3 sm:mt-4">
+          <div className="flex animate-scroll-right w-max marquee-track">
             {[...Array(4)].map((_, chunkIndex) => (
               <div key={chunkIndex} className="flex gap-3 sm:gap-4 pr-3 sm:pr-4">
                 {secondRow.map((logo, index) => (
@@ -175,9 +185,10 @@ export default function TrustedBrands() {
                     <div className="flex items-center justify-center w-full h-full relative group">
                       <Image
                         src={logo}
-                        alt={`Client logo right`}
+                        alt={altBySrc[logo] ?? "Client logo"}
                         width={100}
                         height={50}
+                        loading="lazy"
                         className="object-contain hover:scale-110 transition-transform duration-300 max-w-full max-h-full"
                       />
                     </div>

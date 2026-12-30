@@ -4,14 +4,14 @@ import HeroServices from "@/components/Services/HeroServices";
 import CTASection from "@/components/CTASection";
 import Partners from "@/components/Partners";
 import ServicesList from "@/components/Services/ServicesList";
-import AIUSPSection from "@/components/Services/AIUSPSection";
+import ServicesFaq from "@/components/Services/ServicesFaq";
 
 const ServicesClient = () => {
   return (
     <div>
       <HeroServices />
       <ServicesList />
-      <AIUSPSection />
+      <ServicesFaq />
       <CTASection />
       <Partners />
     </div>

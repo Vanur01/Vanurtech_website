@@ -4,7 +4,6 @@ import React from 'react';
 import dynamic from 'next/dynamic';
 import { HeroSection } from '@/components/Home/HeroSection';
 import TrustedBrands from '@/components/Home/TrustedBrands';
-import PageLoader from '@/components/PageLoader';
 import CTASection from '@/components/CTASection';
 import { CTAModal } from '@/components/CTAModal';
 
@@ -22,9 +21,9 @@ const PageContent = React.memo(({ onConsultClick }: { onConsultClick: () => void
       <HeroSection onConsultClick={onConsultClick} />
       <TrustedBrands />
       <ImpactStats onConsultClick={onConsultClick} />
-      <FeaturedProjects />
       <ServicesSection onConsultClick={onConsultClick} />
       <IndustrySolutions />
+      <FeaturedProjects />
       <WorkflowSection />
       <TestimonialsSection />
       <WhyChooseUs onConsultClick={onConsultClick} />
@@ -47,7 +46,6 @@ const HomeClient = () => {
 
   return (
     <>
-      <PageLoader />
       <div className="bg-[#0B0011]">
         <PageContent onConsultClick={handleConsultClick} />
         <CTAModal isOpen={isModalOpen} onClose={handleCloseModal} />

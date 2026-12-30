@@ -1,14 +1,21 @@
 "use client";
-import React from 'react';
-import HeroContact from '@/components/Contact/HeroContact';
-import FormContact from '@/components/Contact/FormContact';
+
+import React, { Suspense } from "react";
+import HeroContact from "@/components/Contact/HeroContact";
+import FormContact from "@/components/Contact/FormContact";
 
 const ContactClient = () => {
   return (
-    <>
+    <div className="bg-[#0A0012]">
       <HeroContact />
-      <FormContact />
-    </>
+      <Suspense
+        fallback={
+          <div className="min-h-[50vh] bg-[#0A0012]" aria-label="Loading contact form" />
+        }
+      >
+        <FormContact />
+      </Suspense>
+    </div>
   );
 };
 

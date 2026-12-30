@@ -2,6 +2,7 @@
 
 import { motion } from "framer-motion";
 import { TrendingUp, ShieldCheck, Clock, DollarSign, Users, Sparkles } from "lucide-react";
+import { ClientRatingProof } from "@/components/ServicePage/ClientRatingProof";
 
 const benefits = [
   { title: "Eliminate Attendance Fraud Completely", icon: <ShieldCheck className="w-6 h-6" /> },
@@ -44,7 +45,7 @@ export function BenefitsSection() {
               </div>
               <div className="text-sm">
                 <p className="text-white font-semibold text-base">Trusted by 200+ Businesses</p>
-                <p className="text-gray-400">Rated 5/5 for measurable growth</p>
+                <ClientRatingProof />
               </div>
             </div>
           </motion.div>

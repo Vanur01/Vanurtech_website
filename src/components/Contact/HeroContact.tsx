@@ -1,64 +1,53 @@
 "use client";
 
-import React from 'react';
-import { motion } from 'framer-motion';
-import { SparklesCore } from '@/components/ui/sparkles';
+import React from "react";
+import { motion } from "framer-motion";
+import { MessagesSquare } from "lucide-react";
 
 export default function HeroContact() {
   return (
-    <div className="relative w-full py-10 overflow-hidden" style={{ backgroundColor: '#0A0012' }}>
-      {/* Sparkles Background */}
-      <div className="absolute inset-0 w-full h-full">
-        <SparklesCore
-          id="tsparticlesfullpage"
-          background="transparent"
-          minSize={0.6}
-          maxSize={1.4}
-          particleDensity={100}
-          className="w-full h-full"
-          particleColor="#FFFFFF"
-        />
+    <div className="relative w-full overflow-hidden" style={{ backgroundColor: "#0A0012" }}>
+      <div
+        className="pointer-events-none absolute inset-0 opacity-[0.35]"
+        style={{
+          backgroundImage: `
+            radial-gradient(ellipse 80% 50% at 50% -20%, rgba(88, 28, 135, 0.45), transparent),
+            linear-gradient(to bottom, transparent 60%, #0A0012)
+          `,
+        }}
+      />
+      <div
+        className="pointer-events-none absolute inset-0 opacity-[0.04]"
+        style={{
+          backgroundImage: `url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23ffffff' fill-opacity='1'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E")`,
+        }}
+      />
+
+      <div className="relative z-10 mx-auto max-w-7xl px-4 pb-10 pt-20 sm:px-6 sm:pb-12 sm:pt-24 md:px-8 md:pb-14 md:pt-28">
+        <motion.div
+          initial={{ opacity: 0, y: 16 }}
+          animate={{ opacity: 1, y: 0 }}
+          transition={{ duration: 0.6 }}
+          className="mx-auto flex max-w-3xl flex-col items-center text-center"
+        >
+          <div className="mb-5 inline-flex items-center gap-2 rounded-full border border-purple-500/20 bg-purple-500/5 px-4 py-2 backdrop-blur-md sm:mb-6">
+            <MessagesSquare size={16} className="text-purple-400" aria-hidden />
+            <span className="text-xs font-medium tracking-wide text-purple-300 sm:text-sm">
+              Contact Vanurtech
+            </span>
+          </div>
+
+          <h1 className="text-3xl font-bold leading-tight tracking-tight text-white sm:text-4xl md:text-5xl">
+            Tell us about your project
+          </h1>
+
+          <p className="mt-4 max-w-xl text-sm leading-relaxed text-gray-400 sm:mt-5 sm:text-base md:text-lg">
+            Web, CRM, SaaS, or AI automation — share a few details and we&apos;ll get back within one business day.
+          </p>
+        </motion.div>
       </div>
 
-      {/* Gradient Overlays */}
-      <div className="absolute inset-0 bg-linear-to-b from-purple-900/20 via-transparent to-[#0A0012]"></div>
-      <div className="absolute inset-0 bg-linear-to-t from-[#0A0012] via-transparent to-transparent"></div>
-
-      {/* Content */}
-      <div className="relative z-10 flex items-center justify-center mt-20 px-4 sm:px-6 md:px-8 py-12 sm:py-16 md:py-10 ">
-        <div className="text-center max-w-4xl mx-auto">
-          <motion.div
-            initial={{ opacity: 0, y: 20 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.8 }}
-          >
-            <h1 className="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-bold mb-4 sm:mb-6 leading-tight">
-              <span className="text-gray-400">Say Hello!</span>{' '}
-              <span className="text-white">and let's build something bold together.</span>
-            </h1>
-          </motion.div>
-
-          <motion.p
-            initial={{ opacity: 0, y: 20 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.8, delay: 0.2 }}
-            className="text-gray-400 text-sm sm:text-lg md:text-xl mb-6 sm:mb-8 max-w-2xl mx-auto"
-          >
-            Got an idea or project? We'd love to hear from you.
-          </motion.p>
-
-          {/* Decorative Line */}
-          <motion.div
-            initial={{ opacity: 0, scaleX: 0 }}
-            animate={{ opacity: 1, scaleX: 1 }}
-            transition={{ duration: 0.8, delay: 0.4 }}
-            className="h-0.5 w-20 sm:w-24 md:w-32 mx-auto bg-linear-to-r from-purple-500 to-pink-500"
-          ></motion.div>
-        </div>
-      </div>
-
-      {/* Bottom Fade */}
-      <div className="absolute bottom-0 left-0 right-0 h-24 sm:h-32 bg-linear-to-t from-[#0A0012] to-transparent"></div>
+      <div className="absolute bottom-0 left-0 right-0 h-8 bg-linear-to-t from-[#0A0012] to-transparent" />
     </div>
   );
 }

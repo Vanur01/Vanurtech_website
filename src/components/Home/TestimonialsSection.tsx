@@ -17,6 +17,7 @@ export default function TestimonialsSection() {
       quote: "Vanurtech Media Pvt. Ltd. delivered our website in a few days with exceptional customization, seamless SEO optimization, and a stunning custom brochure truly unmatched level of quality and service!",
       name: "Jagannatha Constructions",
       designation: "Construction & Design Company",
+      result: "Faster lead capture from the new site",
       src: "/images/test/test-1.webp",
     },
     {
@@ -24,6 +25,7 @@ export default function TestimonialsSection() {
       quote: "The data-driven approach changed everything for our digital marketing. Seeing how our systems actually affected operations made it easy to scale further. I've found a level of efficiency I thought was gone.",
       name: "Running Notations",
       designation: "Software & Digital Partner",
+      result: "Clearer ops visibility across teams",
       src: "/images/test/test-2.webp",
     },
     {
@@ -31,6 +33,7 @@ export default function TestimonialsSection() {
       quote: "Vanurtech Media Pvt. Ltd. did a brilliant job with our design, delivering it with outstanding customization and SEO optimization. Their dedicated approach to every single detail is truly impressive!",
       name: "Happy Client",
       designation: "Digital Business Services",
+      result: "Stronger brand presence online",
       src: "/images/test/test-3.webp",
     },
   ];
@@ -204,9 +207,14 @@ export default function TestimonialsSection() {
                           <Star key={star} size={14} fill="#EAB308" className="text-yellow-500 drop-shadow-[0_0_8px_rgba(234,179,8,0.5)]" />
                         ))}
                       </div>
-                      <p className="text-gray-200 text-sm sm:text-base md:text-lg leading-relaxed mb-6 sm:mb-10 font-medium line-clamp-6 relative z-10">
-                        "{item.quote}"
+                      <p className="text-gray-200 text-sm sm:text-base md:text-lg leading-relaxed mb-4 font-medium line-clamp-6 relative z-10">
+                        &ldquo;{item.quote}&rdquo;
                       </p>
+                      {item.result && (
+                        <p className="text-xs sm:text-sm text-purple-300/90 font-semibold mb-6 sm:mb-8">
+                          Result: {item.result}
+                        </p>
+                      )}
                     </div>
 
                     <div className="relative z-10 flex items-center gap-4 sm:gap-5 pt-5 sm:pt-6 border-t border-purple-500/20 mt-auto">

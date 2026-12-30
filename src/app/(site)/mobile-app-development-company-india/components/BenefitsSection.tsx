@@ -3,6 +3,7 @@
 import React from "react";
 import { motion } from "framer-motion";
 import { Lightbulb, TrendingUp, Search, UserCheck, ShieldCheck, Sparkles, Layout } from "lucide-react";
+import { ClientRatingProof } from "@/components/ServicePage/ClientRatingProof";
 
 const benefits = [
   { title: "Boost User Engagement", icon: <TrendingUp className="w-6 h-6" /> },
@@ -57,7 +58,7 @@ export function BenefitsSection() {
               </div>
               <div className="text-sm">
                 <p className="text-white font-semibold text-base">Trusted by Global Brands</p>
-                <p className="text-gray-400">Rated 5/5 for mobile innovation</p>
+                <ClientRatingProof />
               </div>
             </div>
           </motion.div>

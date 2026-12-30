@@ -91,14 +91,14 @@ export const Header = ({ onConsultClick }: { onConsultClick?: () => void }) => {
   const services = ["Web Design", "Mobile Apps", "CRM & Automation"];
 
   return (
-    <div className="max-w-7xl relative mx-auto py-10 md:py-20 px-4 w-full z-50 flex items-center justify-center min-h-screen">
-      <div className="text-center w-full flex flex-col items-center">
+    <div className="relative z-50 mx-auto flex min-h-[92dvh] w-full max-w-7xl items-center justify-center px-4 py-8 sm:min-h-screen sm:py-10 md:py-20">
+      <div className="flex w-full max-w-lg flex-col items-center text-center sm:max-w-none">
         {/* Experience Badge */}
         <motion.div
           initial={{ opacity: 0, scale: 0.9 }}
           animate={{ opacity: 1, scale: 1 }}
           transition={{ duration: 0.6 }}
-          className="inline-flex items-center gap-2 px-4 py-2 rounded-full border border-purple-500/20 bg-purple-500/5 backdrop-blur-sm mb-8"
+          className="mb-4 inline-flex max-w-full items-center gap-2 rounded-full border border-purple-500/20 bg-purple-500/5 px-3 py-2 backdrop-blur-sm sm:mb-8 sm:px-4"
         >
           <Rocket className="w-4 h-4 text-purple-400 animate-pulse shrink-0" />
           <span className="text-[10px] md:text-xs font-semibold text-purple-300 tracking-widest">
@@ -138,10 +138,10 @@ export const Header = ({ onConsultClick }: { onConsultClick?: () => void }) => {
         >
           <div className="flex flex-col lg:flex-row items-center lg:items-baseline justify-center gap-1 md:gap-4">
             <div className="flex items-baseline gap-2 md:gap-3">
-              <h1 className="text-4xl sm:text-5xl md:text-6xl lg:text-5xl font-bold text-white tracking-widest">
+              <h1 className="text-[2rem] font-bold tracking-widest text-white sm:text-5xl md:text-6xl lg:text-5xl">
                 VANUR
               </h1>
-              <span className="text-4xl sm:text-5xl md:text-6xl lg:text-5xl font-light text-transparent bg-clip-text bg-linear-to-r from-purple-400 via-pink-500 to-purple-600">
+              <span className="text-[2rem] font-light text-transparent bg-clip-text bg-linear-to-r from-purple-400 via-pink-500 to-purple-600 sm:text-5xl md:text-6xl lg:text-5xl">
                 TECH
               </span>
             </div>
@@ -156,18 +156,19 @@ export const Header = ({ onConsultClick }: { onConsultClick?: () => void }) => {
           initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.6, delay: 0.6 }}
-          className="flex flex-wrap items-center justify-center gap-4 pt-4"
+          className="flex w-full max-w-sm flex-col gap-3 pt-3 sm:max-w-none sm:flex-row sm:flex-wrap sm:items-center sm:justify-center sm:gap-4 sm:pt-4"
         >
           <button
+            type="button"
             onClick={onConsultClick}
-            className="group relative px-6 py-3 sm:px-8 bg-linear-to-r from-purple-600 to-pink-600 rounded-full text-white text-sm font-semibold transition-all hover:scale-105 hover:shadow-[0_0_20px_rgba(147,51,234,0.4)] active:scale-95 flex items-center gap-2"
+            className="group relative flex w-full min-h-12 items-center justify-center gap-2 rounded-full bg-linear-to-r from-purple-600 to-pink-600 px-6 py-3.5 text-sm font-semibold text-white transition-all hover:scale-[1.02] hover:shadow-[0_0_20px_rgba(147,51,234,0.4)] active:scale-95 sm:w-auto sm:px-8"
           >
-            <PhoneCall className="w-4 h-4 transition-transform group-hover:rotate-12" />
-            Get Free Consultation
+            <PhoneCall className="h-4 w-4 transition-transform group-hover:rotate-12" aria-hidden />
+            Start a Project
           </button>
           <Link
             href="/work"
-            className="px-6 py-3 sm:px-8 rounded-full border border-white/10 bg-white/5 text-white text-sm font-semibold backdrop-blur-md transition-all hover:bg-white/10 hover:border-white/30 active:scale-95 flex items-center gap-2"
+            className="flex w-full min-h-12 items-center justify-center gap-2 rounded-full border border-white/10 bg-white/5 px-6 py-3.5 text-sm font-semibold text-white backdrop-blur-md transition-all hover:border-white/30 hover:bg-white/10 active:scale-95 sm:w-auto sm:px-8"
           >
             <Briefcase className="w-4 h-4" />
             View Our Work

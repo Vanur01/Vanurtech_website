@@ -13,6 +13,7 @@ import {
   XCircle,
   User
 } from "lucide-react";
+import { getWhatsAppUrl } from "@/lib/whatsapp";
 import { ctaApi } from "@/api";
 import { motion, AnimatePresence } from "framer-motion";
 import { getCountryByLabel } from "@/constants/countries";
@@ -79,9 +80,9 @@ export function CTAModal({ isOpen, onClose }: CTAModalProps) {
       });
 
       if (response.success) {
-        const phoneNumber = "7978874959";
-        const whatsappMsg = encodeURIComponent(`Hi Vanurtech Media Pvt. Ltd.! I have submitted my request for a consultation. My name is ${name.trim()} and my contact number is ${cleanMobile}.`);
-        const whatsappUrl = `https://wa.me/${phoneNumber}?text=${whatsappMsg}`;
+        const whatsappUrl = getWhatsAppUrl(
+          `Hi Vanurtech Media Pvt. Ltd.! I have submitted my request for a consultation. My name is ${name.trim()} and my contact number is ${cleanMobile}.`
+        );
         window.open(whatsappUrl, "_blank");
 
         setMobile("");
@@ -200,7 +201,7 @@ export function CTAModal({ isOpen, onClose }: CTAModalProps) {
                   <div className="w-5 h-5 border-2 border-white/30 border-t-white rounded-full animate-spin" />
                 ) : (
                   <>
-                    <span>Submit Request</span>
+                    <span>Request Free Consultation</span>
                     <Send className="w-4 h-4 group-hover:translate-x-1 group-hover:-translate-y-1 transition-transform" />
                   </>
                 )}

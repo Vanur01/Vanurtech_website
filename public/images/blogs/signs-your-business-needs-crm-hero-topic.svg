@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="788" viewBox="0 0 1400 788" role="img" aria-label="CRM pipeline">
+  <defs>
+    <linearGradient id="bg3" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#100014"/>
+      <stop offset="100%" stop-color="#1a0824"/>
+    </linearGradient>
+  </defs>
+  <rect width="1400" height="788" fill="url(#bg3)"/>
+  <text x="700" y="100" text-anchor="middle" fill="#f5f3ff" font-family="system-ui,sans-serif" font-size="32" font-weight="700">Sales pipeline</text>
+  <g font-family="system-ui,sans-serif">
+    <rect x="120" y="180" width="240" height="420" rx="16" fill="#1f1028" stroke="#6b728055"/>
+    <text x="150" y="230" fill="#a78bfa" font-size="18" font-weight="700">New lead</text>
+    <rect x="150" y="260" width="180" height="64" rx="10" fill="#2a1535"/><text x="168" y="300" fill="#e9d5ff" font-size="15">Rahul — Website</text>
+    <rect x="150" y="340" width="180" height="64" rx="10" fill="#2a1535"/><text x="168" y="380" fill="#e9d5ff" font-size="15">Priya — CRM demo</text>
+
+    <rect x="420" y="180" width="240" height="420" rx="16" fill="#1f1028" stroke="#a855f755"/>
+    <text x="450" y="230" fill="#c4b5fd" font-size="18" font-weight="700">Contacted</text>
+    <rect x="450" y="280" width="180" height="64" rx="10" fill="#3b1f4d"/><text x="468" y="320" fill="#f3e8ff" font-size="15">Follow-up call</text>
+
+    <rect x="720" y="180" width="240" height="420" rx="16" fill="#1f1028" stroke="#6b728055"/>
+    <text x="750" y="230" fill="#a78bfa" font-size="18" font-weight="700">Proposal</text>
+    <rect x="750" y="270" width="180" height="64" rx="10" fill="#2a1535"/><text x="768" y="310" fill="#e9d5ff" font-size="15">Quote sent</text>
+
+    <rect x="1020" y="180" width="260" height="420" rx="16" fill="#14532d33" stroke="#22c55e66"/>
+    <text x="1050" y="230" fill="#86efac" font-size="18" font-weight="700">Won</text>
+    <rect x="1050" y="270" width="200" height="64" rx="10" fill="#166534"/><text x="1068" y="310" fill="#ecfdf5" font-size="15">Deal closed ✓</text>
+  </g>
+  <text x="700" y="700" text-anchor="middle" fill="#ddd6fe" font-family="system-ui,sans-serif" font-size="28" font-weight="700">7 Signs You Need a CRM</text>
+</svg>

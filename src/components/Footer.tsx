@@ -6,17 +6,17 @@ import {
   Phone,
   Mail,
   MapPin,
-  ExternalLink,
 } from "lucide-react";
 import Link from "next/link";
 import Image from "next/image";
 import TechBehemothsVerification from "@/components/TechBehemothsVerification";
+import FooterLocations from "@/components/FooterLocations";
 
 export default function Footer() {
   const currentYear = new Date().getFullYear();
 
   return (
-    <div
+    <footer
       className="w-full py-12 px-4 sm:px-6 md:px-8 border-t border-purple-900/10"
       style={{ backgroundColor: "#0B0011" }}
     >
@@ -62,7 +62,7 @@ export default function Footer() {
         <div className="border-t border-white/20 mb-12"></div>
 
         {/* Footer Content */}
-        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8 sm:gap-10 lg:gap-12 relative z-10">
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8 sm:gap-10 lg:gap-12 relative z-10">
           {/* Contact Information Section */}
           <div className="space-y-6">
             <h3 className="text-white text-lg font-bold">Contact Us</h3>
@@ -82,6 +82,15 @@ export default function Footer() {
                 <a href="mailto:info@vanurmedia.com" className="text-purple-100 text-sm hover:text-white transition-colors">
                   info@vanurmedia.com
                 </a>
+              </div>
+
+              <div className="flex items-start gap-3 group">
+                <MapPin size={20} className="text-purple-300 shrink-0 mt-0.5 group-hover:text-white transition-colors" />
+                <p className="text-purple-100 text-sm leading-relaxed">
+                  Plot No. 376, Cuttack Road, Jharapada,
+                  <br />
+                  Bhubaneswar, Odisha 751006, India
+                </p>
               </div>
             </div>
 
@@ -114,7 +123,8 @@ export default function Footer() {
                 { name: "About Us", href: "/about" },
                 { name: "Our Services", href: "/services" },
                 { name: "Portfolio", href: "/work" },
-                { name: "Contact Us", href: "/contact" }
+                { name: "Contact Us", href: "/contact" },
+                { name: "Locations", href: "/locations" },
               ].map((link) => (
                 <li key={link.name}>
                   <Link href={link.href} className="text-purple-100 hover:text-white text-sm transition-colors flex items-center gap-2 group">
@@ -126,15 +136,17 @@ export default function Footer() {
             </ul>
           </div>
 
-          {/* Expertise Section */}
+          {/* Services */}
           <div className="space-y-6">
-            <h3 className="text-white text-lg font-bold">Expertise</h3>
+            <h3 className="text-white text-lg font-bold">Services</h3>
             <ul className="space-y-4">
               {[
-                { name: "CRM Development", href: "/crm-development-company-india" },
-                { name: "SaaS Solutions", href: "/saas-development-company-india" },
-                { name: "Web Development", href: "/website-development-company-india" },
-                { name: "AI Automation", href: "/ai-business-automation-india" }
+                { name: "Website Development", href: "/website-development-company-india" },
+                { name: "Mobile Apps", href: "/mobile-app-development-company-india" },
+                { name: "CRM & ERP", href: "/crm-erp-development-company-india" },
+                { name: "Custom Software & SaaS", href: "/saas-development-company-india" },
+                { name: "SEO Services", href: "/seo-services-india" },
+                { name: "AI Automation", href: "/ai-business-automation-india" },
               ].map((link) => (
                 <li key={link.name}>
                   <Link href={link.href} className="text-purple-100 hover:text-white text-sm transition-colors flex items-center gap-2 group">
@@ -145,6 +157,9 @@ export default function Footer() {
               ))}
             </ul>
           </div>
+
+          {/* Locations */}
+          <FooterLocations />
         </div>
 
         {/* Footer Bottom */}
@@ -158,6 +173,6 @@ export default function Footer() {
           </div>
         </div>
       </div>
-    </div>
+    </footer>
   );
 }

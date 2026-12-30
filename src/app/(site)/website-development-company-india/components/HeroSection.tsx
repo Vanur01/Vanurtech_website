@@ -4,7 +4,7 @@ import React from "react";
 import Link from "next/link";
 import { Sparkles, ArrowRight } from "lucide-react";
 import { motion } from "framer-motion";
-import { SparklesCore } from "@/components/ui/sparkles";
+import Image from "next/image";
 
 export function HeroSection({ onConsultClick }: { onConsultClick?: () => void }) {
   return (
@@ -60,15 +60,16 @@ export function HeroSection({ onConsultClick }: { onConsultClick?: () => void })
       </div>
 
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
-        <div className="text-center">
+        <div className="grid lg:grid-cols-2 gap-10 lg:gap-14 items-center">
+          <div className="text-center lg:text-left">
           <motion.div
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.6 }}
-            className="inline-flex items-center gap-2 px-4 py-2 rounded-full border border-purple-500/20 bg-purple-500/5 backdrop-blur-md mb-8 max-w-max mx-auto"
+            className="inline-flex items-center gap-2 px-4 py-2 rounded-full border border-purple-500/20 bg-purple-500/5 backdrop-blur-md mb-8 max-w-max mx-auto lg:mx-0"
           >
             <Sparkles size={16} className="text-purple-400 shrink-0" />
-            <span className="text-purple-300 text-xs sm:text-sm font-medium tracking-wide">
+            <span className="eyebrow-label text-purple-300 !normal-case tracking-wide">
               Leading Web Solutions in India
             </span>
           </motion.div>
@@ -77,7 +78,7 @@ export function HeroSection({ onConsultClick }: { onConsultClick?: () => void })
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.6, delay: 0.1 }}
-            className="text-3xl md:text-4xl lg:text-5xl font-bold mb-8 leading-tight text-white tracking-tight"
+            className="type-h1 text-white mb-6"
           >
             Website Development <br className="hidden md:block" />
             <span className="text-transparent bg-clip-text bg-linear-to-r from-purple-400 via-pink-500 to-purple-600">
@@ -89,16 +90,25 @@ export function HeroSection({ onConsultClick }: { onConsultClick?: () => void })
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.6, delay: 0.2 }}
-            className="text-gray-400 text-base sm:text-lg md:text-xl max-w-3xl mx-auto mb-8 sm:mb-12 leading-relaxed px-2 sm:px-0"
+            className="text-body-muted text-base sm:text-lg max-w-xl mx-auto lg:mx-0 mb-4 leading-relaxed prose-width px-2 sm:px-0"
           >
             We build SEO-optimized, fast, and high-converting websites for businesses. Get custom website development services in India for global clients.
+          </motion.p>
+
+          <motion.p
+            initial={{ opacity: 0, y: 12 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{ duration: 0.5, delay: 0.25 }}
+            className="text-sm text-purple-200/90 mb-8 max-w-xl mx-auto lg:mx-0"
+          >
+            Trusted by 200+ businesses · 300+ projects delivered · Based in Bhubaneswar, serving clients worldwide.
           </motion.p>
 
           <motion.div
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.6, delay: 0.3 }}
-            className="flex flex-col sm:flex-row items-center justify-center gap-3 sm:gap-4 w-full sm:w-auto px-4 sm:px-0"
+            className="flex flex-col sm:flex-row items-center lg:items-start justify-center lg:justify-start gap-3 sm:gap-4 w-full sm:w-auto px-4 sm:px-0 lg:px-0"
           >
             <button
               onClick={onConsultClick}
@@ -113,6 +123,25 @@ export function HeroSection({ onConsultClick }: { onConsultClick?: () => void })
             >
               View Our Portfolio
             </Link>
+          </motion.div>
+          </div>
+
+          <motion.div
+            initial={{ opacity: 0, scale: 0.96 }}
+            animate={{ opacity: 1, scale: 1 }}
+            transition={{ duration: 0.7, delay: 0.2 }}
+            className="relative hidden lg:block"
+          >
+            <div className="rounded-3xl border border-purple-500/25 bg-purple-950/30 p-3 shadow-2xl shadow-purple-900/40">
+              <Image
+                src="https://res.cloudinary.com/dxmdcoca3/image/upload/v1775562475/blogs/images/1775562474662-Screenshot%202026-04-07%20171731.png"
+                alt="Website project preview"
+                width={640}
+                height={400}
+                className="rounded-2xl w-full h-auto object-cover"
+                priority
+              />
+            </div>
           </motion.div>
         </div>
       </div>

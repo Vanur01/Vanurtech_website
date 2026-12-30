@@ -3,13 +3,14 @@
 import React from "react";
 import { motion } from "framer-motion";
 import { Lightbulb, TrendingUp, Search, UserCheck, ShieldCheck, Sparkles } from "lucide-react";
+import { ClientRatingProof } from "@/components/ServicePage/ClientRatingProof";
 
 const benefits = [
-  { title: "Generate More Leads", icon: <TrendingUp className="w-6 h-6" /> },
-  { title: "Improve Brand Presence", icon: <Lightbulb className="w-6 h-6" /> },
-  { title: "Rank Higher on Google", icon: <Search className="w-6 h-6" /> },
-  { title: "Provide Better User Experience", icon: <UserCheck className="w-6 h-6" /> },
-  { title: "Increase Conversion Rates", icon: <ShieldCheck className="w-6 h-6" /> }
+  { title: "Generate More Leads", stat: "300+ sites shipped", icon: <TrendingUp className="w-6 h-6" /> },
+  { title: "Improve Brand Presence", stat: "Brand-led UX on every build", icon: <Lightbulb className="w-6 h-6" /> },
+  { title: "Rank Higher on Google", stat: "Technical SEO in the stack", icon: <Search className="w-6 h-6" /> },
+  { title: "Provide Better User Experience", stat: "Core Web Vitals focused", icon: <UserCheck className="w-6 h-6" /> },
+  { title: "Increase Conversion Rates", stat: "See work: Rentongo, Saurashakti", icon: <ShieldCheck className="w-6 h-6" /> },
 ];
 
 export function BenefitsSection() {
@@ -57,7 +58,7 @@ export function BenefitsSection() {
               </div>
               <div className="text-sm">
                 <p className="text-white font-semibold text-base">Trusted by 200+ Businesses</p>
-                <p className="text-gray-400">Rated 5/5 for measurable growth</p>
+                <ClientRatingProof />
               </div>
             </div>
           </motion.div>
@@ -134,13 +135,18 @@ export function BenefitsSection() {
                         </motion.span>
                       </div>
 
-                      <motion.span
-                        animate={{ color: ['#d1d5db', '#ffffff', '#d1d5db'] }} // gray-300 to white
-                        transition={{ duration: 4, repeat: Infinity, ease: "easeInOut", delay: idx * 0.4 }}
-                        className="text-gray-300 text-lg font-semibold group-hover:text-white transition-colors tracking-wide"
-                      >
-                        {benefit.title}
-                      </motion.span>
+                      <div>
+                        <p className="text-[11px] font-bold uppercase tracking-widest text-purple-400/90 mb-0.5">
+                          {String(idx + 1).padStart(2, "0")} · {benefit.stat}
+                        </p>
+                        <motion.span
+                          animate={{ color: ["#d1d5db", "#ffffff", "#d1d5db"] }}
+                          transition={{ duration: 4, repeat: Infinity, ease: "easeInOut", delay: idx * 0.4 }}
+                          className="text-gray-300 text-lg font-semibold group-hover:text-white transition-colors tracking-wide"
+                        >
+                          {benefit.title}
+                        </motion.span>
+                      </div>
                     </div>
 
 

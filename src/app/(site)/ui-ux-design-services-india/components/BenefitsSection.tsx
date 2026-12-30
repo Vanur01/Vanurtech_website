@@ -3,6 +3,7 @@
 import React from "react";
 import { motion } from "framer-motion";
 import { Lightbulb, TrendingUp, Search, UserCheck, ShieldCheck, Sparkles } from "lucide-react";
+import { ClientRatingProof } from "@/components/ServicePage/ClientRatingProof";
 
 const benefits = [
   { title: "Increased Conversion Rates", icon: <TrendingUp className="w-6 h-6" /> },
@@ -57,7 +58,7 @@ export function BenefitsSection() {
               </div>
               <div className="text-sm">
                 <p className="text-white font-semibold text-base">Elite Design Partnership</p>
-                <p className="text-gray-400">Rated 5/5 for user retention</p>
+                <ClientRatingProof />
               </div>
             </div>
           </motion.div>

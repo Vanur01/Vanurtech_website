@@ -8,6 +8,7 @@ import { getCountryByLabel } from "@/constants/countries";
 import { CountryCodeSelect } from "@/components/CountryCodeSelect";
 import productDataJSON from '@/data/productData';
 import categoryDataJSON from '@/data/catagoriesData';
+import { getWhatsAppUrl } from "@/lib/whatsapp";
 
 // Static types matching the API shape
 type Category = {
@@ -73,6 +74,24 @@ export default function ProjectsGrid() {
       localStorage.removeItem(LEAD_EXPIRY_KEY);
     }
   }, []);
+
+  useEffect(() => {
+    if (isLoading || typeof window === "undefined") return;
+    const hash = window.location.hash;
+    if (!hash.startsWith("#project-")) return;
+    const projectId = hash.replace("#project-", "");
+    const target = document.getElementById(`project-${projectId}`);
+    if (!target) return;
+    const timer = window.setTimeout(() => {
+      target.scrollIntoView({ behavior: "smooth", block: "center" });
+      target.classList.add("ring-2", "ring-purple-500/80", "rounded-3xl");
+      window.setTimeout(
+        () => target.classList.remove("ring-2", "ring-purple-500/80", "rounded-3xl"),
+        3200
+      );
+    }, 400);
+    return () => window.clearTimeout(timer);
+  }, [isLoading, allProjects]);
 
   // Debounce search
   useEffect(() => {
@@ -479,8 +498,6 @@ function ProjectCard({ project, hoveredCard, setHoveredCard }: ProjectCardProps)
 
       // ✅ WhatsApp redirect
       setTimeout(() => {
-        const whatsappNumber = "7978874959";
-
         const message = `Hi Vanurtech Media Pvt. Ltd.! 👋
 
 *Name:* ${name.trim()}
@@ -492,7 +509,7 @@ I'm interested in this project:
 
 Please share more details.`;
 
-        const whatsappUrl = `https://wa.me/${whatsappNumber}?text=${encodeURIComponent(message)}`;
+        const whatsappUrl = getWhatsAppUrl(message);
 
         window.open(whatsappUrl, "_blank");
 
@@ -511,7 +528,8 @@ Please share more details.`;
   };
   return (
     <div
-      className="group relative h-full"
+      id={`project-${project._id}`}
+      className="group relative h-full scroll-mt-28"
       onMouseEnter={() => setHoveredCard(parseInt(project._id.slice(-4), 16))}
       onMouseLeave={() => setHoveredCard(null)}
     >

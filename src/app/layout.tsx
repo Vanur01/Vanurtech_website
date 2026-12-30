@@ -4,6 +4,8 @@ import "./globals.css";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import GoogleTag from "@/components/GoogleTag";
+import PageLoader from "@/components/PageLoader";
+import MobileStickyBar from "@/components/MobileStickyBar";
 import { SITE_URL } from "@/lib/site";
 
 
@@ -154,7 +156,20 @@ export default function RootLayout({
       "https://twitter.com/vanurmedia",
       "https://linkedin.com/company/vanurmedia",
       "https://instagram.com/vanurmedia"
-    ]
+    ],
+    areaServed: [
+      { "@type": "City", name: "Bhubaneswar" },
+      { "@type": "AdministrativeArea", name: "Delhi NCR" },
+      { "@type": "City", name: "Noida" },
+      { "@type": "City", name: "Gurgaon" },
+      { "@type": "Country", name: "India" },
+      { "@type": "Country", name: "United States" },
+      { "@type": "Country", name: "United Kingdom" },
+      { "@type": "Country", name: "Canada" },
+      { "@type": "Country", name: "Australia" },
+      { "@type": "Country", name: "South Africa" },
+      { "@type": "Country", name: "Malaysia" },
+    ],
   };
 
   const websiteSchema = {
@@ -189,15 +204,21 @@ export default function RootLayout({
         <GoogleTag />
       </head>
       <body
-        className={`${montserrat.variable} antialiased`}
+        className={`${montserrat.variable} antialiased pb-[4.25rem] lg:pb-0`}
       >
-        {/* ✅ UI */}
-        <Navbar />
+        <a href="#main-content" className="skip-to-content">
+          Skip to main content
+        </a>
+        <PageLoader />
+        <header>
+          <Navbar />
+        </header>
 
-        <main id="main-content" role="main">
+        <main id="main-content" role="main" tabIndex={-1}>
           {children}
         </main>
         <Footer />
+        <MobileStickyBar />
       </body>
     </html>
   );

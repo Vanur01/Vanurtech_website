@@ -1,7 +1,5 @@
 import React from 'react';
 import { Shield, Lock, Eye, FileText, Bell, Globe, Mail } from 'lucide-react';
-import PageLoader from '@/components/PageLoader';
-
 export const metadata = {
   title: "Privacy Policy | Vanurtech Media Pvt. Ltd.",
   description: "Read our privacy policy to understand how Vanurtech Media Pvt. Ltd. collects, uses, and protects your personal data.",
@@ -13,7 +11,6 @@ export const metadata = {
 const PrivacyPolicy = () => {
   return (
     <>
-      <PageLoader />
       <div className="min-h-screen bg-[#0B0011] text-white pt-32 pb-20 px-4">
       <div className="max-w-4xl mx-auto">
         {/* Header Section */}

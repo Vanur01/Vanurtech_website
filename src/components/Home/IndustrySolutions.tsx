@@ -111,7 +111,7 @@ export default function IndustrySolutions() {
 
         <div className="flex flex-wrap justify-center gap-6 lg:gap-8">
           {solutions.map((item, index) => (
-            <Link key={index} href={item.link} className="w-full md:w-[calc(50%-1.5rem)] lg:w-[calc(33.33%-2rem)] flex">
+            <Link key={index} href={item.link} className="w-full md:w-[calc(50%-1.5rem)] lg:w-[calc(33.33%-2rem)] flex rounded-[1.5rem] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-purple-500/60">
               <motion.div
                 initial={{ opacity: 0, y: 30 }}
                 whileInView={{ opacity: 1, y: 0 }}

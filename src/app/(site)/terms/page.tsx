@@ -1,7 +1,5 @@
 import React from 'react';
 import { FileText, CheckCircle, AlertCircle, Scale, ShieldAlert, HeartHandshake, Mail } from 'lucide-react';
-import PageLoader from '@/components/PageLoader';
-
 export const metadata = {
   title: "Terms of Service | Vanurtech Media Pvt. Ltd.",
   description: "Read the terms of service for using Vanurtech Media Pvt. Ltd.'s website and services.",
@@ -13,7 +11,6 @@ export const metadata = {
 const TermsOfService = () => {
   return (
     <>
-      <PageLoader />
       <div className="min-h-screen bg-[#0B0011] text-white pt-32 pb-20 px-4">
       <div className="max-w-4xl mx-auto">
         {/* Header Section */}

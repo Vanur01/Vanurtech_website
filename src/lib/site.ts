@@ -1,7 +1,7 @@
 /** Canonical production origin (www). Use for sitemaps, redirects, and absolute URLs. */
 export const SITE_URL = 'https://www.vanurmedia.com';
 
-/** Indexable static routes (no trailing slash). Blog slugs are added in sitemap.ts. */
+/** Indexable static routes (no trailing slash). Geo spokes added in sitemap.ts. Blog slugs there too. */
 export const INDEXABLE_ROUTES: string[] = [
   '',
   '/about',
@@ -32,6 +32,8 @@ export const INDEXABLE_ROUTES: string[] = [
   '/products/finance-management-software',
   '/products/hrms-field-tracking-software',
   '/products/solar-management-software',
+  '/locations',
+  '/locations/india',
 ];
 
 export function absoluteUrl(path: string): string {
