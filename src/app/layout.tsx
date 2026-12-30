@@ -14,9 +14,10 @@ import { SITE_URL } from "@/lib/site";
 const montserrat = Montserrat({
   variable: "--font-montserrat",
   subsets: ["latin"],
-  weight: ["300", "400", "500", "600", "700", "800", "900"],
+  weight: ["400", "600", "700"],
   display: "swap",
   preload: true,
+  adjustFontFallback: true,
 });
 
 // SEO Metadata
@@ -192,12 +193,7 @@ export default function RootLayout({
           dangerouslySetInnerHTML={{ __html: JSON.stringify(websiteSchema) }}
         />
 
-        {/* Preconnect to external domains */}
-        <link rel="preconnect" href="https://fonts.googleapis.com" />
-        <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="anonymous" />
         <link rel="preconnect" href="https://vanurtech-backend-admin-2-8vsl.onrender.com" />
-
-        <link rel="dns-prefetch" href="https://fonts.googleapis.com" />
         <link rel="dns-prefetch" href="https://vanurtech-backend-admin-2-8vsl.onrender.com" />
 
         {/* Google Analytics 4 + Google Ads (single gtag load) */}

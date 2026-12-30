@@ -44,7 +44,7 @@ export default function Footer() {
                 <h3 className="text-2xl font-bold text-white leading-tight">
                   Vanurtech Media Pvt. Ltd.
                 </h3>
-                <p className="text-purple-200 text-sm font-medium tracking-wider uppercase">
+                <p className="text-purple-100 text-sm font-medium tracking-wider uppercase">
                   Designing Digital Legacies
                 </p>
               </div>
@@ -97,18 +97,19 @@ export default function Footer() {
             {/* Social Icons */}
             <div className="flex gap-4 pt-4">
               {[
-                { icon: Facebook, href: "https://www.facebook.com/profile.php?id=61551081436589" },
-                { icon: Instagram, href: "https://www.instagram.com/vanur_media?igsh=M2JjYmF3YWNianVh" },
-                { icon: Linkedin, href: "https://www.linkedin.com/company/vanurmedia/" }
-              ].map((social, i) => (
+                { icon: Facebook, href: "https://www.facebook.com/profile.php?id=61551081436589", label: "Facebook" },
+                { icon: Instagram, href: "https://www.instagram.com/vanur_media?igsh=M2JjYmF3YWNianVh", label: "Instagram" },
+                { icon: Linkedin, href: "https://www.linkedin.com/company/vanurmedia/", label: "LinkedIn" },
+              ].map((social) => (
                 <a
-                  key={i}
+                  key={social.label}
                   href={social.href}
                   target="_blank"
                   rel="noopener noreferrer"
+                  aria-label={`Vanurtech on ${social.label}`}
                   className="w-10 h-10 flex items-center justify-center rounded-xl bg-white/10 text-white hover:bg-white hover:text-purple-700 transition-all duration-300"
                 >
-                  <social.icon size={20} />
+                  <social.icon size={20} aria-hidden />
                 </a>
               ))}
             </div>
@@ -164,10 +165,10 @@ export default function Footer() {
 
         {/* Footer Bottom */}
         <div className="mt-10 sm:mt-16 pt-6 sm:pt-8 border-t border-white/20 flex flex-col sm:flex-row justify-between items-center gap-4 relative z-10">
-          <p className="text-purple-200 text-xs">
+          <p className="text-purple-100 text-xs">
             &copy; {currentYear} Vanurtech Media Pvt. Ltd. All rights reserved.
           </p>
-          <div className="flex gap-6 text-xs text-purple-200">
+          <div className="flex gap-6 text-xs text-purple-100">
             <Link href="/privacy-policy" className="hover:text-white transition-colors">Privacy Policy</Link>
             <Link href="/terms" className="hover:text-white transition-colors">Terms of Service</Link>
           </div>

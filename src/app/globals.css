@@ -236,3 +236,101 @@ body {
 .pause-on-hover:focus-within .animate-scroll-right {
   animation-play-state: paused;
 }
+
+/* Full-page intro loader — CSS only to keep main-thread light */
+.page-loader-ring {
+  position: absolute;
+  inset: 0;
+  border-radius: 9999px;
+  border: 2px solid transparent;
+}
+
+.page-loader-ring-outer {
+  margin: -0.35rem;
+  border-top-color: #a855f7;
+  border-right-color: #9333ea;
+  animation: page-loader-spin 2.8s linear infinite;
+}
+
+.page-loader-ring-inner {
+  margin: -0.15rem;
+  border-bottom-color: #c084fc;
+  border-left-color: #7e22ce;
+  animation: page-loader-spin-reverse 3.6s linear infinite;
+}
+
+@keyframes page-loader-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes page-loader-spin-reverse {
+  to {
+    transform: rotate(-360deg);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .page-loader-ring-outer,
+  .page-loader-ring-inner {
+    animation: none;
+    border-color: rgba(168, 85, 247, 0.45);
+  }
+}
+
+.page-loader-progress {
+  transition: width 0.28s ease-out;
+}
+
+.page-loader-exit {
+  animation: page-loader-fade 0.4s ease-out forwards;
+  pointer-events: none;
+}
+
+@keyframes page-loader-fade {
+  to {
+    opacity: 0;
+  }
+}
+
+.hero-fade-in {
+  animation: hero-fade-in 0.55s ease-out both;
+}
+
+.hero-fade-in-delay-1 {
+  animation-delay: 0.12s;
+}
+
+.hero-fade-in-delay-2 {
+  animation-delay: 0.22s;
+}
+
+.hero-fade-in-delay-3 {
+  animation-delay: 0.34s;
+}
+
+@keyframes hero-fade-in {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.section-defer {
+  content-visibility: auto;
+  contain-intrinsic-size: auto 480px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hero-fade-in,
+  .hero-fade-in-delay-1,
+  .hero-fade-in-delay-2,
+  .hero-fade-in-delay-3 {
+    animation: none;
+  }
+}

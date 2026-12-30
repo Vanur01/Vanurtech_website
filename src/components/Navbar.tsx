@@ -187,10 +187,10 @@ const Navbar = () => {
             scrolled ? "h-16" : "h-[72px]"
           }`}
         >
-          <motion.div whileHover={{ scale: 1.03 }} className="shrink-0">
+          <div className="shrink-0">
             <Link
               href="/"
-              className="block focus-visible:outline focus-visible:outline-2 focus-visible:outline-purple-400 focus-visible:outline-offset-2 rounded-md"
+              className="block rounded-md transition-transform duration-200 hover:scale-[1.03] focus-visible:outline focus-visible:outline-2 focus-visible:outline-purple-400 focus-visible:outline-offset-2"
             >
               <Image
                 src="/images/logo-1.png"
@@ -203,7 +203,7 @@ const Navbar = () => {
                 }`}
               />
             </Link>
-          </motion.div>
+          </div>
 
           <div className="hidden lg:flex items-center gap-5 xl:gap-6 absolute left-1/2 transform -translate-x-1/2">
             <Link href="/" className={navLinkClass(isPathActive(pathname, "/"))}>
